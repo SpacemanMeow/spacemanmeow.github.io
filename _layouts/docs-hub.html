@@ -45,9 +45,8 @@ layout: default
       {%- for app in sorted_apps -%}
       {%- assign app_slug = app.path | split: '/' | last | split: '.' | first -%}
       {%- assign note = rel_coll | where: 'app_slug', app_slug | first -%}
-      {%- assign manual = docs_coll | where: 'doc_app', app_slug | first -%}
       {%- if note -%}
-      {%- assign lm = manual.last_modified_at | default: manual.date -%}
+      {%- assign lm = note.last_modified_at | default: note.date -%}
       <a class="docs-row" href="{{ note.url | relative_url }}">
         <img class="docs-row__icon" src="{{ app.icon | relative_url }}" alt="" width="40" height="40" loading="lazy">
         <span class="docs-row__body">

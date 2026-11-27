@@ -6,7 +6,6 @@ categories: [Tutorial]
 tags: [Home Screen Widgets, KWGT, One Widget]
 lang: id
 author: author_meow_id
-last_modified_at: 2026-11-07
 description: "Panduan pengguna One Widget: taruh 500+ widget layar utama dalam empat gaya, atur ukuran dan transparansi, tambah quick toggle dan shortcut aplikasi."
 image: /assets/images/covers/tutorial-one-widget.webp
 app_icon: /assets/images/apps/one-widget/icon.webp

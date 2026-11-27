@@ -5,7 +5,6 @@ date: 2026-07-22 09:00:00 +0800
 categories: [Tutorial]
 tags: [Crosshair, Android, Crosshair Aim]
 lang: en
-last_modified_at: 2026-11-05
 author: author_meow_id
 description: "A complete Crosshair user guide — add a custom crosshair overlay to FPS games on Android: 80+ styles, scale/color/position, no root, free to start."
 image: /assets/images/covers/tutorial-cross-hair.webp

@@ -5,7 +5,6 @@ date: 2026-08-17 09:00:00 +0800
 categories: [Tutorial]
 tags: [To-Do List, Android, Meow Todo]
 lang: en
-last_modified_at: 2026-11-05
 author: author_meow_id
 description: "A complete Meow Todo List guide: tasks, subtasks, reminders, calendar view and CSV export in this cute offline task manager. No account, free to start."
 image: /assets/images/covers/tutorial-meow-todo-list.webp

@@ -6,7 +6,6 @@ categories: [Tutorial]
 tags: [Flip Clock, Android, Only Clock]
 lang: th
 author: author_meow_id
-last_modified_at: 2026-11-07
 description: "คู่มือผู้ใช้ Only Clock: หน้านาฬิกาพลิกหน้าจอเต็ม การตั้งค่า 12/24-ชั่วโมง วิดเจ็ตนาฬิกา ไวท์นอยส์ โหมดลอย และการตั้งค่าโทรศัพท์เก่าเป็นนาฬิกา"
 image: /assets/images/covers/tutorial-only-clock.webp
 app_icon: /assets/images/apps/only-clock/icon.webp

@@ -6,7 +6,6 @@ categories: [Tutorial]
 tags: [Meow Money, Expense Tracker]
 lang: zh
 author: author_meow_id
-last_modified_at: 2026-11-24
 description: "一份完整的 Meow Money Manager（喵窝记账）使用指南——掌握记账、预算、多币种账本、报销管理与 CSV 导出，新手也能快速上手这款猫主题记账应用。"
 image: /assets/images/covers/tutorial-meow-money.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp
