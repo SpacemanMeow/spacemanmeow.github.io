@@ -12,6 +12,12 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.0.3
+
+1. Optimized Liquid Glass background rendering for a smoother, more refined look
+2. Simplified the home screen UI layout
+3. Fixed various known issues and crashes
+
 ## 1.0.2
 
 1. Added browser bookmark widget

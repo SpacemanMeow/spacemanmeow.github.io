@@ -12,6 +12,12 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.0.3
+
+1. Mengoptimumkan pemaparan latar belakang Liquid Glass supaya paparannya lebih lancar dan kemas
+2. Memudahkan susun atur antara muka skrin utama
+3. Membetulkan pelbagai isu yang diketahui dan ranap aplikasi
+
 ## 1.0.2
 
 1. Menambah widget penanda halaman penyemak imbas

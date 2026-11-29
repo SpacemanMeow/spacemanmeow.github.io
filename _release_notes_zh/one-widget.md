@@ -12,6 +12,12 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.0.3
+
+1. 优化 Liquid Glass 背景渲染，让效果更流畅、更精致
+2. 简化主屏幕界面布局
+3. 修复各类已知问题和崩溃问题
+
 ## 1.0.2
 
 1. 新增浏览器书签小部件
