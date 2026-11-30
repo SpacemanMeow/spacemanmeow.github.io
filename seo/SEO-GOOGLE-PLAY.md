@@ -109,6 +109,14 @@
 | 写入**已下线**的功能（如 CPU Monitor 的一键加速 / 垃圾清理 / 释放内存 / RAM Booster / Storage Cleaner，2026-11 已移除） | 虚假功能陈述 → 欺诈合规风险，比没上线更严重 | 从商店文案、关键词区、功能事实文件三处同步删除；只保留仍在的功能。注意区分"显示 / 监测占用"（真实）与"清理 / 释放 / 加速"（已下线） |
 | **防御性声明**：主动写「不删除文件 / 不加速内存 / 不改动设备 / 只读 / never changes them / without boosting RAM」等"我不能做什么" | 占用首屏黄金位置、把开场白写成自我辩解、弱化真实卖点；用户关心的是能做什么 | 删除所有否定式能力声明。只写真实功能与价值，正面陈述。合规底线是「不写假功能」，不是「主动声明没有假功能」 |
 | 竞品名、排名、「免费 / 最佳」 | 违规宣称 | 一律不写 |
+| 非关键词的具体 App 名 / 设备型号罗列（Chrome、Claude、Facebook、Samsung 等） | 对 SEO 零贡献 + 堆词观感 + 商标风险 | 一律不写，改成功能类目描述；关键词区里的风格词（One UI / Liquid Glass / Material You / Nothing）保留并用合规写法 |
+| **第三方品牌当卖点**：`Samsung` / `Galaxy` / `Pixel` 等设备品牌、`authentic` / `official` / `纯正` / `本物` / `官方` / `正宗` / `asli` / `tulen` / `murni` / `auténtico` / `resmi` / `puro` / `настоящий` / `официальный` / `แท้` / `ทางการ` 等暗示官方关系的词 | 踩 Google Play 冒充政策（不得暗示与第三方有关联或授权）与知识产权政策（商标混淆）。「authentic One UI」「official One UI design」「为 Samsung Galaxy 深度优化」都是高危，即使字面写的是「风格」 | 品牌只作**视觉风格**描述，统一改为「受 X 启发」句式（en `One UI-inspired` / `inspired by One UI`、cn `One UI 灵感风`、ja `One UI 風` 等，各市场本地化）；设备兼容统一写「适配所有安卓设备 / any Android device」，不点名具体品牌。禁止 `recreate` / `还原` / `再現` 等「复刻官方」说法 |
+
+> **硬规则（品牌名与关键词覆盖，2026-11-29 定，最高优先级）**：**关键词覆盖是文案优化的第一目标；任何合规改写都不得牺牲关键词覆盖。** 判断一个品牌名写不写，先查本市场 KEYWORDS 区（brand / primary / secondary / long-tail），分两种情况：
+> 1. **在关键词区** → 必须保留，不许为了「安全」删掉关键词，但要用合规写法：`One UI` → 各市场「受 One UI 启发」（en `One UI-inspired` / cn `One UI 灵感风` / ja `One UI 風` 等）；`Liquid Glass`、`Material You`、`Nothing` 这类风格词照常写（风格名不用竞品平台品牌，用通用视觉词 Liquid Glass）。
+> 2. **不在关键词区** → 一律不写进可见文案，**功能真实也不例外**。典型：罗列具体 App 名（Chrome、Drive、Claude、Gemini、Facebook、WhatsApp 等）、设备厂商型号（Samsung、Galaxy、Pixel）。理由：对 SEO 零贡献，只增加关键词堆砌观感和商标风险，写了只有坏处没有好处。改成功能类目描述（如「上网 / AI / 社交三类应用快捷方式」）。
+> 3. 设备兼容一律写泛称（any Android device / 所有安卓设备），不写具体品牌型号。内部 `evidence:` 关键词记录可保留竞品名和包名作取证，绝不复制进提交文案。
+> 4. 本规则同时否定两种错误做法：一是「删光品牌词最安全」（删关键词等于自断流量），二是「功能真实就能写」（真实但无 SEO 价值的品牌名照样删）。
 
 > **功能真实性**：文案只能写应用**实际具备**的功能，事实基准以各 `_apps/<slug>.md`、`_apps_<lang>/<slug>.md` 与 Google Play 在架描述为准（这些是已维护的功能事实来源，无需另建清单）；不得写「绝对安全 / 100% 加密 / 银行级」等无依据承诺，财务类应用也不得给收益或理财建议。
 
