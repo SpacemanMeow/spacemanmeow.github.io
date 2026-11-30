@@ -1,7 +1,7 @@
 # SpacemanMeow SEO 进度跟踪（Progress）
 
 > **用途**：跟踪待做项与月度运营计划。**已落地的内容全部归档在 `SEO_DONE.md`（不用于排期）**。方法本身见 `SEO-PLAYBOOK.md`，多语言状态见 `SEO-I18N-PROGRESS.md`（唯一状态源），验收见 `SITE-AUDIT.md`。
-> **最后更新**：2026-11-24
+> **最后更新**：2026-12-01
 > **语言范围**：5 语并行（EN 根 + `/zh/` `/id/` `/ms/` `/th/`，全部全量上线）。所有优化默认全语言同步；新增语言走 `/<lang>/` 子路径、配 hreflang + canonical，URL 不变。
 > 状态图例：✅ 已落地　🟢 已完成可发布　🟡 部分落地　♻️ 持续运营中　☐ 待做　⏸️ 暂缓
 
@@ -32,7 +32,8 @@
 
 ## 2. 待做清单（后续要做什么，唯一权威）
 
-
+> **当前无一次性待做项**。所有已落地优化已归档至 `SEO_DONE.md`；长期运营任务见 §3，后续新任务才写入本节。
+> **长期红线**：本站 Jekyll 静态页**不做 SSR**（C4.3 为已知误报）；不编造数据/引用/案例；「工商全称/ICP 备案」不适用海外独立工作室；不为刷 GEO 分数扭曲文案。
 
 ---
 
@@ -55,9 +56,9 @@
 - [ ] 新文章确认纳入 App 页回链（`image:` == 对应 App `icon`）
 
 **D. 数据复盘（月末）**
-- [ ] 更新 `SEO-METRICS.md`（`../skills/seo-research/scripts/gsc_export.py` 拉数 → 趋势表 + 月份分析）
-- [ ] GSC 对当月新页与重大改版页「请求编入索引」（T-33）
-- [ ] 复盘 CTR 偏低页 → 优化 `<title>` / `description`
+- [x] 更新 `SEO-METRICS.md`（`../skills/seo-research/scripts/gsc_export.py` 拉数 → 趋势表 + 月份分析）— 2026-11 已于 11-30 用完整月数据回填：GSC 11/1–28（`nov2026full_*`）+ GoatCounter 11/1–30。
+- [x] GSC 对 11 月新页与重大改版页「请求编入索引」（T-33）— 2026-12-01 用户已手动提交 15 个 URL（`/faq/`、`/docs/`、`pillar-money-tracker` 各 5 语），明细见 `SEO_DONE.md`。
+- [ ] 复盘 CTR 偏低页 → 优化 `<title>` / `description` — 复盘已完成（证据见 `SEO-METRICS.md` 2026-11）；已落地措施见 `SEO_DONE.md`，余下按 §2 排期执行。
 
 ### 3.2 当月规划
 

@@ -1,7 +1,7 @@
 ---
 date: 2026-02-22 09:00:00 +0800
-title: "用手机温度监控守住整机清凉：CPU Monitor 对比 CPU-Z"
-description: "2026 年手机温度监控与电池温度监控对比：CPU Monitor 与 CPU-Z 在多热源、cpu内存电池小组件安卓、过热提醒与整机建议上的差别。"
+title: "安卓 CPU 温度监控应用对比（2026）"
+description: "2026 年安卓 CPU 温度监控应用对比：实时 CPU 与电池温度、内存和小组件读数、过热提醒，以及哪款更有助于手机降温。"
 layout: guide
 tags: [CPU Monitor, CPU Temperature, Android, Best Apps]
 image: /assets/images/covers/best-cpu-monitor-phone-temp.webp

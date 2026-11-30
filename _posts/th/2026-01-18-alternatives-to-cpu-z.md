@@ -1,7 +1,7 @@
 ---
 date: 2026-01-18 09:00:00 +0800
-title: "ทางเลือก CPU-Z ที่ดีที่สุดสำหรับ Android ใน 2026"
-description: "ทางเลือก CPU-Z 2026: แอปฮาร์ดแวร์และข้อมูลระบบหกตัวเปรียบเทียบด้านอุณหภูมิเรียลไทม์ หน้าต่างลอย วิดเจ็ต และราคา"
+title: "ทางเลือก CPU Z Android: เปรียบเทียบ 6 แอป (2026)"
+description: "ทางเลือก CPU Z สำหรับ Android: เปรียบเทียบ 6 แอปด้านอุณหภูมิ CPU แบบเรียลไทม์ ความถี่ วิดเจ็ตแบบลอย และราคา พร้อมคู่มือเลือกตามความต้องการ"
 layout: guide
 tags: [CPU Monitor, อุณหภูมิ CPU, Android, Alternatives, CPU-Z]
 image: /assets/images/covers/alternatives-to-cpu-z.webp

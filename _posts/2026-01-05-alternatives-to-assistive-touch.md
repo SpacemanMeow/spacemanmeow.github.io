@@ -1,7 +1,7 @@
 ---
 date: 2026-01-05 09:00:00 +0800
-title: "Best Assistive Touch Alternatives for Android in 2026"
-description: "Compare the best Assistive Touch alternative android in 2026: Floating Assistant, Easy Touch, Button Mapper and more, by buttons, gestures, privacy and price."
+title: "Assistive Touch Alternative for Android: 6 Compared (2026)"
+description: "Assistive Touch alternative for Android: compare 6 floating-button apps on gestures, permissions, privacy and price, with a quick pick-by-need guide."
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Alternatives]
 image: /assets/images/covers/alternatives-to-assistive-touch.webp

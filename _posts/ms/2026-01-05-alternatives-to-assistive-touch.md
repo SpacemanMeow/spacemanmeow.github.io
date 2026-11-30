@@ -1,7 +1,7 @@
 ---
 date: 2026-01-05 09:00:00 +0800
-title: "Alternatif Assistive Touch Terbaik untuk Android di 2026"
-description: "Bandingkan alternatif Assistive Touch android terbaik 2026: Floating Assistant, Easy Touch, Button Mapper, dan lain-lain, tentang butang, gerak isyarat…"
+title: "Alternatif Assistive Touch Android: 6 Dibandingkan (2026)"
+description: "Alternatif Assistive Touch untuk Android: bandingkan 6 aplikasi butang terapung tentang gerak isyarat, kebenaran, privasi dan harga, dengan panduan pilih cepat."
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Alternatives]
 image: /assets/images/covers/alternatives-to-assistive-touch.webp

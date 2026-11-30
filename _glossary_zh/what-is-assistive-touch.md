@@ -1,7 +1,7 @@
 ---
 layout: glossary
 title: "辅助触控：使用 Android 悬浮按钮"
-description: "辅助触控是一个屏幕虚拟按钮，无需硬件按键即可快捷操作。了解它是什么，以及悬浮助手应用与之的关系。Floating Assistant 提供悬浮按钮与悬浮层控制。"
+description: "辅助触控 Android：了解悬浮按钮如何替代实体按键，完成返回、主页与音量操作，以及需要哪些权限。Floating Assistant 提供可实际使用的悬浮控制。"
 tags: [辅助触控, 无障碍, Floating Assistant]
 lang: zh
 app_slug: floating-assistant

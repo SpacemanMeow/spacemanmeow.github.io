@@ -29,7 +29,7 @@ layout: default
           {%- for n in _nums -%}
           {%- capture _qkey -%}release_faq_q{{ n }}{%- endcapture -%}
           {%- capture _akey -%}release_faq_a{{ n }}{%- endcapture -%}
-          <p class="faq-q" id="faq-{{ n }}"><strong>{{ u[_qkey] }}</strong></p>
+          <h3 class="faq-q" id="faq-{{ n }}">{{ u[_qkey] }}</h3>
           <p>{{ u[_akey] }}</p>
           {%- endfor -%}
         </div>

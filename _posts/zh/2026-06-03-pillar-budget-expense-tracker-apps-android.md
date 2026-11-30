@@ -1,7 +1,7 @@
 ---
 date: 2026-06-03 09:00:00 +0800
-title: "最佳安卓记账与开销追踪应用（2026）"
-description: "2026 年最佳安卓记账与开销追踪应用：该看什么（隐私、本地存储、多币种、离线、小组件），以及 Meow Money Manager（喵窝记账）、YNAB、PocketGuard 的对比，并附 Mint 替代与教程指引。"
+title: "最佳安卓记账应用：2026 开销追踪指南"
+description: "最佳安卓记账应用（2026）：比较离线记录、本地存储、多币种、小组件与免账号设置，并对比 Meow Money Manager 与 YNAB。"
 layout: guide
 image: /assets/images/covers/pillar-budget-expense-tracker-apps-android.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp

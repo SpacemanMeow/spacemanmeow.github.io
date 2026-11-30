@@ -1,7 +1,7 @@
 ---
 layout: glossary
 title: "Assistive Touch Android: Cara Guna Tombol Mengambang"
-description: "Assistive Touch adalah tombol mengambang pengganti tombol fisik.Floating Assistant membantu menerapkannya."
+description: "Assistive Touch Android: tombol mengambang pengganti tombol fisik. Cara kerja untuk navigasi, volume dan pintasan. Floating Assistant jadi contoh."
 tags: [Assistive Touch, Floating Assistant]
 lang: id
 app_slug: floating-assistant

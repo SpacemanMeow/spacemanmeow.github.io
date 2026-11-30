@@ -1,7 +1,7 @@
 ---
 date: 2026-02-18 09:00:00 +0800
-title: "Alternatif WidgetSmith Terbaik (Termasuk Android)"
-description: "Alternatif WidgetSmith 2026: 6 aplikasi widget dibandingkan soal preset jadi, editor kustom, data sistem dan harga, plus panduan pilih sesuai kebutuhan."
+title: "Aplikasi Seperti WidgetSmith untuk Android: 6 Pilihan (2026)"
+description: "Aplikasi seperti WidgetSmith untuk Android: bandingkan 6 aplikasi widget soal preset jadi, editor kustom, data sistem langsung dan harga."
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Alternatives, Widgetsmith]
 image: /assets/images/covers/alternatives-to-widgetsmith.webp

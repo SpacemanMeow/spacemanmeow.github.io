@@ -1,7 +1,7 @@
 ---
 layout: glossary
 title: "Crosshair for FPS: Types, Overlays and Best Apps"
-description: "A crosshair is the aiming reticle at the center of a screen.Crosshair Aim puts it into practice."
+description: "Crosshair for FPS games: what the aiming reticle is, overlay types, and how to adjust size, color and position on Android. Crosshair Aim shows an example."
 tags: [Crosshair, FPS, CrossHair]
 lang: en
 app_slug: cross-hair

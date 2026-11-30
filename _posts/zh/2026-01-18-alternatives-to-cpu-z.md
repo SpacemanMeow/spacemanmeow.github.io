@@ -1,7 +1,7 @@
 ---
 date: 2026-01-18 09:00:00 +0800
-title: "2026 年最佳 CPU-Z 安卓替代应用"
-description: "2026 年 CPU-Z 中文版替代与硬件信息查看器替代对比：六款应用在实时温度、悬浮窗与小组件上的差别，说明每款适合谁并附迁移清单。"
+title: "CPU Z 安卓替代：6 款应用对比（2026）"
+description: "CPU Z 安卓替代方案：对比 6 款应用的实时 CPU 温度、频率、悬浮小组件与价格，并给出按需求挑选的简明指南。"
 layout: guide
 tags: [CPU Monitor, CPU Temperature, Android, Alternatives, CPU-Z]
 image: /assets/images/covers/alternatives-to-cpu-z.webp

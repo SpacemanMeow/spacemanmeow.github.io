@@ -1,7 +1,7 @@
 ---
 date: 2026-02-18 09:00:00 +0800
-title: "最佳 WidgetSmith 替代应用（含安卓）"
-description: "2026 年安卓小组件 app 推荐与 WidgetSmith 替代对比：六款小组件应用在预设、编辑器、实时数据与价格上的差别，含小组件盒子哪个好的按需答案。"
+title: "类似 WidgetSmith 的安卓应用：6 款替代（2026）"
+description: "类似 WidgetSmith 的安卓应用：对比 6 款小组件 app 的预设、编辑器、实时数据与价格，并附按需挑选建议。"
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Alternatives, Widgetsmith]
 image: /assets/images/covers/alternatives-to-widgetsmith.webp

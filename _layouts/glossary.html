@@ -61,7 +61,7 @@ layout: default
           {%- for n in _nums -%}
           {%- capture _qkey -%}term_faq_q{{ n }}{%- endcapture -%}
           {%- capture _akey -%}term_faq_a{{ n }}{%- endcapture -%}
-          <p class="faq-q" id="faq-{{ n }}"><strong>{{ site.data.ui[lang][_qkey] }}</strong></p>
+          <h3 class="faq-q" id="faq-{{ n }}">{{ site.data.ui[lang][_qkey] }}</h3>
           <p>{{ site.data.ui[lang][_akey] }}</p>
           {%- endfor -%}
         </div>

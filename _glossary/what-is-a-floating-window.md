@@ -1,7 +1,7 @@
 ---
 layout: glossary
 title: "Floating Window Android: How It Works and Permissions"
-description: "A floating window is an overlay UI that stays on top of other apps.Floating Assistant puts it into practice."
+description: "Floating window on Android: what the overlay is, which permissions it needs, and how a floating monitor or clock works. Floating Assistant is one example."
 tags: [Floating Window, Floating Assistant, Assistive Touch]
 lang: en
 app_slug: floating-assistant

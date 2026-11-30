@@ -791,6 +791,7 @@ body.no-scroll { overflow: hidden; }
 }
 .faq-list { counter-reset: faq; }
 .faq-list .faq-q {
+  font-family: var(--font);
   color: inherit;
   counter-increment: faq;
   font-size: var(--fs-md);
@@ -798,7 +799,6 @@ body.no-scroll { overflow: hidden; }
   font-weight: var(--fw-body);
   margin: var(--space-7) 0 0;
 }
-.faq-list .faq-q strong { font-weight: var(--fw-body); }
 .faq-list .faq-q::before { content: counter(faq) ". "; }
 .faq-list .faq-q + p {
   color: var(--text-body);
@@ -814,7 +814,7 @@ body.no-scroll { overflow: hidden; }
 .faq-more { font-family: var(--font); margin: var(--space-8) 0 0; }
 .faq-more a { color: var(--accent-strong); font-size: var(--fs-md); line-height: 1.4; font-weight: var(--fw-body); text-decoration: none; }
 
-/* 应用页多角度摘要：四问四答，复用 FAQ 已有事实，不新增产品主张 */
+/* 应用页多角度摘要：六问六答，复用 FAQ 与产品已有事实，不新增产品主张 */
 .app-angles { font-family: var(--font); margin: var(--divider-solid-gap) 0 0; padding-top: var(--divider-solid-gap); border-top: var(--divider-solid); }
 .app-angles__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-7); }
 .app-angles__q { font-family: var(--font); font-size: var(--fs-md); color: var(--text-head); font-weight: var(--fw-bold); margin: 0 0 var(--space-3); }

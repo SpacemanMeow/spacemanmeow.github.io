@@ -1,7 +1,7 @@
 ---
 date: 2026-06-03 09:00:00 +0800
-title: "Best Budget & Expense Tracker Apps for Android (2026)"
-description: "Best budget and expense tracker apps for Android in 2026: privacy, local storage, multi-currency, offline, widgets, plus Meow Money Manager vs YNAB."
+title: "Best Budget App for Android: 2026 Expense Tracker Guide"
+description: "Best budget app for Android in 2026: compare offline tracking, local storage, multi-currency, widgets and no-account setup, plus Meow Money Manager vs YNAB."
 layout: guide
 image: /assets/images/covers/pillar-budget-expense-tracker-apps-android.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp

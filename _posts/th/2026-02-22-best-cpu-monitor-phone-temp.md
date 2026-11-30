@@ -1,7 +1,7 @@
 ---
 date: 2026-02-22 09:00:00 +0800
-title: "CPU Monitor สำหรับอุณหภูมิโทรศัพท์: รักษาอุปกรณ์ทั้งหมดให้เย็น"
-description: "แอปอุณหภูมิโทรศัพท์ 2026: CPU Monitor เทียบ CPU-Z ด้านการตรวจสอบอุณหภูมิแบตเตอรี่ วิดเจ็ต CPU RAM แบตเตอรี่ Android การเตือนความร้อนเกิน และคำแนะนำอุปกรณ์"
+title: "เปรียบเทียบแอปตรวจอุณหภูมิ CPU Android 2026"
+description: "เปรียบเทียบแอปตรวจอุณหภูมิ CPU สำหรับ Android 2026: อุณหภูมิ CPU และแบตเตอรี่แบบเรียลไทม์ ค่า RAM วิดเจ็ต การแจ้งเตือนความร้อนเกิน และแอปช่วยระบายความร้อน"
 layout: guide
 tags: [CPU Monitor, อุณหภูมิ CPU, Android, Best Apps]
 image: /assets/images/covers/best-cpu-monitor-phone-temp.webp

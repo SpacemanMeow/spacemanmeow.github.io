@@ -1,7 +1,7 @@
 ---
 date: 2026-02-18 09:00:00 +0800
-title: "ทางเลือก WidgetSmith ที่ดีที่สุด (รวม Android)"
-description: "ทางเลือก WidgetSmith 2026: แอปวิดเจ็ต 6 ตัวเปรียบเทียบด้านพรีเซ็ตสำเร็จ ตัวแก้ไขคัสตอม ข้อมูลระบบ และราคา พร้อมคู่มือเลือกตามความต้องการ"
+title: "แอปเหมือน WidgetSmith สำหรับ Android: 6 ตัวเลือก (2026)"
+description: "แอปเหมือน WidgetSmith สำหรับ Android: เปรียบเทียบ 6 แอปวิดเจ็ตด้านพรีเซ็ตสำเร็จ ตัวแก้ไขคัสตอม ข้อมูลระบบสด และราคา เลือกตามความต้องการ"
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Alternatives, Widgetsmith]
 image: /assets/images/covers/alternatives-to-widgetsmith.webp

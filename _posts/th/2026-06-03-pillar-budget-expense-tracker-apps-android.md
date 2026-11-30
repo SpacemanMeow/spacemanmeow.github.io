@@ -1,7 +1,7 @@
 ---
 date: 2026-06-03 09:00:00 +0800
-title: "แอปบันทึกการเงินและงบประมาณรายเดือน Android: คู่มือฉบับสมบูรณ์ 2026"
-description: "คู่มือแอปบันทึกการเงินและตัวติดตามค่าใช้จ่าย Android 2026: จัดงบประมาณรายเดือน งบต่อหมวด ออฟไลน์ไม่ต้องสมัครบัญชี รูเปียห์ และส่งออก CSV"
+title: "แอปจัดการงบประมาณ Android ที่ดีที่สุด: คู่มือ 2026"
+description: "แอปจัดการงบประมาณ Android ที่ดีที่สุด 2026: บันทึกออฟไลน์ ที่เก็บในเครื่อง หลายสกุลเงิน วิดเจ็ต ไม่ต้องสมัครบัญชี และเปรียบเทียบ Meow Money Manager กับ YNAB"
 layout: guide
 tags: [Meow Money, Expense Tracker, Budget App, Android, Pillar]
 image: /assets/images/covers/pillar-budget-expense-tracker-apps-android.webp

@@ -1,7 +1,7 @@
 ---
 date: 2026-07-04 09:00:00 +0800
-title: "Aplikasi System Monitor & Info Peranti Terbaik untuk Android (2026)"
-description: "Aplikasi system monitor terbaik android 2026: deteksi hardware read-only, suhu dan kesihatan bateri, dan bedanya System Monitor dengan pembersih telefon pintar."
+title: "Aplikasi System Monitor Android: Panduan 2026"
+description: "Aplikasi system monitor untuk Android 2026: bandingkan alat baca sahaja untuk CPU, kesihatan bateri, storan dan memori, serta bedanya dengan pembersih telefon."
 layout: guide
 image: /assets/images/covers/pillar-system-monitor-apps-android.webp
 app_icon: /assets/images/apps/system-monitor/icon.webp

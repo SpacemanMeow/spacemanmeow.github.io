@@ -1,7 +1,7 @@
 ---
 layout: glossary
 title: "Assistive Touch: วิธีใช้ปุ่มลอยบน Android"
-description: "Assistive Touch คือปุ่มลอยที่ทดแทนปุ่มกายภาพ ทำความเข้าใจที่มาของคำนี้และคู่ตรงข้ามบน Android Floating Assistant ให้ปุ่มลอยและการควบคุมโอเวอร์เลย์"
+description: "Assistive Touch บน Android คือปุ่มลอยแทนปุ่มกายภาพ ทำความเข้าใจสิทธิ์ที่ใช้ วิธีควบคุม navigation และ volume พร้อมตัวอย่างปุ่มลอยจาก Floating Assistant"
 tags: [Assistive Touch, Floating Assistant]
 lang: th
 app_slug: floating-assistant

@@ -56,7 +56,7 @@ layout: default
       {%- assign _fakey = 'home_faq_a' | append: n -%}
       {%- assign _qtext = _ui[_qkey] | default: _ui[_fqkey] -%}
       {%- assign _atext = _ui[_akey] | default: _ui[_fakey] -%}
-      <p class="faq-q" id="faq-{{ n }}"><strong>{{ _qtext }}</strong></p>
+      <h3 class="faq-q" id="faq-{{ n }}">{{ _qtext }}</h3>
       <p>{{ _atext }}</p>
       {%- endfor -%}
     </div>

@@ -1,7 +1,7 @@
 ---
 date: 2026-01-22 09:00:00 +0800
-title: "2026 年最佳 Crosshair Hero 替代应用"
-description: "2026 年想找 Crosshair Hero 的替代品？我们对比六款免 Root 的准星叠加层应用，从样式、自定义、游戏内调节器到价格，附能力对比表与按需选购指南。"
+title: "Crosshair Hero 安卓替代：6 款准星应用（2026）"
+description: "Crosshair Hero 安卓替代方案：对比 6 款免 Root 的 FPS 准星应用，从样式、大小、颜色、位置与价格挑选，并附快速选购建议。"
 layout: guide
 tags: [Crosshair Aim, Crosshair, Android, Alternatives, Crosshair Hero]
 image: /assets/images/covers/alternatives-to-crosshair-master.webp

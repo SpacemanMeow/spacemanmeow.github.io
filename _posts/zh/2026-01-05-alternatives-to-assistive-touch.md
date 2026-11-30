@@ -1,7 +1,7 @@
 ---
 date: 2026-01-05 09:00:00 +0800
-title: "2026 年最佳 Assistive Touch 安卓替代应用"
-description: "2026 年最佳 Assistive Touch 替代品对比：Floating Assistant、Easy Touch、Button Mapper 等六款，按虚拟按键、手势、权限与价格挑选悬浮助手。"
+title: "Assistive Touch 安卓替代：6 款悬浮助手对比（2026）"
+description: "Assistive Touch 安卓替代方案：对比 6 款悬浮助手的虚拟按键、手势、权限、隐私与价格，并给出快速挑选建议。"
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Alternatives]
 image: /assets/images/covers/alternatives-to-assistive-touch.webp

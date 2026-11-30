@@ -1,7 +1,7 @@
 ---
 date: 2026-06-08 09:00:00 +0800
-title: "Alternatif CPU-Z Android: Monitor Suhu CPU Terbaik 2026"
-description: "Bandingkan alternatif CPU-Z untuk Android 2026: suhu dan frekuensi CPU real-time, widget mengambang, alarm panas berlebih, dan pilihan aplikasi pendingin HP"
+title: "Monitor Suhu CPU Android: 6 Aplikasi Terbaik 2026"
+description: "Bandingkan aplikasi monitor suhu CPU untuk Android 2026: suhu dan frekuensi langsung, widget mengambang, alarm panas berlebih, dan pilihan untuk pendingin HP."
 layout: guide
 image: /assets/images/covers/pillar-cpu-temperature-monitor-apps-android.webp
 app_icon: /assets/images/apps/cpu-monitor/icon.webp

@@ -1,7 +1,7 @@
 ---
 layout: glossary
 title: "Nothing UI: Design Features and Glass-Style Widgets"
-description: "Nothing UI is the minimalist, low-saturation design language of Nothing phones, built around Glyph and dot-matrix aesthetics. Learn why widget packs copy it."
+description: "Nothing UI explained: Glyph dot-matrix design, low-saturation colors and why Android widget packs copy the look. See glass-style widgets you can use today."
 tags: [Nothing UI, Android, One Widget]
 lang: en
 ---

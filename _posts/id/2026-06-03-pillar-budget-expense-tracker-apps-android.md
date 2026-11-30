@@ -1,7 +1,7 @@
 ---
 date: 2026-06-03 09:00:00 +0800
-title: "Aplikasi Catatan Keuangan dan Anggaran Bulanan Android: Panduan Lengkap 2026"
-description: "Panduan aplikasi catatan keuangan dan expense tracker Android 2026: atur anggaran bulanan, budget per kategori, offline tanpa akun, Rupiah, dan ekspor CSV."
+title: "Aplikasi Budget Terbaik untuk Android: Panduan 2026"
+description: "Aplikasi budget terbaik untuk Android 2026: catatan offline, storan lokal, multi-mata uang, widget, tanpa akun, plus Meow Money Manager vs YNAB."
 layout: guide
 tags: [Meow Money, Expense Tracker, Budget App, Android, Pillar]
 image: /assets/images/covers/pillar-budget-expense-tracker-apps-android.webp

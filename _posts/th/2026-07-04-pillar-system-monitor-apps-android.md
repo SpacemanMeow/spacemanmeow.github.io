@@ -1,7 +1,7 @@
 ---
 date: 2026-07-04 09:00:00 +0800
-title: "แอป System Monitor และข้อมูลอุปกรณ์ที่ดีที่สุดสำหรับ Android (2026)"
-description: "แอป system monitor ที่ดีที่สุด android 2026: การตรวจจับฮาร์ดแวร์อ่านอย่างเดียว อุณหภูมิและสุขภาพแบตเตอรี่ และความต่างกับตัวทำความสะอาดโทรศัพท์"
+title: "แอป System Monitor Android: คู่มือ 2026"
+description: "แอป system monitor สำหรับ Android 2026: เปรียบเทียบเครื่องมืออ่านอย่างเดียวสำหรับ CPU สุขภาพแบตเตอรี่ และหน่วยความจำ พร้อมความต่างจากตัวทำความสะอาดโทรศัพท์"
 layout: guide
 image: /assets/images/covers/pillar-system-monitor-apps-android.webp
 app_icon: /assets/images/apps/system-monitor/icon.webp

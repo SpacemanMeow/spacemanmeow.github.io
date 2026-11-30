@@ -1,7 +1,7 @@
 ---
 date: 2026-02-22 09:00:00 +0800
-title: "CPU Monitor untuk Suhu Telefon pintar: Jaga Seluruh Peranti Tetap Dingin"
-description: "Aplikasi suhu telefon pintar 2026: CPU Monitor vs CPU-Z tentang monitor suhu bateri, widget cpu ram bateri android, penggera overheat, dan syor seluruh peranti."
+title: "Monitor Suhu CPU Android: Perbandingan 2026"
+description: "Bandingkan aplikasi monitor suhu CPU untuk Android 2026: suhu CPU dan bateri masa nyata, bacaan RAM, penggera panas melampau, serta pilihan penyejuk telefon."
 layout: guide
 tags: [CPU Monitor, CPU Temperature, Android, Best Apps]
 image: /assets/images/covers/best-cpu-monitor-phone-temp.webp

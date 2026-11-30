@@ -39,7 +39,7 @@ layout: default
     {%- assign _angles = site.data.app_angles[lang][_slug] -%}
     {%- if _angles -%}
     {%- assign _ui = site.data.ui[lang] -%}
-    {%- assign _angle_keys = 'audience,usage,free,limits' | split: ',' -%}
+    {%- assign _angle_keys = 'what,why,audience,usage,free,limits' | split: ',' -%}
     <section class="app-angles" aria-labelledby="app-angles-title">
       <h2 id="app-angles-title" class="faq-section__title">{{ _ui.app_angles_title }}</h2>
       <div class="app-angles__grid">
@@ -59,7 +59,7 @@ layout: default
       <h2 class="faq-section__title">{{ site.data.ui[site.lang].faq_title }}</h2>
       <div class="faq-list">
         {% for item in page.faq %}
-        <p class="faq-q" id="faq-{{ forloop.index }}"><strong>{{ item.question | escape }}</strong></p>
+        <h3 class="faq-q" id="faq-{{ forloop.index }}">{{ item.question | escape }}</h3>
         <p>{{ item.answer | strip_html | normalize_whitespace | escape }}</p>
         {% endfor %}
       </div>

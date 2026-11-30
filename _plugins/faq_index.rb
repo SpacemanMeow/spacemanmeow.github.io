@@ -1,8 +1,8 @@
 # Build-time FAQ extraction — no manual generation step.
 #
-# 1. For each post in the current language, parse `**Q**` + `{:.faq-q}` blocks,
-#    inject a stable `id="faq-N"` anchor into the rendered paragraph, and expose
-#    the Q/A pairs as `page.faq_items` for the shared FAQPage JSON-LD.
+# 1. For each post in the current language, parse `**Q**` / `### Q` + `{:.faq-q}`
+#    blocks, render each question as a visible h3 with a stable `id="faq-N"`
+#    anchor, and expose the Q/A pairs as `page.faq_items` for the shared FAQPage JSON-LD.
 # 2. Build `site.data.faq_index` from App front matter (`faq:`) + parsed posts so
 #    /faq/ can render a lightweight question index linking to each answer.
 module Jekyll
@@ -23,6 +23,7 @@ module Jekyll
                 prev.sub(/\A#+\s*/, '')
               end
           if q && !q.empty?
+            out[-1] = "### #{q}\n" if prev.start_with?('**') && prev.end_with?('**') && prev.length > 4
             n += 1
             anchor = "faq-#{n}"
             out << "{:.faq-q ##{anchor}}\n"
