@@ -1,7 +1,7 @@
 ---
 date: 2026-05-12 09:00:00 +0800
-title: "Only Clock: A Flip Clock That Makes Any Screen Calm"
-description: "Best flip clock app for android 2026: Only Clock vs Flip Clock on animation, themes, white noise, widgets, focus timer and price."
+title: "Flip Clock App for Android: Only Clock Review (2026)"
+description: "Flip clock app for Android 2026: Only Clock review of flip animation, themes, white noise, home-screen widgets, focus timer and price against Flip Clock."
 layout: guide
 tags: [Only Clock, Flip Clock, Android, Best Apps]
 image: /assets/images/covers/best-only-clock-flip.webp

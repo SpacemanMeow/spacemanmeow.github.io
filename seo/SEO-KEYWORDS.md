@@ -1143,6 +1143,10 @@
 | flip clock with focus timer | Long-tail | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | 专注计时 |
 | use old phone as clock | Long-tail | P1 | 中 | 中 | App/Pillar | 已覆盖(app/pillar) | 竞品调研 | 闲置机当钟 |
 | minimalist flip clock | Long-tail | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | 极简 |
+| flip clock widget android | Long-tail | P1 | 中 | 高 | Guide | 已覆盖(clock-widget-android-flip-digital) | GSC实测 | 11 月 12 展现/1 点击/CTR 8.33%/pos 5.83 |
+| aesthetic clock widget | Long-tail | P1 | 低 | 中 | Guide | 已覆盖(clock-widget-android-flip-digital) | GSC实测 | 11 月 1 展现/0 点击 |
+| vertical clock widget android | Long-tail | P1 | 低 | 中 | Guide | 已覆盖(clock-widget-android-flip-digital) | GSC实测 | 11 月 1 展现/0 点击；布局需核对 |
+| best clock widget for android | Long-tail | P1 | 中 | 中 | Guide | 已覆盖(clock-widget-android-flip-digital) | GSC实测 | 11 月 1 展现/0 点击 |
 
 #### 品牌词 & 竞品替代词（en）
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
@@ -1208,6 +1212,8 @@
 |---|---|---|---|---|
 | 2026-11 | 竞品调研（web）+ 站内已覆盖 | （初版建库） | — | 绝对量待 Play Console/GSC 回填；中文竞品 翻页时钟(com.charm)/极简时钟 拦截词待在 vs/pillar 强化 |
 | 2026-11 | 12 篇 EN+ZH 正文逐词核对 | 竞品拦截词升权：Flip Clock (Soosu) / Fliqlo / Nightdream / ClockLab / Google Clock / Digital Clock Widget alternative、翻页时钟 替代、翻页时钟 哪个好、翻页桌面时钟 / 大字时钟 / 翻页时钟24H / 极简时钟 / 谷歌时钟 / Fliqlo 替代 | — | 本组 61 个词条（含拦截表按 / 拆分）在正文全部命中，0 未命中；原 47 个「已覆盖」复核无误；tutorial EN/ZH 共 16 张重复 alt、pillar 共 10 张重复 alt 去重并关键词化；4 条超长 description 压缩（346→157、199→140、175→147、197→70）；12 篇 description ≤160 字符、last_modified_at 齐；构建+htmlproofer 通过 |
+| 2026-12-01 | GSC 11 月 Only Clock 分析 + 词库补词 | 新增 `flip clock widget android` / `aesthetic clock widget` / `vertical clock widget android` / `best clock widget for android` 为 Long-tail，状态「待覆盖(clock-widget草稿)」；`best-only-clock-flip` 五语 title/description 改为查询优先 | — | EN 标杆草稿 `clock-widget-android-flip-digital` 已写入 `seo/drafts/`，check_article FAIL=0；封面未补，发布后转「已覆盖」并补基线 |
+| 2026-12-01 | `clock-widget-android-flip-digital` 五语发布 | 4 个 Long-tail 由「待覆盖(clock-widget草稿)」转「已覆盖(clock-widget-android-flip-digital)」；EN/zh/id/ms/th 五语同骨架落地 | — | 11 H2 / 9 FAQ H3 / 7 表五语一致；check_article 仅封面缺失 5 FAIL；完整构建 705 页、Pagefind 47264 词、hreflang 705 页、sitemap 705 loc；site_audit 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认），perf_budget 6 PASS；htmlproofer 45 failure 均为封面原图及缩略图缺失，补图后重跑 |
 
 ### 2.7.5 印尼语（id / Bahasa Indonesia，印度尼西亚）
 

@@ -1,7 +1,7 @@
 ---
 date: 2026-05-12 09:00:00 +0800
-title: "Only Clock: นาฬิกาพลิกที่ผ่อนคลายหน้าจอของคุณ"
-description: "แอปนาฬิกาพลิกที่ดีที่สุดสำหรับ Android 2026: Only Clock เทียบกับ Flip Clock ด้านแอนิเมชัน ธีม ไวท์นอยส์ วิดเจ็ต ตัวจับเวลาโฟกัส และราคา"
+title: "แอปนาฬิกาพลิก Android: รีวิว Only Clock (2026)"
+description: "แอปนาฬิกาพลิก Android 2026: รีวิว Only Clock เทียบ Flip Clock ด้านแอนิเมชัน ธีม ไวท์นอยส์ วิดเจ็ต ตัวจับเวลาโฟกัส และราคา เหมาะกับมือถือสำรองเป็นนาฬิกาตั้งโต๊ะ"
 layout: guide
 tags: [Only Clock, Flip Clock, Android, Best Apps]
 image: /assets/images/covers/best-only-clock-flip.webp

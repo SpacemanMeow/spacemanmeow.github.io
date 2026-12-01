@@ -1,7 +1,7 @@
 ---
 date: 2026-05-12 09:00:00 +0800
-title: "Only Clock: Jam Flip yang Menenangkan Skrin Anda"
-description: "Aplikasi jam flip terbaik untuk Android 2026: Only Clock vs Flip Clock tentang animasi, tema, white noise, widget, tetapan fokus, dan harga."
+title: "Aplikasi Jam Flip Android: Ulasan Only Clock (2026)"
+description: "Aplikasi jam flip Android 2026: Only Clock versus Flip Clock bagi animasi, tema, white noise, widget, pemasa fokus, dan harga. Sesuai untuk telefon ganti."
 layout: guide
 tags: [Only Clock, Flip Clock, Android, Best Apps]
 image: /assets/images/covers/best-only-clock-flip.webp

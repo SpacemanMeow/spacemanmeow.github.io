@@ -61,11 +61,13 @@
 | 2026-12-01 | PASS（5 语 / 690 页；Pagefind 45330 词） | PASS（691 文件 / 3014 内链 / 0 failure） | 71/71 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`cpu-monitoring-principles` 5 语同骨架上线；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 690 页 / sitemap 690 loc / 6 条 hreflang × 690 页 |
 | 2026-12-01 | PASS（5 语 / 695 页；Pagefind 46139 词） | PASS（696 文件 / 4032 内链 / 0 failure） | 72/72 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`floating-window-assistive-touch-principles` 5 语同骨架上线；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 695 页 / sitemap 695 loc / 6 条 hreflang × 695 页 |
 | 2026-12-01 | PASS（5 语 / 700 页；Pagefind 46713 词） | PASS（701 文件 / 4047 内链 / 0 failure） | 73/73 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`budget-management-why-it-fails` 5 语同骨架上线；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 700 页 / sitemap 700 loc / 6 条 hreflang × 700 页 |
+| 2026-12-01 | PASS（5 语 / 705 页；Pagefind 47264 词） | FAIL（706 文件 / 4060 内链 / 45 failure，均为 `clock-widget-android-flip-digital` 封面原图及缩略图缺失） | 74/74 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`clock-widget-android-flip-digital` 5 语同骨架上线（11 锚点 / 9 FAQ H3 / 7 表）；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认），perf_budget 6 PASS | 705 页 / sitemap 705 loc / 6 条 hreflang × 705 页 |
 
 逐次执行记录（Phase 0–5、G1–G11 分批、th/ms 全量等）见 `SITE-AUDIT.md` §8 与 git 提交历史，不在本文档逐批留存。**D12 在 `SKIP_PAGEFIND=1` 快速构建下 FAIL 是已知假阳性，不计入基线。**
 
 ## 5. 待办 / 阻塞 / 风险
 
 - **待办**：核实 `widget catatan keuangan` 产品口径后决定落地或删除词条。
-- **阻塞**：无。
+- **待办**：补 `assets/images/covers/clock-widget-android-flip-digital.webp`（1920×1080 WebP）后重跑 `check_article.py` 与完整构建 + htmlproofer，再由用户手动在 GSC「网址检查 → 请求编入索引」提交五语 URL。
+- **阻塞**：封面原图缺失；`check_article.py` 五语各 1 FAIL，htmlproofer 45 failure 全部是该封面原图及缩略图缺失。
 - **风险**：所有语言一律以 EN 骨架为准，由 D18 逐篇硬校验；新增语言沿用同套流程。Pagefind 对 zh / th / ms 不支持 stemming（仅影响词形召回，不阻断发布）。
