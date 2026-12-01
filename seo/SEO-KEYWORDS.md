@@ -1612,6 +1612,7 @@
 |---|---|---|---|---|
 | 2026-11 | 竞品调研（web）+ 站内已覆盖 | （初版建库） | — | 绝对量待 Play Console/GSC 回填；中文竞品 小米悬浮球/辅助触控 拦截词待在 vs/pillar 强化 |
 | 2026-11 | 12 篇 EN+ZH 正文逐词核对 | 竞品拦截词升权：Easy Touch / Floatify / Button Mapper / Simple Control alternative、辅助触控 替代、assistive touch 中文 替代、小米悬浮球 / 苹果辅助触控 / 小白点 / 按钮大师 / 悬浮助手SoftCircle / 白开水悬浮助手 / fooview悬浮球 / 龙珠悬浮窗 替代 | — | 本组 57 个词条（含拦截表按 / 拆分）在正文全部命中，0 未命中；原 44 个「已覆盖」复核无误（基线 31 词未命中，经 6 批实质扩写铺入正文/meta/alt）；13 行竞品拦截词升权（4 个 EN 竞品词 + 9 行 ZH 拦截词，共 14 词）；12 篇 description 全部改写关键词化，其中 6 条超长压缩（397→158、233→100、193→141、187→147、174→149、161→144）；18 张 alt 改写（tutorial EN/ZH 共 6 张重复 alt 去重、pillar 共 6 张关键词化）；新增 10 个实质 H2（EN/ZH 各 5）；12 篇 description ≤160 字符、last_modified_at 齐、alt 无重复；构建+htmlproofer 通过 |
+| 2026-12-01 | 新增 `floating-window-assistive-touch-principles` 五语原理指南 | 不新增词条；为已覆盖的悬浮窗、悬浮球、辅助触控、悬浮助手、单手助手与竞品替代词补原理链路页 | — | EN 标杆定骨架，zh/id/ms/th 从 EN 逐行本地化；14 个锚点、10 个 FAQ H3、7 张表与章节行位五语一致；无手写 TOC 与手写相关文章列表；封面 1920×1080 WebP 已补；完整构建 695 页 / Pagefind 46139 词 / 4032 内链 0 failure / 教研 88 PASS 0 FAIL 0 WARN；hreflang 与 sitemap 由 `i18n_postprocess.py` 生成 |
 
 
 ### 2.10.5 印尼语（id / Bahasa Indonesia，印度尼西亚）

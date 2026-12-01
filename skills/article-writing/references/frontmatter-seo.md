@@ -53,4 +53,5 @@ Page：`layout` / `permalink` / `nav` / `lang` / `description`，非 EN 页面�
 
 - EN 内链用 `/...`；非 EN 内链用 `/<lang>/...`，如 `/zh/glossary/...`、`/zh/apps/cpu-monitor/`。
 - 非 EN 正文不得出现 EN 内链；EN 正文不得出现非 EN 前缀。
+- 同 tag 的站内文章与父 app 页由 `related-posts.html` 自动匹配，不在正文手写“延伸阅读/相关文章”列表；`guide.html`、`post.html`、`docs.html` 均已 include。术语页等非 posts 内链按需手写。
 - 不手工改 hreflang、canonical、sitemap；由 `scripts/i18n_postprocess.py` 自动注入。
