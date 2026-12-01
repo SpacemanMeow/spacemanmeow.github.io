@@ -60,6 +60,7 @@
 | 2026-11-18 | PASS（5 语 / 675 页；Pagefind 37247 词） | PASS（676 文件 / 1292 内链 / 0 failure） | 70/70 文章·11/11 应用·9/9 页面·27/27 术语 五语对称；D01–D20 PASS | 675 页 / sitemap 675 loc / 6 条 hreflang × 675 页 |
 | 2026-12-01 | PASS（5 语 / 690 页；Pagefind 45330 词） | PASS（691 文件 / 3014 内链 / 0 failure） | 71/71 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`cpu-monitoring-principles` 5 语同骨架上线；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 690 页 / sitemap 690 loc / 6 条 hreflang × 690 页 |
 | 2026-12-01 | PASS（5 语 / 695 页；Pagefind 46139 词） | PASS（696 文件 / 4032 内链 / 0 failure） | 72/72 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`floating-window-assistive-touch-principles` 5 语同骨架上线；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 695 页 / sitemap 695 loc / 6 条 hreflang × 695 页 |
+| 2026-12-01 | PASS（5 语 / 700 页；Pagefind 46713 词） | PASS（701 文件 / 4047 内链 / 0 failure） | 73/73 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`budget-management-why-it-fails` 5 语同骨架上线；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 700 页 / sitemap 700 loc / 6 条 hreflang × 700 页 |
 
 逐次执行记录（Phase 0–5、G1–G11 分批、th/ms 全量等）见 `SITE-AUDIT.md` §8 与 git 提交历史，不在本文档逐批留存。**D12 在 `SKIP_PAGEFIND=1` 快速构建下 FAIL 是已知假阳性，不计入基线。**
 

@@ -77,6 +77,7 @@
 | expense tracker | Head | P2 | 高 | 低 | Pillar | 已覆盖(glossary) | 站内已覆盖 | Glossary 命中 AI |
 | money tracker | Head | P2 | 高 | 中 | Pillar | 已覆盖(pillar-money-tracker) | GSC实测 | App 第一搜索词；T-36 独立支柱页 |
 | budgeting app | Head | P2 | 中 | 中 | Pillar | 待覆盖 | 竞品调研 | 同义变体 |
+| budget management | Head | P2 | 中 | 中 | Guide/Glossary | 已覆盖(budget-why-it-fails/glossary) | GSC实测 | 11 月 1013 展现 / 0 点击；原因与修复指南承接 |
 
 #### Middle（中词，P1，vs/Best/Alternatives 抢）
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
@@ -128,7 +129,7 @@
 | 记账软件 | Head | P2 | 高 | 中 | Pillar | 已覆盖(pillar-zh) | 站内已覆盖 | 品类根词 |
 | 记账应用 | Head | P2 | 高 | 中 | Pillar/Glossary | 已覆盖(pillar-zh/glossary) | 站内已覆盖 | 同义根词 |
 | 记账app | Head | P2 | 高 | 中 | App/Pillar | 已覆盖(app-zh) | 站内已覆盖 | 移动场景 |
-| 预算管理 | Head | P2 | 中 | 中 | Pillar/Glossary | 已覆盖(pillar-zh/glossary) | 站内已覆盖 | 第二品类 |
+| 预算管理 | Head | P2 | 中 | 中 | Pillar/Glossary | 已覆盖(pillar-zh/glossary/budget-why-it-fails-zh) | 站内已覆盖 | 第二品类 |
 | 记账 | Head | P2 | 高 | 低 | Pillar | 已覆盖(pillar-zh) | 站内已覆盖 | 极短根词 |
 
 #### Middle（中词，P1，vs/Best/Alternatives 抢）
@@ -191,6 +192,7 @@
 | 2026-11-06 | 站内 `/id/` 内容落地（47 个印尼语内容源）+ D09 归一化逐词核对 | §2.1.5 共 52 词：**51 词**由「待覆盖」改为「已覆盖(id)」；1 词 `widget catatan keuangan` 因产品功能口径未确认而合规挂起 | — | 逐词与 ID 正文归一化核对后才标「已覆盖」，D09 11 组 MISS=0；Head/Middle/Long-tail/竞品拦截词均按本地检索证据落地，非 en/zh 直译 |
 | 2026-11-07 | Google Play `hl=ms&gl=MY` 在架说明 + 大马本地评测（StashAway.my / RinggitWise / CelcomDigi / Mr Money TV / FMT） + DOSM 家庭支出统计 | **建立 `ms` 马来语词表（§2.1.6）**：29 词（Head 6 / Middle 8 / Long-tail 8 / 品牌与竞品 7），含 `aplikasi catatan kewangan` / `aplikasi bajet` / `aplikasi kewangan tanpa akaun` / `cap jari` / `sandaran Google Drive dan WebDAV` | 不收录银行自动同步、LHDN 自动报税、resit OCR（产品不具备，合规挂起） | 从 `id` 骨架逐行本地化落地 69 posts + 11 App + 27 术语 + 8 结构页；`GoPay/OVO/DANA/QRIS`→`DuitNow QR/Touch 'n Go eWallet/GrabPay/Boost`、`Rp/Rupiah`→`RM/Ringgit`；逐词核对后 29/29 标「已覆盖(ms)」，D09 MISS=0 |
 | 2026-11-18 | GSC 实测 `money tracker` 为 App 第一搜索词 + T-36 独立支柱页落地 | 新增 `money tracker` 为 Head 词并标「已覆盖(pillar-money-tracker)」；5 语同骨架页面上线 | — | 新页只承接定义与选型意图，不抢 `expense tracker` / `budget app` 主吃页；D17/D18 骨架与目录行位全语言一致 |
+| 2026-12-01 | GSC 11 月预算簇（79 词 / 1352 展现 / 0 点击；`budget management` 1013 展现 / pos 56.4） | 新增 `budget management` 为 Head 词并标「已覆盖(budget-why-it-fails/glossary)」；中文 `预算管理` 覆盖列补 `budget-why-it-fails-zh` | — | EN/zh/id/ms/th 五语同骨架原因型指南上线；12 锚点、9 FAQ H3、6 表五语一致，无手写 TOC 与相关文章列表；封面 1920×1080 WebP 已补，htmlproofer 701 文件/4047 内链 0 failure，site_audit 88 PASS 0 FAIL 0 WARN |
 | 实测数据 | Play Console / GSC 导出后在 `SEO-METRICS.md` 分析，不在本库设占位行 | | | |
 
 **回填字段模板**（每条关键词补充两列，月度更新）：
