@@ -262,10 +262,10 @@ def check_i18n(a):
         eh = [k for k in es if k in ('H2','H3')]
         th = [k for k in ts if k in ('H2','H3')]
         if eh != th: hbad.append((f, len(eh), len(th)))
-        # TOC 比条目数（H2 序列已由 I18N-15 校验，条目文字本就随语言不同）
+        # TOC 由 auto_toc 过滤器从 h2[id] 自动生成，正文不得手写 TOC 条目
         etoc = [i for i,l in enumerate(el) if TOCRE.match(l)]
         ttoc = [i for i,l in enumerate(tl) if TOCRE.match(l)]
-        if len(etoc) != len(ttoc): tbad.append((f, len(etoc), len(ttoc)))
+        if etoc or ttoc: tbad.append((f, len(etoc), len(ttoc)))
         alts = {x[0] for x in IMGSET.findall(TXT[e])}
         hit = [x[0] for x in IMGSET.findall(t) if x[0] in alts]
         if hit: copied.append((f, hit[0]))
@@ -274,7 +274,7 @@ def check_i18n(a):
     a.chk('I18N', 'I18N-14', '插图 alt 已本地化（未照抄 EN）', not copied, f'{len(copied)} 篇 {copied[:2]}')
     a.chk('I18N', 'I18N-15', '文章 H2/H3 层级序列与 EN 一致', not hbad, f'{len(hbad)} 篇 {hbad[:2]}')
     a.chk('I18N', 'I18N-16', '文章结构块序列与 EN 一致', not sbad, f'{len(sbad)} 篇 {sbad[:2]}')
-    a.chk('I18N', 'I18N-17', '文章目录（TOC）与 EN 一致', not tbad, f'{len(tbad)} 篇 {tbad[:2]}')
+    a.chk('I18N', 'I18N-17', '文章未手写 TOC（目录由布局自动生成）', not tbad, f'{len(tbad)} 篇 {tbad[:2]}')
     a.chk('I18N', 'I18N-18', '图片插入行序与 EN 一致', not pos, f'{len(pos)} 篇 {pos[:2]}')
 
     # tagline 信息量与显示宽度

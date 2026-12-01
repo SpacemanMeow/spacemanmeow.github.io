@@ -13,19 +13,6 @@ doc_order: 11
 doc_app: system-monitor
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [View Hardware Info](#view-hardware-info)
-- [Battery Health](#battery-health)
-- [Overheat Alarm](#overheat-alarm)
-- [Floating Window](#floating-window)
-- [Home-screen Widgets](#home-screen-widgets)
-- [Settings](#settings)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 System Monitor is a paid, one-time Android tool for [read-only hardware info detection](/glossary/what-is-a-system-monitor/) that reports CPU temperature and frequency, per-core usage, storage, memory, battery health and camera capabilities without cleaning junk or boosting RAM. It has no account and no app lock, and its floating window and CPU/Battery/RAM/ROM/Combine widgets keep live stats visible. This guide walks from the first launch through hardware info, battery curves, the overheat alarm, the floating overlay and home-screen widgets — all read-only.

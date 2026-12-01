@@ -58,11 +58,15 @@
     );
     var tocUi = window.SITE_UI || {};
     var tocSkip = tocUi.table_of_contents || 'Table of Contents';
+    var tocTitles = [tocSkip, 'Table of Contents'];
+    function isInlineTocHeading(h) {
+      return tocTitles.indexOf(h.textContent.trim()) !== -1;
+    }
 
-    // 正文内手写 TOC 标题打标：宽屏 CSS 隐藏，避免与左栏重复
+    // 兼容遗留手写 TOC 标题：打标后由旧版 CSS 规则隐藏，避免与左栏重复
     heads.forEach(function (h) {
       if (h.parentElement === tocContent && h.nextElementSibling &&
-          h.nextElementSibling.tagName === 'UL' && h.textContent.trim() === tocSkip) {
+          h.nextElementSibling.tagName === 'UL' && isInlineTocHeading(h)) {
         h.classList.add('is-inline-toc');
       }
     });
@@ -70,8 +74,8 @@
     var listHtml = '';
 
     heads.forEach(function (h) {
-      // 跳过正文内手写的 TOC 标题本身（其文本等于本地化“目录”）
-      if (h.textContent.trim() === tocSkip) return;
+      // 跳过正文内手写的 TOC 标题本身（本地化“目录”或字面 Table of Contents）
+      if (isInlineTocHeading(h)) return;
       var id = h.id;
       var title = h.textContent.trim();
       if (!id || !title) return;
@@ -90,7 +94,7 @@
       var active = null;
       for (var i = 0; i < heads.length; i++) {
         var h = heads[i];
-        if (h.textContent.trim() === tocSkip) continue;
+        if (isInlineTocHeading(h)) continue;
         if (h.getBoundingClientRect().top <= 140) active = h.id; else break;
       }
       anchors.forEach(function (a) {

@@ -14,20 +14,6 @@ doc_app: meow-money-manager
 glossary_terms: [what-is-budget-management, what-is-an-expense-tracker]
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Bookkeeping Features](#bookkeeping-features)
-- [Budget Management](#budget-management)
-- [Statistics and Analysis](#statistics-and-analysis)
-- [Asset Management](#asset-management)
-- [Ledger Management](#ledger-management)
-- [Recurring Transactions](#recurring-transactions)
-- [Expense Reimbursement](#expense-reimbursement)
-- [Settings](#settings)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Meow Money Manager is a cat-themed [expense tracker](/glossary/what-is-an-expense-tracker/) for personal financial management with 400+ cartoon icons, three transaction types — expenses, income and transfers — and 50+ currency symbols. It stores everything locally with no account, backs up to Google Drive, iCloud or WebDAV, and offers a five-language UI in Chinese, English, Indonesian, Thai and Portuguese. It is available on Android [Google Play Download](https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow&hl=en) and iOS [App Store Download](https://apps.apple.com/us/app/meow-money-manager/id1528852284). This guide walks from the first launch through bookkeeping, budgets, statistics, assets, ledgers, recurring entries and reimbursements.

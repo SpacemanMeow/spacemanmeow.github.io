@@ -13,20 +13,6 @@ doc_order: 4
 doc_app: meow-fm
 ---
 
-## Kandungan
-
-- [Pendahuluan Aplikasi](#pendahuluan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Memutar Suara Ambient](#memutar-suara-ambient)
-- [Tetapan Waktu Tidur](#tetapan-waktu-tidur)
-- [Putar Latar dan Skrin Mati](#putar-latar-dan-skrin-mati)
-- [Tema](#tema)
-- [Widget Skrin Utama](#widget-skrin-utama)
-- [Suara Percuma vs Premium](#suara-percuma-vs-premium)
-- [Tetapan](#tetapan)
-- [Senario Umum](#senario-umum)
-- [FAQ](#faq)
-
 ## Pendahuluan Aplikasi
 
 Meow FM adalah aplikasi [white-noise](/ms/glossary/what-is-white-noise/) bertema kucing untuk tidur, relaksasi, dan fokus. Putar suara ambient menenangkan untuk terlelap lebih cepat, fokus lebih lama, atau meredam ruangan berisik. Ini pemutar **white noise offline**: pustaka suara ada di peranti, sehingga **white noise untuk memblokir noise** tetap bekerja di pesawat atau skrin terkunci. Panduan ini berjalan dari putaran pertama Anda melalui **white noise dengan pemasa**, menumpuk trek ala **aplikasi suara hujan** di bawah gumaman rendah **aplikasi brown noise**, dan widget skrin utama — semua dari **aplikasi white noise kucing** yang tidak perlu akaun.

@@ -12,25 +12,6 @@ last_modified_at: 2026-12-01
 
 Pemantauan CPU menukarkan sampel sensor dan pembilang kernel kepada nombor yang boleh dijadikan tindakan: suhu datang daripada zon terma dan sensor bateri, frekuensi daripada dasar cpufreq, memori daripada ActivityManager Android, manakala amaran dan sejarah ialah semakan ambang serta rekod siri masa di atasnya. Monitor suhu CPU, monitor suhu telefon, monitor CPU multicore dan monitor sistem semuanya ialah pandangan terhadap satu timbunan pemerhatian read-only yang sama. Panduan ini mengikut dokumentasi rasmi untuk menjelaskan asal bacaan, maksudnya dan titik di mana ia berhenti menjadi boleh dipercayai, tanpa menggambarkan pemantauan sebagai helah penyejukan satu ketik.
 
-## Table of Contents
-
-- [Apakah pemantauan CPU itu](#what-cpu-monitoring-is)
-- [Bagaimana bacaan suhu CPU bergerak](#temperature-reading-path)
-- [Sumber suhu: zon terma, kulit dan bateri](#temperature-sources)
-- [Mengapa game, navigasi atau pengecasan menambah haba](#why-a-phone-heats-up)
-- [Frekuensi dan multicore: mengapa purata menyembunyikan cerita](#frequency-and-multicore)
-- [Beban, memori dan bateri: konteks selain suhu](#load-memory-and-battery)
-- [Pengehadan dan ruang haba](#throttling-and-headroom)
-- [Amaran dan sejarah: daripada bacaan kepada tindakan](#alerts-and-history)
-- [Tetingkap terapung dan widget: data kekal di skrin](#overlay-and-widgets)
-- [Mengapa dua telefon menunjukkan bacaan berbeza](#why-readings-differ)
-- [Cara menilai aplikasi monitor CPU](#judging-a-cpu-monitor)
-- [Apa yang ditunjukkan oleh CPU Monitor](#what-cpu-monitor-shows)
-- [Soalan Lazim](#faq)
-- [Glosari](#glossary)
-- [Rujukan](#references)
-- [Bacaan lanjut](#further-reading)
-
 ## Apakah pemantauan CPU itu: definisi, batas dan kekeliruan biasa
 {: #what-cpu-monitoring-is}
 

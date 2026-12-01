@@ -14,20 +14,6 @@ doc_app: meow-money-manager
 glossary_terms: [what-is-budget-management, what-is-an-expense-tracker]
 ---
 
-## Kandungan
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Ciri Pencatatan](#ciri-pencatatan)
-- [Pengurusan Bajet](#pengurusan-bajet)
-- [Statistik dan Analisis](#statistik-dan-analisis)
-- [Pengurusan Aset](#pengurusan-aset)
-- [Pengurusan Buku Kas](#pengurusan-buku-kas)
-- [Transaksi Berulang](#transaksi-berulang)
-- [Tuntutan balik Perbelanjaan](#tuntutan-balik-perbelanjaan)
-- [Tetapan](#tetapan)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Meow Money Manager adalah [aplikasi catatan kewangan](/ms/glossary/what-is-an-expense-tracker/) bergaya kartun comel untuk **kelola kewangan peribadi**. Dengan antara muka bertema kucing, ia memadukan reka bentuk comel dan ciri lengkap supaya Anda mudah mengatur kewangan. UI-nya multi-bahasa — Cina, Inggeris, Malaysia, Thai, dan Portugis — dan tersedia di Android [Muat turun Google Play](https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow&hl=en) maupun iOS [Muat turun App Store](https://apps.apple.com/us/app/meow-money-manager/id1528852284).

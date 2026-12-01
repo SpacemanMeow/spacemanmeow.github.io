@@ -13,21 +13,6 @@ doc_order: 3
 doc_app: floating-assistant
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Grant Overlay & Accessibility](#grant-overlay--accessibility)
-- [Enable and Move the Ball](#enable-and-move-the-ball)
-- [Ball Actions](#ball-actions)
-- [App Shortcuts](#app-shortcuts)
-- [System Toggle Widgets](#system-toggle-widgets)
-- [Resize, Color, Dock](#resize-color-dock)
-- [One-handed Use](#one-handed-use)
-- [Free vs Pro](#free-vs-pro)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Floating Assistant adds a [floating ball](/glossary/what-is-a-floating-window/) to Android for quick app launches, system toggles and one-handed control of a large phone, with 8 action slots drawn from 15 possible actions and 11 home-screen toggle widgets. The ball docks to either edge, every slot can be remapped, and shortcuts cover apps and the dialer — there is no contacts shortcut. This guide walks from the first launch through overlay and Accessibility permissions, moving and resizing the ball, mapping actions and the free/Pro split, with a plain explanation of what those permissions allow.

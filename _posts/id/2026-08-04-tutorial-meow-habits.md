@@ -13,20 +13,6 @@ doc_order: 5
 doc_app: meow-habits
 ---
 
-## Daftar Isi
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Menambahkan Kebiasaan](#menambahkan-kebiasaan)
-- [Check-in Harian](#check-in-harian)
-- [Pengingat](#pengingat)
-- [Streak dan Tren](#streak-dan-tren)
-- [Edit, Arsip, atau Hapus](#edit-arsip-atau-hapus)
-- [Cadangan dan Ekspor](#cadangan-dan-ekspor)
-- [Pengaturan](#pengaturan)
-- [Skenario Umum](#skenario-umum)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Meow Habits adalah **[aplikasi habit tracker](/id/glossary/what-is-a-habit-tracker/)** bergaya imut sekaligus pembangun rutinitas untuk Android dan iOS, dengan 500+ ikon, streak, grafik, dan peta panas kalender untuk membangun kebiasaan baik maupun menghentikan yang buruk. Aplikasi ini bekerja tanpa akun dan sepenuhnya offline, sementara ekspor CSV dan cadangan WebDav menjaga riwayat tetap milik Anda. Versi gratis memuat hingga 5 kebiasaan; VIP membuka jumlah tanpa batas, mode gelap, kunci aplikasi, dan ekspor CSV.

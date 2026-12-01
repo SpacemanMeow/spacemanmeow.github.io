@@ -13,20 +13,6 @@ doc_order: 4
 doc_app: meow-fm
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Play an Ambient Sound](#play-an-ambient-sound)
-- [Sleep Timer](#sleep-timer)
-- [Background & Off-screen Playback](#background--off-screen-playback)
-- [Theme](#theme)
-- [Home-screen Widgets](#home-screen-widgets)
-- [Free vs Premium Sounds](#free-vs-premium-sounds)
-- [Settings](#settings)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Meow FM is a cat-themed [white-noise](/glossary/what-is-white-noise/) app for sleep, relaxation and focus with 15+ offline ambient sounds and a timer slider from 0 to 60 minutes that auto-stops playback. The sound library lives on the device, so it works on a plane or with the screen locked, and no account is needed. This guide walks from your first loop through setting the timer, playing sounds in the background, switching themes, placing home-screen widgets and unlocking premium scenes.

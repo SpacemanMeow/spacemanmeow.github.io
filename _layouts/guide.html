@@ -48,7 +48,7 @@ layout: default
         {%- include post-toc-aside.html -%}
         <div class="post__inner">
         <div class="post__content faq-list">
-          {{ content }}
+          {{ content | auto_toc: site.data.ui[lang].table_of_contents }}
         </div>
 
         {%- include related-posts.html -%}

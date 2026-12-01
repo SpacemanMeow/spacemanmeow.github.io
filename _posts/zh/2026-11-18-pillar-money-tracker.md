@@ -14,14 +14,6 @@ lang: zh
 
 很多人以为查银行 App 的余额就算记账了，其实两者解决的是不同问题：银行告诉你"现在有多少钱"，而记账追踪告诉你"这个月的钱被什么吃掉了"。前者是一张静态快照，后者是一条带着分类和时间维度的流水。真正让人改变消费习惯的，往往不是余额数字，而是"原来我在外卖上花了这么多"这类被整理出来的事实。
 
-## Table of Contents
-
-- [Money tracker 是什么](#what-a-money-tracker-is)
-- [应该记录什么](#what-to-track)
-- [如何看懂数字](#how-to-read-the-numbers)
-- [如何选择](#how-to-choose)
-- [常见问题](#faq)
-
 ## Money tracker 是什么
 {: #what-a-money-tracker-is}
 

@@ -13,20 +13,6 @@ doc_order: 5
 doc_app: meow-habits
 ---
 
-## Kandungan
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Menambahkan Tabiat](#menambahkan-tabiat)
-- [Check-in Harian](#check-in-harian)
-- [Peringatan](#peringatan)
-- [Streak dan Trend](#streak-dan-trend)
-- [Edit, Arsip, atau Padam](#edit-arsip-atau-padam)
-- [Sandaran dan Eksport](#sandaran-dan-eksport)
-- [Tetapan](#tetapan)
-- [Senario Umum](#senario-umum)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Meow Habits adalah **[aplikasi habit tracker](/ms/glossary/what-is-a-habit-tracker/)** comel sekaligus pembangun rutinitas untuk Android dan iOS. Bangun tabiat baik dan hentikan tabiat buruk dengan streak, graf, dan peta panas kalendar. Aplikasi ini bekerja sebagai **habit tracker tanpa akaun** dan **aplikasi habit tracker offline**: pencatatan tidak perlu pendaftaran maupun isyarat, dan **habit tracker dengan eksport CSV** serta **habit tracker dengan sandaran WebDav** menjaga sejarah tetap milik Anda. Panduan cara pakai aplikasi habit tracker ini memandu dari pembukaan pertama, lewat **habit tracker dengan widget** dan **habit tracker dengan peringatan**, hingga membaca trend Anda sendiri.

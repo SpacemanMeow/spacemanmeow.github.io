@@ -13,21 +13,6 @@ doc_order: 3
 doc_app: floating-assistant
 ---
 
-## Daftar Isi
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Berikan Overlay dan Aksesibilitas](#berikan-overlay-dan-aksesibilitas)
-- [Aktifkan dan Pindahkan Bola](#aktifkan-dan-pindahkan-bola)
-- [Aksi Bola](#aksi-bola)
-- [Pintasan Aplikasi](#pintasan-aplikasi)
-- [Widget Toggle Sistem](#widget-toggle-sistem)
-- [Ukuran, Warna, Dock](#ukuran-warna-dock)
-- [Penggunaan Satu Tangan](#penggunaan-satu-tangan)
-- [Gratis vs Pro](#gratis-vs-pro)
-- [Skenario Khas](#skenario-khas)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Floating Assistant menambahkan **[bola melayang](/id/glossary/what-is-a-floating-window/)** ke Android untuk peluncuran aplikasi cepat, toggle sistem, dan kendali satu tangan pada ponsel besar. Bola bertambat di tepi kiri atau kanan, setiap slot bisa dipetakan ulang, dan pintasan mencakup aplikasi serta aksi sistem — meski tidak ada pintasan kontak. Panduan ini berjalan dari peluncuran pertama melalui izin overlay dan Aksesibilitas, delapan slot aksi, sebelas widget toggle, hingga pembagian gratis dan Pro, dengan penjelasan apa yang boleh dan tidak boleh dilakukan izin tersebut.

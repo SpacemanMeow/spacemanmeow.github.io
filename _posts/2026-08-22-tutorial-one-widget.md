@@ -13,20 +13,6 @@ doc_order: 9
 doc_app: one-widget
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Browse the 4 Styles](#browse-the-4-styles)
-- [Add a Widget](#add-a-widget)
-- [Configure a Widget](#configure-a-widget)
-- [Quick Toggles](#quick-toggles)
-- [App Shortcuts](#app-shortcuts)
-- [Live Info Widgets](#live-info-widgets)
-- [Settings](#settings)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 One Widget packs 500+ customizable Android [home-screen widgets](/glossary/what-is-a-home-screen-widget/) in four styles — One UI, Nothing, Glass and Material You — plus 11 quick toggles and app shortcuts, with no account needed. It ships as two apps: a free lite build with only One UI and a paid full build with all four styles, installed from Google Play rather than an in-app purchase. This guide walks from the four-tab gallery through adding, configuring and placing widgets, toggles and live clock, calendar and battery info.

@@ -12,25 +12,6 @@ last_modified_at: 2026-12-01
 
 CPU 监测的本质，是把设备传感器与内核计数转换成用户看得懂的数字：温度来自热区与电池传感器，频率来自 cpufreq 策略，内存来自 Android 的 ActivityManager，告警与历史则是对这些读数的阈值判断和时间序列记录。手机cpu温度、cpu温度监控、多核cpu监控与系统监测看似相似，其实都是这套只读观测能力的不同切面。下面按官方文档讲清数据从哪里来、能说明什么、不能说明什么，不把监测工具包装成"一键降温"的魔法。
 
-## Table of Contents
-
-- [CPU 监测是什么：定义、边界与常见误解](#what-cpu-monitoring-is)
-- [一条 CPU 温度读数经过哪些层](#temperature-reading-path)
-- [温度数据来源：热区、皮肤温度与电池温度](#temperature-sources)
-- [为什么游戏、导航或充电时更容易发热](#why-a-phone-heats-up)
-- [频率与多核：为什么平均值会骗人](#frequency-and-multicore)
-- [负载、内存与电量：温度之外的佐证](#load-memory-and-battery)
-- [降频与热余量：从温度到性能变化](#throttling-and-headroom)
-- [告警与历史记录：把连续读数变成可行动信息](#alerts-and-history)
-- [悬浮窗与小组件：数据如何常驻屏幕](#overlay-and-widgets)
-- [误差来源：为什么两台手机读数不同](#why-readings-differ)
-- [如何判断一个 CPU 监测应用是否可信](#judging-a-cpu-monitor)
-- [CPU Monitor 呈现了哪些读数](#what-cpu-monitor-shows)
-- [常见问题](#faq)
-- [术语速查](#glossary)
-- [参考资料](#references)
-- [延伸阅读](#further-reading)
-
 ## CPU 监测是什么：定义、边界与常见误解
 {: #what-cpu-monitoring-is}
 

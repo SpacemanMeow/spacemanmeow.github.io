@@ -13,21 +13,6 @@ doc_order: 7
 doc_app: meow-mood-diary
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Log a Mood (One-tap)](#log-a-mood-one-tap)
-- [Full Mood Entry](#full-mood-entry)
-- [History Calendar](#history-calendar)
-- [Statistics & Trends](#statistics--trends)
-- [Daily Reminder](#daily-reminder)
-- [App Lock (VIP)](#app-lock-vip)
-- [Backup](#backup)
-- [Settings](#settings)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Meow Mood Diary is a private, offline [mood diary](/glossary/what-is-a-mood-tracker/) and journaling app for Android and iOS with 48 default emotions across 5 mood levels, 18 context tags and a month calendar painted with mood colors. One tap logs a mood, a second adds activities and a note, and nothing uploads to a server unless you choose Google Drive or WebDav backup. This guide walks from the first launch through one-tap and full entries, the history calendar, statistics, reminders, the VIP app lock and export.

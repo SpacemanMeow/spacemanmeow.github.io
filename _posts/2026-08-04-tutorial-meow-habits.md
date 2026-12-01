@@ -13,20 +13,6 @@ doc_order: 5
 doc_app: meow-habits
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Add a Habit](#add-a-habit)
-- [Daily Check-in](#daily-check-in)
-- [Reminders](#reminders)
-- [Streaks and Trends](#streaks-and-trends)
-- [Edit, Archive or Delete](#edit-archive-or-delete)
-- [Backup and Export](#backup-and-export)
-- [Settings](#settings)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Meow Habits is a cute [habit tracker](/glossary/what-is-a-habit-tracker/) and routine builder for Android and iOS with roughly 590 icons across 14 categories, streaks, charts and a calendar heatmap. It works with no account and offline, while CSV export and WebDav or Google Drive backup keep the history yours. This guide walks from the first launch through adding habits with daily, weekly, monthly or custom cycles, daily check-ins, reminders and reading your own trends.

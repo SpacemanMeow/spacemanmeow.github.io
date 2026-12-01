@@ -13,17 +13,6 @@ doc_order: 2
 doc_app: cross-hair
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Grant Overlay Permission](#grant-overlay-permission)
-- [Choose a Crosshair Style](#choose-a-crosshair-style)
-- [Customize Size, Color, Position](#customize-size-color-position)
-- [Use It in a Game](#use-it-in-a-game)
-- [Unlock More Styles](#unlock-more-styles)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Crosshair (Crosshair Aim) adds a [custom crosshair overlay](/glossary/what-is-a-crosshair/) to FPS games on Android with 80+ designs — 84 Basic and 63 Pro styles — and needs only the Draw over other apps permission, no root or Accessibility. Free users keep about 30 styles, with the rest available through a 24-hour reward ad or the Pro app, and scale runs from 50% to 300% with alpha from 30% to 100%. This guide walks from the first launch through granting the overlay permission, picking a style, tuning color and position, using the reticle in-game and unlocking more designs.

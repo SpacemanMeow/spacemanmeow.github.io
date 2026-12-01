@@ -13,20 +13,6 @@ doc_order: 9
 doc_app: one-widget
 ---
 
-## Daftar Isi
-
-- [Pendahuluan Aplikasi](#pendahuluan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Jelajahi 4 Gaya](#jelajahi-4-gaya)
-- [Menambahkan Widget](#menambahkan-widget)
-- [Mengonfigurasi Widget](#mengonfigurasi-widget)
-- [Quick Toggle](#quick-toggle)
-- [Shortcut Aplikasi](#shortcut-aplikasi)
-- [Widget Info Langsung](#widget-info-langsung)
-- [Pengaturan](#pengaturan)
-- [Skenario Umum](#skenario-umum)
-- [FAQ](#faq)
-
 ## Pendahuluan Aplikasi
 
 One Widget memuat **500+ widget layar utama Android yang dapat disesuaikan [widget layar utama](/id/glossary/what-is-a-home-screen-widget/)** dalam empat gaya — One UI, Nothing, Glass, dan Material You — plus shortcut aplikasi dan 11 quick toggle. Aplikasi ini bisa dipakai tanpa akun: jelajahi pustaka gaya, taruh preset, lalu ubah ukuran, warna latar, dan radius sudutnya. Tersedia dua build: aplikasi lite gratis dengan gaya One UI dan aplikasi full berbayar yang membuka keempat gaya tanpa pembelian dalam aplikasi.

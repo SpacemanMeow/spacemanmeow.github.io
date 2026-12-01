@@ -13,20 +13,6 @@ doc_order: 1
 doc_app: cpu-monitor
 ---
 
-## Daftar Isi
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [CPU Waktu Nyata](#cpu-waktu-nyata)
-- [Jendela Melayang](#jendela-melayang)
-- [Widget Layar Utama](#widget-layar-utama)
-- [Alarm Overheat](#alarm-overheat)
-- [Kurva Riwayat](#kurva-riwayat)
-- [Upgrade ke Pro](#upgrade-ke-pro)
-- [Pengaturan](#pengaturan)
-- [Skenario Khas](#skenario-khas)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 CPU Monitor menampilkan **suhu [CPU](/id/glossary/what-is-a-cpu-temperature-monitor/) dan frekuensi waktu nyata, RAM, baterai, dan penyimpanan** di Android dalam empat tab — CPU, SYSTEM, FLOATING, dan SENSOR — lengkap dengan jendela melayang, widget, alarm overheat, dan kurva riwayat. Alat ini read-only: ia membaca sensor thermal dan penghitung sistem tanpa root dan tidak mengubah data game maupun pengaturan sistem. Versi gratis menampilkan iklan, sementara Pro menghapusnya dan membuka toolset 'Powerful System Monitor'. Panduan ini menjelaskan arti tiap angka, bukan menjanjikan penurunan suhu.

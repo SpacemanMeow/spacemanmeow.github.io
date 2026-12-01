@@ -13,20 +13,6 @@ doc_order: 1
 doc_app: cpu-monitor
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Real-time CPU](#real-time-cpu)
-- [Floating Window](#floating-window)
-- [Home-screen Widgets](#home-screen-widgets)
-- [Overheat Alarm](#overheat-alarm)
-- [History Curves](#history-curves)
-- [Upgrade to Pro](#upgrade-to-pro)
-- [Settings](#settings)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 CPU Monitor shows real-time [CPU temperature](/glossary/what-is-a-cpu-temperature-monitor/) and frequency, RAM, battery and storage on Android, with a floating window, widgets, an overheat alarm and history curves across four tabs — CPU, SYSTEM, FLOATING and SENSOR. It is a read-only tool that reads thermal sensors and system counters without root, plus a CLEAN screen for app cache, and it never changes game data or system settings. This guide walks from the first launch through the floating window, overheat alarm thresholds, history curves, the home-screen widget layout and the cache-clean screen — explaining what the numbers mean rather than promising a temperature drop.

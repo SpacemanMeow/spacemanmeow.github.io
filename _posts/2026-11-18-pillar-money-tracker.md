@@ -12,14 +12,6 @@ lang: en
 
 A **money tracker** is an app or system for recording where your money comes from and where it goes. Unlike a bank dashboard, it does not just show balances; it turns everyday transactions into categories, totals and trends you can act on. This guide explains what to track, how to read the numbers and how to choose a tracker you will actually keep using.
 
-## Table of Contents
-
-- [What a money tracker is](#what-a-money-tracker-is)
-- [What to track](#what-to-track)
-- [How to read the numbers](#how-to-read-the-numbers)
-- [How to choose](#how-to-choose)
-- [FAQ](#faq)
-
 ## What a money tracker is
 {: #what-a-money-tracker-is}
 

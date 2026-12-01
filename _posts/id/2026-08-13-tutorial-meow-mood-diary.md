@@ -13,21 +13,6 @@ doc_order: 7
 doc_app: meow-mood-diary
 ---
 
-## Daftar Isi
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Catat Mood (Satu Ketuk)](#catat-mood-satu-ketuk)
-- [Entri Mood Lengkap](#entri-mood-lengkap)
-- [Kalender Riwayat](#kalender-riwayat)
-- [Statistik dan Tren](#statistik-dan-tren)
-- [Pengingat Harian](#pengingat-harian)
-- [Kunci Aplikasi (VIP)](#kunci-aplikasi-vip)
-- [Cadangan](#cadangan)
-- [Pengaturan](#pengaturan)
-- [Skenario Umum](#skenario-umum)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Meow Mood Diary adalah [buku harian mood](/id/glossary/what-is-a-mood-tracker/) dan aplikasi jurnal privat untuk Android dan iOS dengan lima kapsul mood di layar beranda, 48 emosi bawaan, dan 18 tag konteks. Satu ketuk mencatat mood, ketuk kedua menambah aktivitas dan catatan, sementara kalender berwarna, grafik pai, histogram bulanan, serta frekuensi emosi dan konteks membantu menemukan pola. Semua entri tersimpan hanya di perangkat tanpa akun; kunci aplikasi dan ekspor PDF adalah fitur VIP.

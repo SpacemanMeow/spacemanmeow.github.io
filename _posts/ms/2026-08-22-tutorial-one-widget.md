@@ -13,20 +13,6 @@ doc_order: 9
 doc_app: one-widget
 ---
 
-## Kandungan
-
-- [Pendahuluan Aplikasi](#pendahuluan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Jelajahi 4 Gaya](#jelajahi-4-gaya)
-- [Menambahkan Widget](#menambahkan-widget)
-- [Mengonfigurasi Widget](#mengonfigurasi-widget)
-- [Quick Toggle](#quick-toggle)
-- [Shortcut Aplikasi](#shortcut-aplikasi)
-- [Widget Info Terus](#widget-info-terus)
-- [Tetapan](#tetapan)
-- [Senario Umum](#senario-umum)
-- [FAQ](#faq)
-
 ## Pendahuluan Aplikasi
 
 **One Widget** adalah **[aplikasi widget skrin utama](/ms/glossary/what-is-a-home-screen-widget/)** Android dengan lebih **500+ pratetap** dalam empat gaya — One UI, Nothing, Glass, dan Material You — lengkap dengan pintasan aplikasi serta **11 quick toggle**, dan boleh digunakan terus tanpa akaun mahupun editor kod. Anda boleh memilih pratetap, menetapkan saiz grid sehingga **6x2**, kemudian menukar warna latar dan jejari sudut agar widget menyatu dengan pelancar peranti. Versi lite percuma memuat gaya One UI, manakala aplikasi penuh membuka keempat-empat gaya. Panduan ini menelusuri kitaran penuh dari galeri gaya, pemasangan dan konfigurasi widget, toggle, pintasan aplikasi, sehinggalah info jam, kalendar, dan bateri secara langsung.

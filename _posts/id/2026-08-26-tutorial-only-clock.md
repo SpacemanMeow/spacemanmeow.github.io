@@ -13,20 +13,6 @@ doc_order: 10
 doc_app: only-clock
 ---
 
-## Daftar Isi
-
-- [Pendahuluan Aplikasi](#pendahuluan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Tampilan Jam Flip](#tampilan-jam-flip)
-- [12/24-jam, Detik, Tanggal](#1224-jam-detik-tanggal)
-- [Widget Jam](#widget-jam)
-- [White Noise](#white-noise)
-- [Floating Clock](#floating-clock)
-- [Ponsel Cadangan sebagai Jam](#ponsel-cadangan-sebagai-jam)
-- [Free vs Pro](#free-vs-pro)
-- [Skenario Umum](#skenario-umum)
-- [FAQ](#faq)
-
 ## Pendahuluan Aplikasi
 
 Only Clock adalah **jam flip layar penuh [flip clock](/id/glossary/what-is-a-flip-clock/)** untuk Android dan iOS yang mengubah ponsel atau tablet menjadi jam meja atau samping tempat tidur, dengan 18 widget jam bertema, widget grid 1x1 hingga 4x2, animasi flip sekitar 600 ms per digit, dan white noise. Satu instalasi sekaligus mencakup meja, samping tempat tidur, dan layar utama tanpa aplikasi terpisah. Panduan ini menelusuri peluncuran pertama melalui pengaturan 12/24 jam, tema dan ukuran digit, widget, suara, serta mode melayang — termasuk cara memakai ponsel lama sebagai jam tanpa membiarkan layar terang penuh.

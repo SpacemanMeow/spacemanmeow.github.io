@@ -13,21 +13,6 @@ doc_order: 8
 doc_app: meow-todo-list
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Add a Task](#add-a-task)
-- [Subtasks](#subtasks)
-- [Reminders](#reminders)
-- [Calendar View](#calendar-view)
-- [Statistics](#statistics)
-- [Lists and Tags](#lists-and-tags)
-- [Backup and Sync](#backup-and-sync)
-- [CSV Export (VIP)](#csv-export-vip)
-- [Settings](#settings)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Meow Todo List is a cartoon-style task manager and [to-do list](/glossary/what-is-a-to-do-list/) for Android and iOS with four bottom tabs — Tasks, Calendar, Statistics and Settings — and a floating + button for quick capture anywhere. Tasks live on the phone with no account, free limits are 10 Books, 10 Tags and 15 subtasks per task, and the core includes reminders, a calendar view and Google Drive/WebDAV sync. This guide walks every screen from first launch to CSV export.

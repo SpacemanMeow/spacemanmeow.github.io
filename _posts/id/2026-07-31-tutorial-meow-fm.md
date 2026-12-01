@@ -13,20 +13,6 @@ doc_order: 4
 doc_app: meow-fm
 ---
 
-## Daftar Isi
-
-- [Pendahuluan Aplikasi](#pendahuluan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Memutar Suara Ambient](#memutar-suara-ambient)
-- [Pengatur Waktu Tidur](#pengatur-waktu-tidur)
-- [Putar Latar dan Layar Mati](#putar-latar-dan-layar-mati)
-- [Tema](#tema)
-- [Widget Layar Utama](#widget-layar-utama)
-- [Suara Gratis vs Premium](#suara-gratis-vs-premium)
-- [Pengaturan](#pengaturan)
-- [Skenario Umum](#skenario-umum)
-- [FAQ](#faq)
-
 ## Pendahuluan Aplikasi
 
 Meow FM adalah aplikasi [white-noise](/id/glossary/what-is-white-noise/) bertema kucing untuk tidur, relaksasi, dan fokus dengan pustaka lebih dari 15 suara ambient seperti hujan, badai petir, hutan, dan perapian. Pemutar ini sepenuhnya offline: setiap suara tersimpan di perangkat sehingga tetap bekerja di pesawat maupun saat layar terkunci. Pengatur waktu tidur 0–60 menit menghentikan pemutaran otomatis sebelum pagi, sementara widget layar utama memulai adegan dalam satu ketuk. Panduan ini menelusuri putaran pertama hingga tema dan opsi premium, tanpa memerlukan akun.

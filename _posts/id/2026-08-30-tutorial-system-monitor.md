@@ -13,19 +13,6 @@ doc_order: 11
 doc_app: system-monitor
 ---
 
-## Daftar Isi
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Lihat Info Hardware](#lihat-info-hardware)
-- [Kesehatan Baterai](#kesehatan-baterai)
-- [Alarm Overheat](#alarm-overheat)
-- [Jendela Melayang](#jendela-melayang)
-- [Widget Layar Utama](#widget-layar-utama)
-- [Pengaturan](#pengaturan)
-- [Skenario Khas](#skenario-khas)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 System Monitor adalah alat Android **berbayar satu kali** untuk [deteksi info hardware read-only](/id/glossary/what-is-a-system-monitor/) yang melaporkan suhu dan frekuensi CPU, penggunaan RAM dan storage, kesehatan baterai, serta kemampuan kamera — tanpa pernah membersihkan junk atau menambah RAM. Karena hanya membaca penghitung sistem, pencarian **system monitor android dengan cleaner dan booster** yang membawa Anda ke sini biasanya ingin dua hal: angka terpercaya dan cara menjadikannya tetap terlihat. Panduan ini berjalan dari peluncuran pertama melalui info hardware, kesehatan baterai, alarm overheat, overlay **system monitor dengan jendela melayang** dan widget layar utama — semua read-only, tanpa akun dan tanpa klaim pembersihan junk.

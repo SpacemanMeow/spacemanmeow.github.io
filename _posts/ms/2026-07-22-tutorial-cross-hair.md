@@ -13,17 +13,6 @@ doc_order: 2
 doc_app: cross-hair
 ---
 
-## Kandungan
-
-- [Pendahuluan Aplikasi](#pendahuluan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Beri Kebenaran Overlay](#beri-kebenaran-overlay)
-- [Pilih Gaya Bidik Silang](#pilih-gaya-bidik-silang)
-- [Pelarasan Ukuran, Warna, Posisi](#pelarasan-ukuran-warna-posisi)
-- [Gunakan di Game](#gunakan-di-game)
-- [Buka Lebih Banyak Gaya](#buka-lebih-banyak-gaya)
-- [FAQ](#faq)
-
 ## Pendahuluan Aplikasi
 
 Crosshair (Crosshair Aim) menambahkan **[overlay bidik silang tersuai](/ms/glossary/what-is-a-crosshair/)** ke game FPS di Android, dengan **80+ reka bentuk** untuk memperbaiki aim Anda — alat **custom crosshair Android** percuma yang berjalan tanpa root.

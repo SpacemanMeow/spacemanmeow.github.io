@@ -12,25 +12,6 @@ last_modified_at: 2026-12-01
 
 Pemantauan CPU mengubah sampel sensor dan penghitung kernel menjadi angka yang bisa ditindaklanjuti: suhu berasal dari zona termal dan sensor baterai, frekuensi dari kebijakan cpufreq, memori dari ActivityManager milik Android, sementara alarm dan riwayat adalah pemeriksaan ambang batas serta catatan deret waktu di atasnya. Monitor suhu CPU, monitor suhu ponsel, monitor CPU multicore android, dan monitor sistem adalah beberapa tampilan dari satu tumpukan observasi read-only yang sama. Panduan ini mengikuti dokumentasi resmi untuk menjelaskan dari mana angka berasal, apa artinya, dan kapan angka itu berhenti bisa diandalkan — tanpa membungkus pemantauan sebagai trik pendingin sekali ketuk.
 
-## Table of Contents
-
-- [Apa itu pemantauan CPU](#what-cpu-monitoring-is)
-- [Bagaimana angka suhu CPU sampai ke aplikasi](#temperature-reading-path)
-- [Sumber suhu: zona termal, suhu kulit, dan baterai](#temperature-sources)
-- [Mengapa gaming, navigasi, atau pengisian daya menimbulkan panas](#why-a-phone-heats-up)
-- [Frekuensi dan multicore: mengapa rata-rata menyembunyikan cerita](#frequency-and-multicore)
-- [Beban, memori, dan baterai: konteks di luar suhu](#load-memory-and-battery)
-- [Throttling dan thermal headroom: dari panas ke performa](#throttling-and-headroom)
-- [Alarm dan riwayat: mengubah bacaan jadi tindakan](#alerts-and-history)
-- [Jendela melayang dan widget: menjaga data tetap di layar](#overlay-and-widgets)
-- [Mengapa dua ponsel menunjukkan bacaan berbeda](#why-readings-differ)
-- [Cara menilai aplikasi pemantau CPU](#judging-a-cpu-monitor)
-- [Apa yang ditampilkan CPU Monitor](#what-cpu-monitor-shows)
-- [FAQ](#faq)
-- [Glosarium](#glossary)
-- [Referensi](#references)
-- [Bacaan lanjutan](#further-reading)
-
 ## Apa itu pemantauan CPU: definisi, batas, dan kekeliruan umum
 {: #what-cpu-monitoring-is}
 

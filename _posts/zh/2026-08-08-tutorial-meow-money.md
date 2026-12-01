@@ -14,20 +14,6 @@ doc_app: meow-money-manager
 glossary_terms: [what-is-budget-management, what-is-an-expense-tracker]
 ---
 
-## 目录
-
-- [应用简介](#应用简介)
-- [首次使用](#首次使用)
-- [记账功能](#记账功能)
-- [预算管理](#预算管理)
-- [统计与分析](#统计与分析)
-- [资产管理](#资产管理)
-- [账本管理](#账本管理)
-- [循环交易](#循环交易)
-- [费用报销](#费用报销)
-- [设置](#设置)
-- [常见问题](#常见问题)
-
 ## 应用简介
 
 Meow Money Manager（喵窝记账）是一款猫主题的可爱卡通风格[记账应用](/zh/glossary/what-is-an-expense-tracker/)，带 400+ 图标、三类交易、灵活预算、饼图柱状图统计、多账本、循环记账与 50+ 币种支持，帮你轻松管理个人财务。应用支持中文、英文、印尼语、泰语、葡萄牙语等多语言界面，安卓 [Google Play 下载](https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow&hl=en) 与 iOS [App Store 下载](https://apps.apple.com/us/app/meow-money-manager/id1528852284) 均可使用。

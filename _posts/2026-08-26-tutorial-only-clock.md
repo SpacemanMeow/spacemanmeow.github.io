@@ -13,20 +13,6 @@ doc_order: 10
 doc_app: only-clock
 ---
 
-## Table of Contents
-
-- [App Introduction](#app-introduction)
-- [First-time Use](#first-time-use)
-- [Flip Clock Display](#flip-clock-display)
-- [12/24-hour, Seconds, Date](#1224-hour-seconds-date)
-- [Clock Widgets](#clock-widgets)
-- [White Noise](#white-noise)
-- [Floating Clock](#floating-clock)
-- [Spare Phone as a Clock](#spare-phone-as-a-clock)
-- [Free vs Pro](#free-vs-pro)
-- [Typical scenarios](#typical-scenarios)
-- [FAQ](#faq)
-
 ## App Introduction
 
 Only Clock is a **full-screen [flip clock](/glossary/what-is-a-flip-clock/)** app for Android and iOS that turns any phone or tablet into a desk or nightstand clock; one install provides 18 themed clock widgets plus clock-grid widgets in 1x1, 2x1, 2x2, 4x1 and 4x2 sizes. Only Clock also serves as a **flip clock with white noise** and a widget source, so the desk, the nightstand and the home screen are covered without installing separate apps. This guide walks from the first launch through the 12/24-hour display, themes and digit size, then to widgets, sound and floating mode — including how to **use old phone as clock** without leaving the screen at full brightness.

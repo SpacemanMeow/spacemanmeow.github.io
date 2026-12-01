@@ -9,7 +9,7 @@
 | `date` | `YYYY-MM-DD HH:MM:SS +0800`，只出现在 front matter |
 | `title` | ≤60 字符，差异化，含目标词，不堆营销话术 |
 | `description` | 150–160 字符，含品牌与主词；不得有裸 `&`，必要时写 `and` 或 `&amp;` |
-| `layout` | `post` / `guide` / `docs`；guide 需 TOC，docs 需 `doc_order`/`doc_app` |
+| `layout` | `post` / `guide` / `docs`；三者目录均由 `auto_toc` 自动生成，正文不手写 TOC；docs 另需 `doc_order`/`doc_app` |
 | `tags` | 至少 1 个规范产品标签；五语统一英文品牌名 |
 | `image` 或 `cover` | 文章头图路径；文件名 slug 与封面一致时可用默认 `image:`，否则显式写 `cover:` |
 | `app_icon` | 相关 App 图标，便于 app⇄文章双向内链 |

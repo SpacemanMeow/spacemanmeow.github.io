@@ -13,21 +13,6 @@ doc_order: 8
 doc_app: meow-todo-list
 ---
 
-## Kandungan
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Menambahkan Tugasan](#menambahkan-tugasan)
-- [Subtugasan](#subtugasan)
-- [Peringatan](#peringatan)
-- [Paparan Kalendar](#paparan-kalendar)
-- [Statistik](#statistik)
-- [Daftar dan Tag](#daftar-dan-tag)
-- [Sandaran dan Penyegerakan](#sandaran-dan-penyegerakan)
-- [Eksport CSV (VIP)](#eksport-csv-vip)
-- [Tetapan](#tetapan)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Meow Todo List adalah pengurus tugasan bergaya kartun comel sekaligus **[aplikasi to-do list](/ms/glossary/what-is-a-to-do-list/)** untuk Android dan iOS. Ia membantu Anda mencatat tugasan dengan cepat dan meninjaunya per hari, minggu, bulan, atau daftar. Aplikasi ini juga berfungsi sebagai **aplikasi tugasan harian offline sederhana**: senarai tugasan tanpa akaun disimpan di telefon pintar, dan teras **aplikasi pengurus tugasan percuma** merangkumi daftar, peringatan, serta **aplikasi kalendar tugasan**. Panduan ini memandu setiap skrin, dari pembukaan pertama hingga **penyegerakan Google Drive** dan eksport CSV.

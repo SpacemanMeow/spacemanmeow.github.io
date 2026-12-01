@@ -12,25 +12,6 @@ last_modified_at: 2026-12-01
 
 CPU monitoring turns sensor samples and kernel counters into numbers people can act on: temperature comes from thermal zones and the battery sensor, frequency from cpufreq policies, memory from Android's ActivityManager, while alerts and history are threshold checks and time-series records built on top. A CPU temperature monitor, a phone temperature monitor, a multicore CPU monitor and a system monitor are all views of the same read-only observation stack. This guide follows the official documentation to explain where readings come from, what they mean and where they stop being reliable, without dressing monitoring up as a one-tap cooling trick.
 
-## Table of Contents
-
-- [What CPU monitoring is](#what-cpu-monitoring-is)
-- [How a CPU temperature reading travels](#temperature-reading-path)
-- [Temperature sources: thermal zones, skin and battery](#temperature-sources)
-- [Why gaming, navigation or charging adds heat](#why-a-phone-heats-up)
-- [Frequency and multicore: why averages hide the story](#frequency-and-multicore)
-- [Load, memory and battery: context beyond temperature](#load-memory-and-battery)
-- [Throttling and thermal headroom](#throttling-and-headroom)
-- [Alerts and history: turning readings into action](#alerts-and-history)
-- [Overlays and widgets: keeping data on screen](#overlay-and-widgets)
-- [Why two phones show different readings](#why-readings-differ)
-- [How to judge a CPU monitoring app](#judging-a-cpu-monitor)
-- [What CPU Monitor shows](#what-cpu-monitor-shows)
-- [FAQ](#faq)
-- [Glossary](#glossary)
-- [References](#references)
-- [Further reading](#further-reading)
-
 ## What CPU monitoring is: definition, limits and common mix-ups
 {: #what-cpu-monitoring-is}
 

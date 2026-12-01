@@ -13,21 +13,6 @@ doc_order: 7
 doc_app: meow-mood-diary
 ---
 
-## Kandungan
-
-- [Pengenalan Aplikasi](#pengenalan-aplikasi)
-- [Penggunaan Pertama](#penggunaan-pertama)
-- [Catat Mood (Satu Ketik)](#catat-mood-satu-ketik)
-- [Entri Mood Lengkap](#entri-mood-lengkap)
-- [Kalendar Sejarah](#kalendar-sejarah)
-- [Statistik dan Trend](#statistik-dan-trend)
-- [Peringatan Harian](#peringatan-harian)
-- [Kunci Aplikasi (VIP)](#kunci-aplikasi-vip)
-- [Sandaran](#sandaran)
-- [Tetapan](#tetapan)
-- [Senario Umum](#senario-umum)
-- [FAQ](#faq)
-
 ## Pengenalan Aplikasi
 
 Meow Mood Diary adalah [buku harian mood](/ms/glossary/what-is-a-mood-tracker/) dan aplikasi jurnal yang selamat serta peribadi, dengan antara muka bertema kucing yang menenangkan. Ia bekerja sebagai **aplikasi mood tracker offline** dan **aplikasi check-in harian**: satu ketik mencatat mood, ketik kedua menambahkan aktivitas dan catatan, dan bahagian lain panduan ini membincangkan kalendar, graf, kunci aplikasi pilihan, peringatan, serta cara mengeluarkan sejarah dari **aplikasi buku harian mood** yang tidak pernah meminta Anda mendaftar.

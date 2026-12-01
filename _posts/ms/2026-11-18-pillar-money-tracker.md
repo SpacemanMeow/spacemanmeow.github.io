@@ -12,14 +12,6 @@ lang: ms
 
 **Money tracker** ialah aplikasi atau sistem untuk merekod dari mana wang datang dan ke mana wang pergi. Ia bukan sekadar memaparkan baki, tetapi menukarkan transaksi harian kepada kategori, jumlah dan trend yang boleh diambil tindakan. Panduan ini menerangkan apa yang perlu direkod, cara membaca angka dan cara memilih tracker yang benar-benar digunakan setiap hari.
 
-## Table of Contents
-
-- [Apa itu money tracker](#what-a-money-tracker-is)
-- [Apa yang perlu direkod](#what-to-track)
-- [Cara membaca angka](#how-to-read-the-numbers)
-- [Cara memilih](#how-to-choose)
-- [FAQ](#faq)
-
 ## Apa itu money tracker
 {: #what-a-money-tracker-is}
 

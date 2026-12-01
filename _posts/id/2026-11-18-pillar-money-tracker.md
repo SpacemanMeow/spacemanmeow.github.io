@@ -12,14 +12,6 @@ lang: id
 
 **Money tracker** adalah aplikasi atau sistem untuk mencatat dari mana uang datang dan ke mana uang pergi. Aplikasi ini tidak hanya menampilkan saldo, tetapi mengubah transaksi harian menjadi kategori, total dan tren yang bisa ditindaklanjuti. Panduan ini menjelaskan apa yang perlu dicatat, cara membaca angkanya dan cara memilih tracker yang benar-benar dipakai setiap hari.
 
-## Table of Contents
-
-- [Apa itu money tracker](#what-a-money-tracker-is)
-- [Apa yang harus dicatat](#what-to-track)
-- [Cara membaca angkanya](#how-to-read-the-numbers)
-- [Cara memilih](#how-to-choose)
-- [FAQ](#faq)
-
 ## Apa itu money tracker
 {: #what-a-money-tracker-is}
 

@@ -1040,6 +1040,8 @@ a.tag:hover,
 
 .post__content ul, .post__content ol { margin: var(--space-5) 0 0; padding-left: var(--space-8); }
 .post__content li { margin: var(--space-3) 0; }
+.post__inline-toc ul { list-style: none; margin-left: 0; padding-left: 0; }
+.post__inline-toc li { margin-left: 0; }
 
 .post__content img {
   max-width: 100%;
@@ -1199,9 +1201,8 @@ a.tag:hover,
   .post-aside--left { justify-self: end; width: 100%; max-width: 320px; padding-left: var(--space-6); }
   .post-aside--right { justify-self: start; width: 100%; max-width: 360px; padding-right: var(--space-6); }
 
-  /* 宽屏由左栏 sticky 目录接管，隐藏正文内手写 TOC（标题 + 紧随的列表） */
-  .post__content > h2.is-inline-toc,
-  .post__content > h2.is-inline-toc + ul { display: none; }
+  /* 宽屏由左栏 sticky 目录接管，隐藏正文内自动生成的 TOC */
+  .post__inline-toc { display: none; }
 
   .post-aside { display: block; position: sticky; top: 104px; align-self: start; }
 
