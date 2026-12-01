@@ -77,6 +77,7 @@
 
 | Skill | 何时读 | 核心内容 |
 |---|---|---|
+| `article-writing` | 新增/改写文章、指南、术语页、草稿，准备 front matter/tags/cover/内链 | 写作全流程、中文风格红线、SEO/GEO、五语同源、文章级校验脚本 |
 | `site-build-deploy` | 改源文件后验证、跑/排查构建、CI 部署 | 构建 5 步、快速/完整构建、预览机制、CI、D12 假阳性 |
 | `release-notes` | 用户发来升级日志、更新 Release Note、处理 D20 | 日志→临时文件→补全 5 语→生成器→构建→审计 |
 | `seo-audit` | 改动后验收、跑 D01–D20、排查维度失败 | 审计脚本提取执行、结果判读、维度速查 |
@@ -187,7 +188,7 @@
 |---|---|
 | 改了图片/文章/CSS 要看效果 | `SKIP_PAGEFIND=1 bash scripts/build.sh` → 硬刷新 |
 | 用户发来升级日志 | 按 §7 流程整理进临时日志（补全 5 语译文）→ 跑生成器 → 构建 → 审计 |
-| 新增文章 | 按 EN 骨架写 `_posts/`，非 EN 同源本地化（红线 11）；带规范产品标签；`image` 指向封面；跑 D18/D19 |
+| 新增文章 | 先读 `skills/article-writing/SKILL.md`；草稿先行，按 EN 骨架写 `_posts/`，非 EN 同源本地化（红线 11）；带规范产品标签；`image` 指向封面；跑文章级校验与 D18/D19 |
 | 新增 App | 5 语各加 `_apps*/<slug>.md` + 图标/截图 + 封面；补齐全套页面/导航；必要时改 `SLUG_ALIASES` |
 | 新增语言 | `scripts/new-language.sh` 后逐项复核（§3 坑位），全量构建 + D03/D05/D06 |
 | 改 URL/permalink | 先查红线 1；改后必须全量构建 + 审计 + 考虑 301/重定向 |

@@ -1340,6 +1340,7 @@
 |---|---|---|---|---|
 | 2026-11 | 竞品调研（web）+ 站内已覆盖 | （初版建库） | — | 绝对量待 Play Console/GSC 回填；中文竞品 CPU-Z 中文/鲁大师 拦截词待在 vs/pillar 强化 |
 | 2026-11 | 12 篇 EN+ZH 正文逐词核对 | 竞品拦截词升权：DevCheck / AIDA64 / Simple System Monitor / CPU Float / Cooler Master alternative、cpu-z 中文 哪个好、鲁大师 / 安兔兔 / CPU监控大师 / 强力监测 / 手机降温 / Device Info HW / AIDA64 中文 替代 | — | 本组 62 个词条（含拦截表按 / 拆分）在正文全部命中，0 未命中；原 46 个「已覆盖」复核无误；tutorial EN/ZH 共 10 张重复 alt 去重；3 条超长 description 压缩（312→152、183→139、183→145）；补充只读/免 root 合规表述；12 篇 description ≤160 字符、last_modified_at 齐；构建+htmlproofer 通过 |
+| 2026-12-01 | 新增 `cpu-monitoring-principles` 五语原理指南 | 不新增词条；为已覆盖的 `cpu监测` / `cpu温度监控` / `手机温度监控` / `安卓cpu监控` / `系统监测` / `多核cpu监控` 补原理链路页 | — | EN 标杆定骨架，zh/id/ms/th 从 EN 逐行本地化；16 个锚点、13 个 FAQ H3、4 张表与 TOC 行位五语一致；5 语构建 690 页 / 3014 内链 / htmlproofer 0 failure / 教研 87 PASS 0 FAIL；hreflang 与 sitemap 由 `i18n_postprocess.py` 生成 |
 
 ### 2.8.5 印尼语（id / Bahasa Indonesia，印度尼西亚）
 
