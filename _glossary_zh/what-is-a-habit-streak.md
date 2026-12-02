@@ -1,7 +1,7 @@
 ---
 layout: glossary
-title: "习惯连续天数：不断链地坚持每日习惯"
-description: "Habit Streak（连续打卡天数）是你坚持某个习惯的连续天数。了解连续天数计数器是什么、为什么能帮助养成习惯。Meow Habits 让你轻松打卡，把连续记录保持下去。"
+title: "习惯连续天数：怎么计算、断签后如何重新开始"
+description: "习惯连续天数指连续完成某个习惯的天数。这里讲清连续天数怎么算、断签后如何重新开始、为什么它能推动每日打卡，以及 Meow Habits 怎样显示进度、提醒和长期趋势。断签不等于失败，关键是看清中断原因、调整提醒或缩小目标，再从上一天继续；连续天数只是反馈工具，不是自我惩罚，把一次中断变成继续执行的节点。"
 tags: [Habit Tracker, Habit Streak, Meow Habits]
 lang: zh
 app_slug: meow-habits

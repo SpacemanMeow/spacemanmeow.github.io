@@ -1,7 +1,7 @@
 ---
 layout: glossary
-title: "Habit Streak: Build a Daily Habit Without Breaking the Chain"
-description: "A habit streak is the number of consecutive days you complete a habit.Meow Habits puts it into practice."
+title: "Habit Streak: How It Works, How to Count and Restart"
+description: "A habit streak counts days you complete a habit in a row. Learn how it is calculated, what breaks it, how to restart after a miss and how Meow Habits tracks it."
 tags: [Habit Tracker, Habit Streak, Meow Habits]
 lang: en
 app_slug: meow-habits

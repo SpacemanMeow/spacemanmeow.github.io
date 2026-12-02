@@ -1,7 +1,7 @@
 ---
 layout: glossary
-title: "Habit Streak: Cara Menjaga Konsistensi dan Catatan Harian"
-description: "Habit streak adalah hitungan hari berturut-turut saat sebuah tabiat berhasil dilakukan. Fahami cara kerja dan faedahnya.Meow Habits membantu mengamalkannya."
+title: "Habit Streak: Cara Kira, Putus dan Mula Semula"
+description: "Habit streak mengira hari berturut-turut bila tabiat diselesaikan. Fahami cara kira, apa yang memutus streak, cara mula semula, dan jejakan di Meow Habits."
 tags: [Habit Tracker, Meow Habits]
 lang: ms
 app_slug: meow-habits

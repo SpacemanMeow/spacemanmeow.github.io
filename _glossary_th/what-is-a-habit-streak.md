@@ -1,7 +1,7 @@
 ---
 layout: glossary
-title: "Habit Streak: วิธีรักษาความต่อเนื่องของนิสัย"
-description: "Habit streak คือจำนวนวันต่อเนื่องที่นิสัยหนึ่งสำเร็จ เข้าใจวิธีทำงานและประโยชน์ Meow Habits ช่วยบันทึกทุกวันและรักษาความต่อเนื่อง"
+title: "Habit Streak: วิธีนับ ความหมาย และการเริ่มใหม่หลังขาด"
+description: "Habit streak คือจำนวนวันต่อเนื่องที่ทำนิสัยหนึ่งสำเร็จ เรียนรู้วิธีนับ สิ่งที่ทำให้สเตรกขาด วิธีเริ่มใหม่หลังพลาด และวิธีที่ Meow Habits ติดตามความคืบหน้ารายวัน"
 tags: [Habit Tracker, Meow Habits]
 lang: th
 app_slug: meow-habits
