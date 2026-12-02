@@ -73,6 +73,22 @@ DATE_FIELD = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2} [+-]\d{4}$")
 DAY_FIELD = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BARE_AMP = re.compile(r"&(?!amp;|#\d+;|#x[0-9a-fA-F]+;)")
 
+# posts/guides 不把跨语言词义对照或翻译解释当作正文内容（SEO-I18N-PLAYBOOK §1 红线 15）
+TRANSLATION_COMPARISON_PATTERNS = [
+    re.compile(r"^\|\s*(?:English form|英文写法|Bentuk Inggris|Bentuk Inggeris|รูปภาษาอังกฤษ)\s*\|", re.I),
+    re.compile(r"Chinese equivalent|中文对应|Padanan Indonesia|Padanan Melayu|คำที่ใช้ในไทย", re.I),
+    re.compile(r"^### .*(?:What does .* mean in Chinese|中文叫什么|dalam bahasa (?:Indonesia|Melayu)\?|ในภาษาไทยแปลว่าอะไร|แปลว่าอะไร\?)", re.I),
+    re.compile(r"^## .*(?:中文说法|how people write it|dalam bahasa (?:Indonesia|Melayu)|ในภาษาไทยแปลว่าอะไร)", re.I),
+]
+
+FAQ_HEADING_MARKERS = (
+    "常见问题",
+    "Frequently asked questions",
+    "Pertanyaan umum",
+    "Soalan lazim",
+    "คำถามที่พบบ่อย",
+)
+
 
 class Report:
     def __init__(self, name: str) -> None:
@@ -223,7 +239,19 @@ def check_cover(path: Path, fields: Dict[str, str], slug: str, report: Report) -
             report.fail(f"封面原图不存在：{asset}")
 
 
+def check_no_translation_comparison(path: Path, body: str, body_start_line: int, report: Report) -> None:
+    """Fail posts/guides that turn word-form comparison into article content."""
+    if "/_posts/" not in f"/{path.as_posix()}":
+        return
+    for idx, line in enumerate(body.splitlines(), body_start_line):
+        if any(pattern.search(line) for pattern in TRANSLATION_COMPARISON_PATTERNS):
+            report.fail(
+                f"第 {idx} 行出现跨语言词义对照/翻译解释，posts 正文应直接解释概念：{line.strip()[:100]}"
+            )
+
+
 def check_body(path: Path, body: str, lang: str, body_start_line: int, report: Report) -> None:
+    check_no_translation_comparison(path, body, body_start_line, report)
     clean = strip_code(body)
     lines = clean.splitlines()
 
@@ -267,7 +295,7 @@ def check_body(path: Path, body: str, lang: str, body_start_line: int, report: R
     in_faq = False
     for line in lines:
         if line.startswith("## "):
-            in_faq = "常见问题" in line
+            in_faq = any(marker.lower() in line.lower() for marker in FAQ_HEADING_MARKERS)
             continue
         if in_faq and line.startswith("### ") and not line.rstrip().endswith(("？", "?")):
             report.warn(f"FAQ 标题不是问句：{line.strip()}")

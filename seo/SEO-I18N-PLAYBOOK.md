@@ -53,6 +53,7 @@
     - **与红线 12 区分**：红线 12 管 **App 详情页 `tagline`**（内容信息量对等，≤1.5× EN），本条管 **站点配置 `tagline`**（单行显示宽度，≤1.0× EN）；对象与阈值不同，不可混用。
     - 2026-11-07 把本规则写入规范并加入 D06 硬门禁，防止同类问题反复出现。
 14. **每个 App 必须有全语言 Release Note 页，内容由用户直接提供的日志生成**：每语言 11 个 App 各有一页 `/[ lang /]apps/<slug>/release-notes/`（共 55 页），App 详情页底部内链到本语言对应页。**数据源是用户直接在对话中发来的升级日志**，不再要求维护 `seo/data/` 下的文件——该目录（已被 `.gitignore` 忽略）仅作**临时中转**：收到日志后写入 `seo/data/<app_slug>_release_note`，跑完 `python3 skills/release-notes/scripts/update_release_notes.py` 生成页面即可，临时文件可不保留。日志格式：`内部版本号 (版本名)` 或纯版本号 + `<en-US>/<zh-CN>/<id>/<ms>/<th>` 等语言标签块。脚本不联网，按日志文件名匹配 `_apps/<slug>.md`（不一致时用脚本内 `SLUG_ALIASES` 映射），生成 5 语言页面；省略参数则处理 `seo/data/*_release_note` 全部。缺失语言的译文补全与不准确译文的修正，须**直接整理进日志临时文件**（日志须自带全部 5 语言内容，缺语言会生成空节、D20 会拦）；不依赖任何外部 fixes/中间修正库。多版本按 `## 版本号` 分节，每节序号从 1 递增；以 `- ` 开头的行渲染为上一项的子列表。标题后缀与文案必须本地化（EN Release Notes / ZH 更新日志 / ID Catatan Rilis / MS Nota Keluaran / TH บันทึกการอัปเดต）。收到增量日志后：补全译文写入临时文件 → 跑脚本 → 构建；不得手工新建空页或只做单语言。自动门禁见 `SITE-AUDIT.md` §5 D20（覆盖 / frontmatter / 正文 / 标题本地化 / 内链）。
+15. **posts/guides 不得把跨语言词义对照或翻译解释当作正文内容**：`_posts/**` 的指南/教程正文与 FAQ 禁止出现 `English form / Chinese equivalent`、`Padanan Indonesia/Melayu`、`英文写法 / 中文对应`、`รูปภาษาอังกฤษ / คำที่ใช้ในไทย` 等互译表，以及“X 在中文/印尼语/马来语/泰语里叫什么/是什么意思”类 FAQ。借词按词库照实收录即可，概念直接用当前语言解释。本身以词义/翻译为主题的术语页不在此限。由 `skills/article-writing/scripts/check_article.py` 硬校验。
 
 ---
 
@@ -242,7 +243,7 @@ image: /assets/images/apps/<app>/icon.webp
 
 1. **先定 EN 标杆**：在 `_posts/2026-MM-DD-slug.md`（EN 根目录）写标杆，固定 H2/H3 层级序列、结构块序列、图片插入行序——后续所有语言版本必须逐篇与之一致（§1 红线 11 / I18N-15/16/18）。目录由 `auto_toc` 从 `h2[id]` 自动生成，正文不写 TOC。对比类教程推荐骨架：速览表 → 技术分歧 N 节 → 逐 App 拆解（Meow 含 6 个 `####`）→ 多维对比表 → 选型建议（含官方下载表）→ FAQ → 相关术语。
 2. **词库先登记借词概念词**：在已上线语言的各 `§2.1.x` 词表（id §2.1.5 / ms §2.1.6 / th §2.1.7）新增「Budget concept terms」段，登记英语借词（`zero-based budgeting` / `envelope budgeting` / `budget rollover` / `sinking fund` / `category budget`）为概念词，标「已覆盖(<lang>)」。**借词照实收录**，不强行译成本地纯语（§2.1 Step 1）；本地长尾词（如 `aplikasi catatan keuangan` / `แอปบันทึกการเงิน` / `bajet per kategori`）另列。词库与内容同批完成（D09 登记即生效，不得只改台账蒙混）。
-3. **各语言从 EN 骨架逐行本地化**：`_posts/<lang>/` 复制 EN 同名文件结构，逐行翻译文字与 `alt`，遵循 §3.5 插图一致 + §1 红线 11 骨架对等；**若某语言词表段原本缺失（如本次 th 无独立 §2.1.x）须先补建该段，再写文**。
+3. **各语言从 EN 骨架逐行本地化**：`_posts/<lang>/` 复制 EN 同名文件结构，逐行翻译文字与 `alt`，遵循 §3.5 插图一致 + §1 红线 11 骨架对等；**若某语言词表段原本缺失（如本次 th 无独立 §2.1.x）须先补建该段，再写文**。逐行本地化不等于逐词对照；不得新增 EN↔本地词形互译表或“X 在某语言里叫什么/是什么意思”类 FAQ（§1 红线 15），概念直接用当前语言解释。
 4. **各语言 glossary 同步新增**：在 `_glossary_<lang>/` 新增与 EN 同名的 5 个概念词页，H2 结构按该语言既有 glossary 风格（EN `What it is & How it works` / ID `Definisi & Cara Kerja` / MS `Definisi & Cara Ia Berfungsi` / TH `นิยามและวิธีการทำงาน`），`lang` 与目录一致，内链用 `/<lang>/glossary/...`，保证 D03 术语对称（数量以文件系统实测为准，当前 27/语言）。
 5. **本地竞品补充**：在「你该选哪个」段末尾加入本地钱包/理财 App 场景词（ID 的 DuitKu、MS 的 MoneyMama/MAE、TH 的 TrueMoney/PromptPay）作为本地替代提及；**产品不具备的功能词不得写入**（§1 红线 6）。
 6. **校验闭环**：完整构建（含 Pagefind）+ htmlproofer + §5 脚本；确认 D03 各语言对称、D09 MISS=0、D18 骨架对等、D06 `description ≤160`；同批更新 `SEO-PROGRESS.md` 与 `SITE-AUDIT.md` §8。

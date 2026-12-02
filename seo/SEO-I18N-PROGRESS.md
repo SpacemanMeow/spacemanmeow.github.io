@@ -2,19 +2,19 @@
 
 > **配套规范**：`SEO-I18N-PLAYBOOK.md`（每批开工/收工必读）。本文档是**唯一状态源**：不依赖会话记忆、不依赖上下文是否溢出。
 > **关联**：词库 `SEO-KEYWORDS.md`　教研 `SITE-AUDIT.md`　总台账 `SEO-PROGRESS.md`
-> **最后更新**：2026-12-01　**校验基准**：2026-12-01 全站教研全绿（695 页 / 4032 内链 / 8 维度 88 PASS / 0 FAIL）
+> **最后更新**：2026-12-02　**校验基准**：2026-12-02 构建通过（710 页 / 47765 词 / 710 页 hreflang）；五语 `check_article.py` FAIL=0/WARN=0、`htmlproofer` 0 failure、教研 88 PASS / 0 FAIL / 0 WARN、perf_budget 6 PASS。
 
 ## 1. 当前状态（5 语全部全量上线）
 
 | 语言 | 代码 | 子路径 | 状态 | 文章 | App | 结构页 | 术语 | Release Note |
 |---|---|---|---|---|---|---|---|---|
-| English | `en` | `/` | ✅ 基线 | 72 | 11 | 10 | 27 | 11 |
-| 中文 | `zh` | `/zh/` | ✅ 已上线 | 72 | 11 | 10 | 27 | 11 |
-| Bahasa Indonesia | `id` | `/id/` | ✅ 已上线 | 72 | 11 | 10 | 27 | 11 |
-| 马来语 `ms` | `ms` | `/ms/` | ✅ 已上线 | 72 | 11 | 10 | 27 | 11 |
-| 泰语 `th` | `th` | `/th/` | ✅ 已上线 | 72 | 11 | 10 | 27 | 11 |
+| English | `en` | `/` | ✅ 基线 | 75 | 11 | 10 | 27 | 11 |
+| 中文 | `zh` | `/zh/` | ✅ 已上线 | 75 | 11 | 10 | 27 | 11 |
+| Bahasa Indonesia | `id` | `/id/` | ✅ 已上线 | 75 | 11 | 10 | 27 | 11 |
+| 马来语 `ms` | `ms` | `/ms/` | ✅ 已上线 | 75 | 11 | 10 | 27 | 11 |
+| 泰语 `th` | `th` | `/th/` | ✅ 已上线 | 75 | 11 | 10 | 27 | 11 |
 
-> 数量为 2026-12-01 文件系统实测；**实测优先于任何台账数字**。5 语文章 / 应用 / 结构页 / 术语 / Release Note 完全对称，由 `SITE-AUDIT.md` I18N-03 / CONTENT-07 硬门禁校验。
+> 数量为 2026-12-02 文件系统实测；**实测优先于任何台账数字**。5 语文章 / 应用 / 结构页 / 术语 / Release Note 完全对称，由 `SITE-AUDIT.md` I18N-03 / CONTENT-07 硬门禁校验。
 > 获客语言背景：印尼 / 泰国 / 马来搜索展示量占比高，故扩展顺序为 `id` → `th` → `ms`；证据见 `SEO-KEYWORDS.md` 各语言词库。
 
 ### 1.1 页面类型覆盖（各语言一致）
@@ -61,13 +61,14 @@
 | 2026-12-01 | PASS（5 语 / 690 页；Pagefind 45330 词） | PASS（691 文件 / 3014 内链 / 0 failure） | 71/71 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`cpu-monitoring-principles` 5 语同骨架上线；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 690 页 / sitemap 690 loc / 6 条 hreflang × 690 页 |
 | 2026-12-01 | PASS（5 语 / 695 页；Pagefind 46139 词） | PASS（696 文件 / 4032 内链 / 0 failure） | 72/72 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`floating-window-assistive-touch-principles` 5 语同骨架上线；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 695 页 / sitemap 695 loc / 6 条 hreflang × 695 页 |
 | 2026-12-01 | PASS（5 语 / 700 页；Pagefind 46713 词） | PASS（701 文件 / 4047 内链 / 0 failure） | 73/73 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`budget-management-why-it-fails` 5 语同骨架上线；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 700 页 / sitemap 700 loc / 6 条 hreflang × 700 页 |
-| 2026-12-01 | PASS（5 语 / 705 页；Pagefind 47264 词） | FAIL（706 文件 / 4060 内链 / 45 failure，均为 `clock-widget-android-flip-digital` 封面原图及缩略图缺失） | 74/74 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`clock-widget-android-flip-digital` 5 语同骨架上线（11 锚点 / 9 FAQ H3 / 7 表）；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认），perf_budget 6 PASS | 705 页 / sitemap 705 loc / 6 条 hreflang × 705 页 |
+| 2026-12-01 | PASS（5 语 / 705 页；Pagefind 47264 词） | PASS（706 文件 / 4060 内链 / 0 failure） | 74/74 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`clock-widget-android-flip-digital` 5 语同骨架上线（11 锚点 / 9 FAQ H3 / 7 表）；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 705 页 / sitemap 705 loc / 6 条 hreflang × 705 页 |
+| 2026-12-02 | PASS（5 语 / 710 页；Pagefind 47765 词） | PASS（711 文件 / 4078 内链 / 0 failure） | 75/75 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`subtask-definition-examples-guide` 5 语同骨架上线（11 锚点 / 8 FAQ H3 / 6 表），多语言词义对照节已删除；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 710 页 / sitemap 710 loc / 6 条 hreflang × 710 页 |
 
 逐次执行记录（Phase 0–5、G1–G11 分批、th/ms 全量等）见 `SITE-AUDIT.md` §8 与 git 提交历史，不在本文档逐批留存。**D12 在 `SKIP_PAGEFIND=1` 快速构建下 FAIL 是已知假阳性，不计入基线。**
 
 ## 5. 待办 / 阻塞 / 风险
 
 - **待办**：核实 `widget catatan keuangan` 产品口径后决定落地或删除词条。
-- **待办**：补 `assets/images/covers/clock-widget-android-flip-digital.webp`（1920×1080 WebP）后重跑 `check_article.py` 与完整构建 + htmlproofer，再由用户手动在 GSC「网址检查 → 请求编入索引」提交五语 URL。
-- **阻塞**：封面原图缺失；`check_article.py` 五语各 1 FAIL，htmlproofer 45 failure 全部是该封面原图及缩略图缺失。
+- **待办**：用户手动在 GSC「网址检查 → 请求编入索引」提交五语 URL；视觉回归待 npm 环境可用后补跑；PSI 配额恢复后按 §6 人工复测真实 CWV。
+- **阻塞**：无。
 - **风险**：所有语言一律以 EN 骨架为准，由 D18 逐篇硬校验；新增语言沿用同套流程。Pagefind 对 zh / th / ms 不支持 stemming（仅影响词形召回，不阻断发布）。

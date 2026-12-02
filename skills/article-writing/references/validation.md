@@ -8,7 +8,7 @@
 python3 skills/article-writing/scripts/check_article.py <draft-or-post.md>
 ```
 
-脚本检查：front matter 必填字段、title/description 长度、裸 `&`、tags 产品白名单、封面 slug、中文多余空格、AI 套话、非 EN 内链前缀、重复标题、FAQ 问句形态。FAIL 必须清零；WARN 需要逐条判断并在汇报中说明。
+脚本检查：front matter 必填字段、title/description 长度、裸 `&`、tags 产品白名单、封面 slug、中文多余空格、AI 套话、非 EN 内链前缀、重复标题、FAQ 问句形态，以及 `_posts/**` 的跨语言词义对照/翻译解释段。FAIL 必须清零；WARN 需要逐条判断并在汇报中说明。
 
 ## 构建
 

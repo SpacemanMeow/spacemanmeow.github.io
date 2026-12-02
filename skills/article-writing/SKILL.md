@@ -24,7 +24,7 @@ description: 在新增或修改 spacemanmeow.github.io 的文章、指南、术�
 2. **查词库与草稿**：读 `seo/SEO-KEYWORDS.md` 对应 App × 语言小节，确认目标词和覆盖状态；新文先写进 `seo/drafts/`，该目录被所有 config exclude。
 3. **定骨架**：先定 EN 标杆；非 EN 从 EN 同名文章逐行本地化，保持 H2/H3 层级、图片行序一致。目录由布局从 `h2[id]` 自动生成，正文不手写 TOC。
 4. **写 front matter**：按 `references/frontmatter-seo.md` 填字段；title ≤60 字符，description 150–160 字符且无裸 `&`；tags 至少含 1 个规范产品标签，五语统一英文品牌名；封面 slug 与文章文件名一致。
-5. **写正文**：按 `references/writing-style.md` 执行；中文不靠空格分词，不写正文时效自述，不用模板式 AI 衔接；H2 首段先给可直引结论，官方来源写进句子。
+5. **写正文**：按 `references/writing-style.md` 执行；中文不靠空格分词，不写正文时效自述，不用模板式 AI 衔接；H2 首段先给可直引结论，官方来源写进句子。posts/guides 不写跨语言词义对照表或翻译解释 FAQ，概念直接用当前语言解释。
 6. **SEO/GEO**：FAQ 使用可见问句 H3，答案逐条自洽；只引用已核验官方来源，不编造数据/引用/案例；不为 GEO 分数扭曲文案，不创建 `llms.txt`。
 7. **封面**：原图为 1920×1080 WebP，放 `assets/images/covers/<slug>.webp`。视觉风格与同系列一致即可，配色和元素要换，不做高度相似复刻；缩略图由构建生成，不提交。
 8. **自检**：运行 `python3 skills/article-writing/scripts/check_article.py <draft-or-post.md>`，FAIL 必须清零。

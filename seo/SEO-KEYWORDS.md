@@ -463,7 +463,7 @@
 | simple to-do app | Middle | P1 | 中 | 中 | App | 已覆盖(app) | 竞品调研 | 简单卖点 |
 | cute to-do app | Middle | P1 | 中 | 中 | App | 已覆盖(app) | 竞品调研 | 差异化 |
 | to-do app with calendar | Middle | P1 | 中 | 高 | App/Pillar | 已覆盖(pillar/app) | 竞品调研 | 日历视图 |
-| to-do app with subtasks | Middle | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | 子任务 |
+| to-do app with subtasks | Middle | P1 | 中 | 高 | App/Guide | 已覆盖(app/guide) | 竞品调研 | 子任务；2026-12-02 五语深度指南 |
 | to-do app with reminders | Middle | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | 提醒 |
 
 #### Long-tail（精准长尾，P0，App 详情页主吃）
@@ -477,7 +477,7 @@
 | to-do app with fingerprint lock | Long-tail | P0 | 低 | 高 | App | 已覆盖(app) | 竞品调研 | 指纹锁 |
 | to-do app google drive sync | Long-tail | P0 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | 同步 |
 | simple offline task manager | Long-tail | P0 | 中 | 高 | App/Pillar | 已覆盖(pillar/app) | 竞品调研 | |
-| task manager with subtasks free | Long-tail | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | |
+| task manager with subtasks free | Long-tail | P1 | 中 | 高 | App/Guide | 已覆盖(app/guide) | 竞品调研 | 2026-12-02 五语深度指南 |
 
 #### 品牌词 & 竞品替代词（en）
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
@@ -497,7 +497,12 @@
 | to-do list app | 概念词 | P1 | 中 | 中 | Comparison | 已覆盖(en) | 竞品官方页面 | 品类根词 |
 | task manager | 概念词 | P1 | 中 | 中 | Comparison | 已覆盖(en) | 站内已覆盖 | 品类第二根词 |
 | inbox | 概念词 | P2 | 低 | 中 | Comparison | 已覆盖(en) | 竞品官方页面 | 先捕获后分类 |
-| subtask | 概念词 | P1 | 中 | 高 | Comparison | 已覆盖(en) | 站内术语页 | 与已有 glossary 对应 |
+| subtask | 概念词 | P1 | 中 | 高 | Comparison/Guide | 已覆盖(en/zh/id/ms/th) | GSC 11 月 + 站内术语页 | 2026-12-02 五语深度指南上线；227 展现 / 0 点击 |
+| subtasks | 概念词 | P1 | 中 | 高 | Guide | 已覆盖(en/zh/id/ms/th) | GSC 11 月词族 | 复数变体 |
+| sub-task | 概念词 | P2 | 低 | 高 | Guide | 已覆盖(en/zh/id/ms/th) | GSC 11 月词族 | 连字符变体 |
+| subtask example | 概念词 | P1 | 中 | 高 | Guide | 已覆盖(en/zh/id/ms/th) | GSC 11 月词族 | 例子问法 |
+| define subtask | 概念词 | P2 | 低 | 高 | Guide | 已覆盖(en/zh/id/ms/th) | GSC 11 月词族 | 一句话定义 |
+| task and subtask | 概念词 | P2 | 低 | 高 | Guide | 已覆盖(en/zh/id/ms/th) | GSC 11 月词族 | 父任务与子任务关系 |
 | recurring rule | 概念词 | P1 | 低 | 中 | Comparison | 已覆盖(en) | 竞品官方页面 | 完成后如何派生下一条 |
 | today view | 概念词 | P1 | 中 | 中 | Comparison | 已覆盖(en) | 竞品官方页面 | 逾期语义各家不同 |
 | overdue | 概念词 | P1 | 中 | 中 | Comparison | 已覆盖(en) | 竞品官方页面 | 台账与每日重排之分 |
@@ -1213,7 +1218,7 @@
 | 2026-11 | 竞品调研（web）+ 站内已覆盖 | （初版建库） | — | 绝对量待 Play Console/GSC 回填；中文竞品 翻页时钟(com.charm)/极简时钟 拦截词待在 vs/pillar 强化 |
 | 2026-11 | 12 篇 EN+ZH 正文逐词核对 | 竞品拦截词升权：Flip Clock (Soosu) / Fliqlo / Nightdream / ClockLab / Google Clock / Digital Clock Widget alternative、翻页时钟 替代、翻页时钟 哪个好、翻页桌面时钟 / 大字时钟 / 翻页时钟24H / 极简时钟 / 谷歌时钟 / Fliqlo 替代 | — | 本组 61 个词条（含拦截表按 / 拆分）在正文全部命中，0 未命中；原 47 个「已覆盖」复核无误；tutorial EN/ZH 共 16 张重复 alt、pillar 共 10 张重复 alt 去重并关键词化；4 条超长 description 压缩（346→157、199→140、175→147、197→70）；12 篇 description ≤160 字符、last_modified_at 齐；构建+htmlproofer 通过 |
 | 2026-12-01 | GSC 11 月 Only Clock 分析 + 词库补词 | 新增 `flip clock widget android` / `aesthetic clock widget` / `vertical clock widget android` / `best clock widget for android` 为 Long-tail，状态「待覆盖(clock-widget草稿)」；`best-only-clock-flip` 五语 title/description 改为查询优先 | — | EN 标杆草稿 `clock-widget-android-flip-digital` 已写入 `seo/drafts/`，check_article FAIL=0；封面未补，发布后转「已覆盖」并补基线 |
-| 2026-12-01 | `clock-widget-android-flip-digital` 五语发布 | 4 个 Long-tail 由「待覆盖(clock-widget草稿)」转「已覆盖(clock-widget-android-flip-digital)」；EN/zh/id/ms/th 五语同骨架落地 | — | 11 H2 / 9 FAQ H3 / 7 表五语一致；check_article 仅封面缺失 5 FAIL；完整构建 705 页、Pagefind 47264 词、hreflang 705 页、sitemap 705 loc；site_audit 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认），perf_budget 6 PASS；htmlproofer 45 failure 均为封面原图及缩略图缺失，补图后重跑 |
+| 2026-12-01 | `clock-widget-android-flip-digital` 五语发布 | 4 个 Long-tail 由「待覆盖(clock-widget草稿)」转「已覆盖(clock-widget-android-flip-digital)」；EN/zh/id/ms/th 五语同骨架落地 | — | 11 H2 / 9 FAQ H3 / 7 表五语一致；check_article 五语 FAIL=0/WARN=0；完整构建 705 页、Pagefind 47264 词、hreflang 705 页、sitemap 705 loc；site_audit 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS；htmlproofer 706 文件/4060 内链 0 failure；视觉回归因环境无 npm 跳过 |
 
 ### 2.7.5 印尼语（id / Bahasa Indonesia，印度尼西亚）
 

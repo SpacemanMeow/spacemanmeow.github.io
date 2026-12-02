@@ -24,6 +24,10 @@ description: 创建或编辑非英文内容、hreflang、集合、exclude 规则
 13. 站点标语可见宽度 `w ≤ 60` 且不超过英文长度。
 14. Release Note：根据用户提供的日志生成 55 个页面（见 `skills/release-notes/SKILL.md`）。
 
+## 写作层补充红线
+
+- posts/guides 不得把 EN 与本地语言词形对照、翻译 FAQ 当作正文内容；本地化是内容等价表达，不是逐词互译。借词按词库照实收录，概念直接用当前语言解释。由 `skills/article-writing/scripts/check_article.py` 对 `_posts/**` 硬校验。
+
 ## 构建如何组装各语言
 
 - 英文配置直接写入 `_site/`。

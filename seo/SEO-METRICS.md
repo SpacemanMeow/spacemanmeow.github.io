@@ -107,6 +107,8 @@
 - **落地记录（2026-11-30）**：G20 已上线——全站 FAQ 可见问句改为 h3（产物 2130 个 / 605 页，0 个遗留 p 标签），可见标题与 FAQPage schema 逐字一致；作为 U5 的前置，12 月用 chatgpt.com 引荐数（基线 46）验收。
 - **落地记录（2026-12-01）**：U1 已完成——用户手动向 GSC 提交 11 月批次 15 个 URL（`/faq/`、`/docs/`、`pillar-money-tracker` 各 5 语）；收录状态待 12 月同口径复测回填，明细见 `SEO_DONE.md` U1。
 - **落地记录（2026-12-01）**：G28 已上线——首页保持原顺序，只增加 `#compare`/`#what`/`#faq` 三语义模块包装，复用现有文案、不新增内容；五语 `home_intro_end` 保持原文。产物验证 EN/ZH/Meow 均识别 3 模块；完整构建 + 88/88 PASS + htmlproofer 0 failure。C6.3 外部报告复测待跑，D21 视觉回归因环境无 `npm` 未运行。
+- **落地记录（2026-12-02）**：T-48 已上线——`/apps/meow-todo-list/` title/description 按 11 月 GSC `schedule meow`（72 展现 / 0 点击 / 排名 4.1）改写为 schedule planner + to-do list 意图；URL/H2/正文未动。产物 meta 抽检通过，完整构建 705 页、site_audit 88 PASS / 0 FAIL / 0 WARN、htmlproofer 0 failure、perf_budget 6 PASS。12 月同口径 GSC 复测该词 CTR 与点击后回填本节。
+- **落地记录（2026-12-02）**：T-49 已上线——按 11 月 GSC `subtask` 词族 227 展现 / 0 点击 / 均位 55.8、`/glossary/what-is-a-subtask/` 258 展现 / 0 点击，新增 EN/zh/id/ms/th 五语同骨架深度指南，覆盖定义、场景例子、拆解步骤、使用边界、常见误区与 Meow Todo List 用法。按用户反馈删除多语言词义对照节及翻译类 FAQ，词库同步移除 `subtask meaning`；11 H2、8 FAQ H3、11 锚点、6 表五语一致。封面及响应式变体已到位，五语 `check_article.py` FAIL=0/WARN=0；完整构建 710 页、Pagefind 47765 词、hreflang 710 页无失败、sitemap 710 loc、htmlproofer 711 文件/4078 内链 0 failure、site_audit 88 PASS / 0 FAIL / 0 WARN、perf_budget 6 PASS，产物 meta/canonical/hreflang 抽检通过。12 月同口径 GSC 复测 `subtask` 词族 CTR、点击与术语页承接变化后回填本节。
 
 ---
 
