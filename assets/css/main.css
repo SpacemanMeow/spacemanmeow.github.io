@@ -855,6 +855,9 @@ body.no-scroll { overflow: hidden; }
 .app-release-notes a,
 .release-note__back a { font-family: var(--font); color: var(--accent-strong); font-size: var(--fs-md); font-weight: var(--fw-body); text-decoration: none; }
 
+.app-launchbuff { margin: var(--space-8) 0 0; text-align: left; }
+.app-launchbuff img { display: inline-block; width: 180px; max-width: 100%; height: auto; vertical-align: top; }
+
 .release-note__intro { font-family: var(--font); color: var(--text-body); font-size: var(--fs-md); line-height: 1.75; margin: 0 0 var(--space-6); }
 
 .release-note__intro p + p { margin-top: var(--space-2); }

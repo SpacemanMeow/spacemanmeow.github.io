@@ -13,6 +13,7 @@ series: Meow # 应用系列：Meow 系列的会出现在 Meow 页面
 order: 1 # 列表页排序，数字越小越靠前
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow # 留空则不显示 Google Play 按钮
 app_store: https://apps.apple.com/app/id1528852284 # 留空则不显示 App Store 按钮
+launchbuff_badge: https://launchbuff.com/products/meow-money-manager-wdiqjn # 填写后详情页底部显示 Featured on LaunchBuff 徽章
 
 # 详情页顶部横向滚动的截图
 screenshots:

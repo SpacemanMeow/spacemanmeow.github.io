@@ -83,5 +83,12 @@ layout: default
     <section class="app-release-notes" aria-label="{{ site.data.ui[lang].release_notes_title }}">
       <a href="{{ page.url | relative_url }}release-notes/">{{ site.data.ui[lang].release_notes_link }} &rarr;</a>
     </section>
+    {%- if page.launchbuff_badge -%}
+    <section class="app-launchbuff" aria-label="Featured on LaunchBuff">
+      <a href="{{ page.launchbuff_badge }}" target="_blank" rel="noopener noreferrer" title="Featured on LaunchBuff">
+        <img src="https://launchbuff.com/badge-featured-dark.svg" alt="Featured on LaunchBuff" width="256" height="80" />
+      </a>
+    </section>
+    {%- endif -%}
   </div>
 </div>
