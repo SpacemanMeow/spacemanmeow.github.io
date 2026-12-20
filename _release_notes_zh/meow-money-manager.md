@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.10.7
+
+1. Google Drive 备份数据支持 Android 和 iOS 跨端恢复备份数据
+2. 接入新的 Google 无点击登录流程，支持切换设备时无需重复点击登录
+
 ## 1.10.6
 
 1. 修复自定义预算对于起始日期和结束日期的记账记录无法正确统计的问题

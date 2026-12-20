@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.10.7
+
+1. Data sandaran Google Drive kini menyokong pemulihan merentas platform antara Android dan iOS.
+2. Menambah aliran log masuk Google tanpa sentuhan, jadi anda tidak perlu log masuk semula apabila bertukar peranti.
+
 ## 1.10.6
 
 1. Memperbaiki masalah statistik bajet tersuai yang gagal mengira rekod dengan betul antara tarikh mula dan tarikh tamat.

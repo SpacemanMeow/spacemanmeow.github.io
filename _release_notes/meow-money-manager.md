@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.10.7
+
+1. Google Drive backup data now supports cross-platform restoration between Android and iOS.
+2. Added the new Google zero-tap sign-in flow, so switching devices no longer requires signing in again.
+
 ## 1.10.6
 
 1. Fixed an issue where custom budget statistics failed to correctly count records between the start and end dates.

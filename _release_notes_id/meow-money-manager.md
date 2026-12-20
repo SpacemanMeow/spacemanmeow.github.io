@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.10.7
+
+1. Data cadangan Google Drive kini dapat dipulihkan lintas platform antara Android dan iOS.
+2. Menambahkan alur login tanpa sentuhan Google, sehingga Anda tidak perlu login lagi saat berpindah perangkat.
+
 ## 1.10.6
 
 1. Memperbaiki masalah statistik anggaran kustom yang tidak bisa menghitung catatan dengan benar antara tanggal mulai dan tanggal akhir.
