@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.2.2 (iOS)
+
+1. 全面适配 iPad 和 iPhone Duo 界面
+2. 修复部分线上已知问题
+
 ## 2.3.1
 
 1. 修复自定义周期的重复任务起始时间错误的问题

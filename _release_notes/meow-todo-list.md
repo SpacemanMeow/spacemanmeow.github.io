@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.2.2 (iOS)
+
+1. Fully adapted the interface for iPad and iPhone Duo.
+2. Fixed some known issues.
+
 ## 2.3.1
 
 1. Fixed an issue where the start time of recurring tasks with custom intervals was incorrect.

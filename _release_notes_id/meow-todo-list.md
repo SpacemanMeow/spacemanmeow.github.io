@@ -12,6 +12,11 @@ seo:
 
 <!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->
 
+## 1.2.2 (iOS)
+
+1. Antarmuka sepenuhnya disesuaikan untuk iPad dan iPhone Duo.
+2. Memperbaiki beberapa masalah yang diketahui.
+
 ## 2.3.1
 
 1. Memperbaiki masalah waktu mulai tugas berulang dengan periode kustom yang salah.

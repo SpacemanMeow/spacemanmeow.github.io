@@ -63,7 +63,7 @@ def parse_log(path):
     """
     text = open(path, encoding="utf-8").read()
     # 版本头：数字(版本号) 或 纯版本号（x.y.z）
-    head = re.compile(r"^(?:(\d+)\s+\(([^)]+)\)|(\d+(?:\.\d+)+))\s*$", re.M)
+    head = re.compile(r"^(?:(\d+)\s+\((.+)\)|(\d+(?:\.\d+)+))\s*$", re.M)
     markers = list(head.finditer(text))
     versions = []
     seq = 0
