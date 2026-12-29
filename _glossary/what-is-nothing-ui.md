@@ -4,6 +4,7 @@ title: "Nothing UI: Design Features and Glass-Style Widgets"
 description: "Nothing UI explained: Glyph dot-matrix design, low-saturation colors and why Android widget packs copy the look. See glass-style widgets you can use today."
 tags: [Nothing UI, Android, One Widget]
 lang: en
+app_slug: one-widget
 ---
 
 ## Definition & Nothing Aesthetics

@@ -4,6 +4,7 @@ title: "Nothing UI: ฟีเจอร์การออกแบบและว
 description: "Nothing UI คือลุคภาพ Nothing ด้วยแอคเซนต์จุดเมทริกซ์ เส้นบาง และโมโนโครม เข้าใจลักษณะเด่น"
 tags: [Nothing UI, One Widget]
 lang: th
+app_slug: one-widget
 ---
 
 ## นิยามและวิธีการทำงาน

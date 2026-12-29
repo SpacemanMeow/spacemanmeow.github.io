@@ -4,6 +4,7 @@ title: "Galaxy One UI: ฟีเจอร์ ความแตกต่าง �
 description: "Galaxy One UI คืออินเทอร์เฟซ Samsung สำหรับ Galaxy อธิบายเลย์เอาต์ สี และวิดเจ็ตสไตล์ One UI ที่ใช้ได้บน Android พร้อมตัวอย่างจากชุดวิดเจ็ต"
 tags: [Galaxy One UI, One Widget]
 lang: th
+app_slug: one-widget
 ---
 
 ## นิยามและวิธีการทำงาน

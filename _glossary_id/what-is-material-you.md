@@ -4,6 +4,7 @@ title: "Material You: Cara Ganti Warna Tema Android"
 description: "Material You adalah bahasa desain Android yang menyesuaikan warna sistem dengan wallpaper. Pahami asal warna dinamisnya."
 tags: [Material You, One Widget]
 lang: id
+app_slug: one-widget
 ---
 
 ## Definisi & Cara Kerja

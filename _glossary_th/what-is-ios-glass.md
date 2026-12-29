@@ -4,6 +4,7 @@ title: "iOS Glass: สไตล์กระจกวิดเจ็ตและ�
 description: "iOS Glass คือลุคกระจกโปร่งแสงพื้นหลังเบลอที่นิยมในอินเทอร์เฟซ iOS เข้าใจลักษณะและการประยุกต์บนวิดเจ็ต"
 tags: [iOS Glass, One Widget]
 lang: th
+app_slug: one-widget
 ---
 
 ## นิยามและวิธีการทำงาน

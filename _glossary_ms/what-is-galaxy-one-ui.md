@@ -4,6 +4,7 @@ title: "Galaxy One UI: Ciri, Perbezaan, dan Widget yang Disokong"
 description: "Galaxy One UI adalah antara muka Samsung untuk peranti Galaxy. Fahami ciri tata letak dan warnanya bagi widget."
 tags: [Galaxy One UI, One Widget]
 lang: ms
+app_slug: one-widget
 ---
 
 ## Definisi & Cara Ia Berfungsi
