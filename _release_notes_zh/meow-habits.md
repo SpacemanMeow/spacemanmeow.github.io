@@ -6,6 +6,10 @@ app_title: "Meow Habits - 习惯养成"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.meow.habit.goal
 app_store: https://apps.apple.com/app/id6758230559
 lang: zh
+latest_version: "1.1.4"
+latest_changes:
+  - "优化习惯进度点击事件，支持点击直接增加习惯完成数量"
+  - "修复习惯编辑页面 bug，避免更改习惯周期和类型引起的统计问题"
 seo:
   type: WebPage
 ---

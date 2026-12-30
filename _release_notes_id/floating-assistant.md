@@ -6,6 +6,11 @@ app_title: "Floating Assistant"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.floating.apps.assistive.touch.pro
 app_store: ""
 lang: id
+latest_version: "3.1.3"
+latest_changes:
+  - "Menambahkan jendela melayang grafik suhu GPU"
+  - "Memperbaiki posisi jendela melayang yang berantakan setelah rotasi layar"
+  - "Menambahkan label CPU, GPU, RAM, dan BAT pada jendela melayang agar jenis informasi lebih mudah dikenali"
 seo:
   type: WebPage
 ---

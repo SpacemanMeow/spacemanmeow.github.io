@@ -6,6 +6,11 @@ app_title: "Meow Mood Diary - 心情日记"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.meow.mood.diary
 app_store: https://apps.apple.com/app/id6767560237
 lang: zh
+latest_version: "1.0.4"
+latest_changes:
+  - "优化 emotion 和 context 的显示样式"
+  - "增加德语，韩语，越南语的支持"
+  - "增加桌面小组件预览页面"
 seo:
   type: WebPage
 ---

@@ -6,6 +6,10 @@ app_title: "Meow Money Manager"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow
 app_store: https://apps.apple.com/app/id1528852284
 lang: th
+latest_version: "1.10.7"
+latest_changes:
+  - "ข้อมูลสำรองของ Google Drive รองรับการกู้คืนข้ามแพลตฟอร์มระหว่าง Android และ iOS"
+  - "เพิ่มขั้นตอนการเข้าสู่ระบบแบบไม่ต้องแตะของ Google จึงไม่ต้องเข้าสู่ระบบซ้ำเมื่อเปลี่ยนอุปกรณ์"
 seo:
   type: WebPage
 ---

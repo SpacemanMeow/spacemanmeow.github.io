@@ -6,6 +6,11 @@ app_title: "System Monitor"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.marvel
 app_store: ""
 lang: ms
+latest_version: "11.11.2"
+latest_changes:
+  - "Menambah halaman maklumat GPU yang lebih terperinci"
+  - "Menambah tetingkap terapung lengkung suhu GPU"
+  - "Membetulkan masalah widget yang tidak dapat bertukar antara Celsius dan Fahrenheit"
 seo:
   type: WebPage
 ---

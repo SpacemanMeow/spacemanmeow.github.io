@@ -6,6 +6,10 @@ app_title: "Meow Habits"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.meow.habit.goal
 app_store: https://apps.apple.com/app/id6758230559
 lang: id
+latest_version: "1.1.4"
+latest_changes:
+  - "Mengoptimalkan aksi ketukan pada progres kebiasaan: ketuk untuk langsung menambah jumlah penyelesaian kebiasaan"
+  - "Memperbaiki bug di halaman edit kebiasaan agar tidak terjadi masalah statistik saat mengubah siklus dan jenis kebiasaan"
 seo:
   type: WebPage
 ---

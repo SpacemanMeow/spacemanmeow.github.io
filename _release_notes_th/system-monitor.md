@@ -6,6 +6,11 @@ app_title: "System Monitor"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.marvel
 app_store: ""
 lang: th
+latest_version: "11.11.2"
+latest_changes:
+  - "เพิ่มหน้าข้อมูล GPU แบบละเอียด"
+  - "เพิ่มหน้าต่างลอยกราฟอุณหภูมิ GPU"
+  - "แก้ไขปัญหาที่วิดเจ็ตไม่สามารถสลับระหว่างเซลเซียสและฟาเรนไฮต์ได้"
 seo:
   type: WebPage
 ---

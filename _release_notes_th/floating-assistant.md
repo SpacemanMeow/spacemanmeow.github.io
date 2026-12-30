@@ -6,6 +6,11 @@ app_title: "Floating Assistant"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.floating.apps.assistive.touch.pro
 app_store: ""
 lang: th
+latest_version: "3.1.3"
+latest_changes:
+  - "เพิ่มหน้าต่างลอยแสดงกราฟอุณหภูมิ GPU"
+  - "แก้ไขปัญหาตำแหน่งหน้าต่างลอยผิดปกติหลังหมุนหน้าจอ"
+  - "เพิ่มป้ายกำกับ CPU, GPU, RAM และ BAT บนหน้าต่างลอยเพื่อให้ระบุประเภทข้อมูลได้ง่ายขึ้น"
 seo:
   type: WebPage
 ---

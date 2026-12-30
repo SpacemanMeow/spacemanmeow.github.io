@@ -6,6 +6,11 @@ app_title: "One Widget - 桌面小组件"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.galaxy.nothing.glass.material.widget
 app_store: ""
 lang: zh
+latest_version: "1.0.3"
+latest_changes:
+  - "优化 Liquid Glass 背景渲染，让效果更流畅、更精致"
+  - "简化主屏幕界面布局"
+  - "修复各类已知问题和崩溃问题"
 seo:
   type: WebPage
 ---

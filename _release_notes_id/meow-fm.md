@@ -6,6 +6,11 @@ app_title: "Meow FM - White Noise"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.whitenoise.relax.night.sleep.meow
 app_store: https://apps.apple.com/app/id1606715188
 lang: id
+latest_version: "2.1.6"
+latest_changes:
+  - "Menambah dukungan bahasa Jerman, Korea, dan Vietnam"
+  - "Menambah halaman pratinjau widget desktop"
+  - "Mengoptimalkan penggunaan memori dan kelancaran aplikasi"
 seo:
   type: WebPage
 ---

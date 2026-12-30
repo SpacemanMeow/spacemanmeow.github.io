@@ -6,6 +6,11 @@ app_title: "One Widget"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.galaxy.nothing.glass.material.widget
 app_store: ""
 lang: en
+latest_version: "1.0.3"
+latest_changes:
+  - "Optimized Liquid Glass background rendering for a smoother, more refined look"
+  - "Simplified the home screen UI layout"
+  - "Fixed various known issues and crashes"
 seo:
   type: WebPage
 ---

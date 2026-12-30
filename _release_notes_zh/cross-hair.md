@@ -6,6 +6,9 @@ app_title: "Crosshair Aim - FPS 游戏准星"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.crosshair.aim.fps.game
 app_store: ""
 lang: zh
+latest_version: "4.0.10"
+latest_changes:
+  - "新增两个圣诞主题的准星"
 seo:
   type: WebPage
 ---

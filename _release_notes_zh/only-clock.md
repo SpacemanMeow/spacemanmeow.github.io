@@ -6,6 +6,9 @@ app_title: "Only Clock - 翻页时钟"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.only.flip.clock
 app_store: https://apps.apple.com/app/id1566706513
 lang: zh
+latest_version: "4.1.6"
+latest_changes:
+  - "新增两个日历样式的时钟主题"
 seo:
   type: WebPage
 ---

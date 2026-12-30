@@ -6,6 +6,11 @@ app_title: "CPU Monitor - 温度监控"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.stark
 app_store: ""
 lang: zh
+latest_version: "11.11.2"
+latest_changes:
+  - "新增 GPU 详细信息页面"
+  - "新增 GPU 温度曲线悬浮窗"
+  - "大幅优化启动速度"
 seo:
   type: WebPage
 ---

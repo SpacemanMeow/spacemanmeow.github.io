@@ -6,6 +6,11 @@ app_title: "Floating Assistant"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.floating.apps.assistive.touch.pro
 app_store: ""
 lang: en
+latest_version: "3.1.3"
+latest_changes:
+  - "Added GPU temperature curve floating window"
+  - "Fixed floating window position error after screen rotation"
+  - "Added CPU, GPU, RAM and BAT labels to floating windows for easier identification of info types"
 seo:
   type: WebPage
 ---

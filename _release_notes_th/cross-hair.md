@@ -6,6 +6,9 @@ app_title: "Crosshair Aim สำหรับเกม FPS"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.crosshair.aim.fps.game
 app_store: ""
 lang: th
+latest_version: "4.0.10"
+latest_changes:
+  - "เพิ่มครอสแฮร์ธีมคริสต์มาสใหม่ 2 รายการ"
 seo:
   type: WebPage
 ---

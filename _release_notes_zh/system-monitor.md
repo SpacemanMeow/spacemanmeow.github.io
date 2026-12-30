@@ -6,6 +6,11 @@ app_title: "System Monitor - 系统监控"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.marvel
 app_store: ""
 lang: zh
+latest_version: "11.11.2"
+latest_changes:
+  - "新增 GPU 详细信息页面"
+  - "新增 GPU 温度曲线悬浮窗"
+  - "修复小组件摄氏度和华氏度无法切换的问题"
 seo:
   type: WebPage
 ---

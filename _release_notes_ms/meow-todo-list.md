@@ -6,6 +6,10 @@ app_title: "Meow Todo List and Task"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.money.task.todo.list.meow
 app_store: https://apps.apple.com/app/id6742345495
 lang: ms
+latest_version: "1.2.2 (iOS)"
+latest_changes:
+  - "Antara muka disesuaikan sepenuhnya untuk iPad dan iPhone Duo."
+  - "Memperbaiki beberapa isu yang diketahui."
 seo:
   type: WebPage
 ---

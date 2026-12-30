@@ -6,6 +6,11 @@ app_title: "CPU Monitor - temperature"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.stark
 app_store: ""
 lang: en
+latest_version: "11.11.2"
+latest_changes:
+  - "Added detailed GPU info page"
+  - "Added GPU temperature curve floating window"
+  - "Greatly improved launch speed"
 seo:
   type: WebPage
 ---

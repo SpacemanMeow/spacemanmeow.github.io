@@ -6,6 +6,10 @@ app_title: "Meow Habits"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.meow.habit.goal
 app_store: https://apps.apple.com/app/id6758230559
 lang: th
+latest_version: "1.1.4"
+latest_changes:
+  - "ปรับปรุงการแตะความคืบหน้าของนิสัย แตะเพื่อเพิ่มจำนวนครั้งที่ทำสำเร็จได้โดยตรง"
+  - "แก้ไขบั๊กในหน้าแก้ไขนิสัย ป้องกันปัญหาสถิติเมื่อเปลี่ยนรอบและประเภทนิสัย"
 seo:
   type: WebPage
 ---

@@ -6,6 +6,9 @@ app_title: "Only Clock"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.only.flip.clock
 app_store: https://apps.apple.com/app/id1566706513
 lang: ms
+latest_version: "4.1.6"
+latest_changes:
+  - "Menambah dua tema jam gaya kalendar baharu"
 seo:
   type: WebPage
 ---

@@ -6,6 +6,10 @@ app_title: "Meow Habits"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.meow.habit.goal
 app_store: https://apps.apple.com/app/id6758230559
 lang: en
+latest_version: "1.1.4"
+latest_changes:
+  - "Optimized habit progress tap action: tap to directly increase habit completion count"
+  - "Fixed bugs on habit edit page to prevent statistics issues caused by changing habit cycle and type"
 seo:
   type: WebPage
 ---

@@ -6,6 +6,11 @@ app_title: "Floating Assistant - 悬浮助手"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.floating.apps.assistive.touch.pro
 app_store: ""
 lang: zh
+latest_version: "3.1.3"
+latest_changes:
+  - "新增 GPU 温度曲线悬浮窗"
+  - "修复悬浮窗横竖屏切换后位置错乱的问题"
+  - "为悬浮窗添加 CPU、GPU、RAM 和 BAT 标签，便于识别信息类型"
 seo:
   type: WebPage
 ---

@@ -126,6 +126,18 @@ def local_title(app, lang):
 def build_page(app, lang, versions):
     label = LANG_LABEL[lang]
     title = local_title(app, lang) + " — " + label
+    versions = [v for v in versions if v["langs"].get(lang)]
+    # App 页「最近更新」摘要的数据源：取该语言最新版本与最多 3 条顶层变更（跳过 "- " 子列表项）
+    latest = versions[0] if versions else None
+    latest_version = latest["version"] if latest else ""
+    latest_changes = []
+    if latest:
+        for line in latest["langs"][lang]:
+            if line.startswith("- "):
+                continue
+            latest_changes.append(line)
+            if len(latest_changes) >= 3:
+                break
     fm = [
         "---", "layout: release-note",
         "title: %s" % json.dumps(title, ensure_ascii=False),
@@ -135,10 +147,13 @@ def build_page(app, lang, versions):
         # 单端 App 必须写 app_store: ""，裸空值会让 YAML 吞掉下一行 lang，破坏 hreflang
         "app_store: %s" % (app["store"] if app["store"] else '""'),
         "lang: %s" % lang,
-        "seo:", "  type: WebPage", "---", "",
+        "latest_version: %s" % json.dumps(latest_version, ensure_ascii=False),
+        "latest_changes:" if latest_changes else "latest_changes: []",
     ]
+    for line in latest_changes:
+        fm.append("  - %s" % json.dumps(line, ensure_ascii=False))
+    fm += ["seo:", "  type: WebPage", "---", ""]
     body = ["<!-- 由 skills/release-notes/scripts/update_release_notes.py 从 seo/data 日志文件生成，请勿手工编辑 -->", ""]
-    versions = [v for v in versions if v["langs"].get(lang)]
     for v in versions:
         body += ["## " + v["version"], ""]
         n = 0

@@ -80,8 +80,19 @@ layout: default
       </ul>
     </section>
     {% endif %}
-    <section class="app-release-notes" aria-label="{{ site.data.ui[lang].release_notes_title }}">
-      <a href="{{ page.url | relative_url }}release-notes/">{{ site.data.ui[lang].release_notes_link }} &rarr;</a>
+    {%- assign _rn_key = 'release_notes' -%}
+    {%- if lang != 'en' -%}{%- assign _rn_key = _rn_key | append: '_' | append: lang -%}{%- endif -%}
+    {%- assign _rn = site[_rn_key] | where: 'app_slug', _slug | first -%}
+    <section class="app-release-notes" aria-labelledby="app-release-notes-title">
+      <h2 id="app-release-notes-title" class="app-release-notes__title">{{ site.data.ui[lang].app_recent_update }}{%- if _rn and _rn.latest_version and _rn.latest_version != '' %} <span>{{ _rn.latest_version }}</span>{%- endif -%}</h2>
+      {%- if _rn and _rn.latest_changes and _rn.latest_changes.size > 0 -%}
+      <ul class="app-release-notes__list">
+        {%- for _ch in _rn.latest_changes -%}
+        <li>{{ _ch | escape }}</li>
+        {%- endfor -%}
+      </ul>
+      {%- endif -%}
+      <p class="app-release-notes__more"><a href="{{ page.url | relative_url }}release-notes/">{{ site.data.ui[lang].app_release_history }} &rarr;</a></p>
     </section>
     {%- if page.producthunt_badge or page.launchbuff_badge -%}
     <section class="app-badges" aria-label="Featured badges">

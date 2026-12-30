@@ -6,6 +6,11 @@ app_title: "One Widget"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.galaxy.nothing.glass.material.widget
 app_store: ""
 lang: th
+latest_version: "1.0.3"
+latest_changes:
+  - "ปรับปรุงการแสดงผลพื้นหลัง Liquid Glass ให้ลื่นไหลและดูเรียบหรูมากขึ้น"
+  - "ปรับการจัดวางอินเทอร์เฟซหน้าจอหลักให้เรียบง่ายขึ้น"
+  - "แก้ไขปัญหาที่ทราบแล้วและอาการแอปขัดข้องต่างๆ"
 seo:
   type: WebPage
 ---

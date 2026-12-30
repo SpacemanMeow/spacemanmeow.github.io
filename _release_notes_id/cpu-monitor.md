@@ -6,6 +6,11 @@ app_title: "CPU Monitor - temperature"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.stark
 app_store: ""
 lang: id
+latest_version: "11.11.2"
+latest_changes:
+  - "Menambahkan halaman informasi detail GPU"
+  - "Menambahkan jendela melengkung suhu GPU"
+  - "Meningkatkan kecepatan peluncuran secara signifikan"
 seo:
   type: WebPage
 ---

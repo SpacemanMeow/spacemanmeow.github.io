@@ -6,6 +6,10 @@ app_title: "Meow Money Manager - 喵窝记账"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow
 app_store: https://apps.apple.com/app/id1528852284
 lang: zh
+latest_version: "1.10.7"
+latest_changes:
+  - "Google Drive 备份数据支持 Android 和 iOS 跨端恢复备份数据"
+  - "接入新的 Google 无点击登录流程，支持切换设备时无需重复点击登录"
 seo:
   type: WebPage
 ---

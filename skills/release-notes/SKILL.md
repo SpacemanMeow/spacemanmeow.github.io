@@ -24,7 +24,7 @@ description: 根据用户在对话中直接提供的升级日志生成或更新 
    python3 skills/release-notes/scripts/update_release_notes.py                 # 处理 seo/data/ 中的所有日志
    python3 skills/release-notes/scripts/update_release_notes.py seo/data/xxx_release_note   # 只处理单个日志
    ```
-   脚本会把日志文件名映射到 app slug（下划线 → 连字符，四处不一致通过脚本内的 `SLUG_ALIASES` 处理），并从 `_apps*/<slug>.md` 读取每个 App 的本地化标题以及 Google Play / App Store 链接。
+   脚本会把日志文件名映射到 app slug（下划线 → 连字符，四处不一致通过脚本内的 `SLUG_ALIASES` 处理），并从 `_apps*/<slug>.md` 读取每个 App 的本地化标题以及 Google Play / App Store 链接。同时写入 `latest_version` 与 `latest_changes`（该语言最新版本与最多 3 条顶层变更）到生成物 frontmatter，供 `_layouts/app.html` 渲染 App 页「最近更新」摘要与版本历史入口——因此**每次发版重跑本脚本即可同步 App 页摘要，无需手改生成物或 App 页**。
 4. **构建并验证**：
    ```bash
    SKIP_PAGEFIND=1 bash scripts/build.sh

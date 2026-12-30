@@ -6,6 +6,11 @@ app_title: "Meow Mood Diary"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.meow.mood.diary
 app_store: https://apps.apple.com/app/id6767560237
 lang: id
+latest_version: "1.0.4"
+latest_changes:
+  - "Mengoptimalkan gaya tampilan untuk emosi dan konteks"
+  - "Menambah dukungan bahasa Jerman, Korea, dan Vietnam"
+  - "Menambah halaman pratinjau widget desktop"
 seo:
   type: WebPage
 ---

@@ -852,6 +852,10 @@ body.no-scroll { overflow: hidden; }
 .tag-index__meta { font-family: var(--font); color: var(--text-body); font-size: var(--fs-sm); white-space: nowrap; }
 /* Release Note 内链 + 页面 */
 .app-release-notes { margin: var(--divider-solid-gap) 0 0; padding-top: var(--divider-solid-gap); border-top: var(--divider-solid); }
+.app-release-notes__title { font-family: var(--font); color: var(--text-head); font-size: var(--fs-2xl); font-weight: var(--fw-bold); margin: 0; }
+.app-release-notes__list { margin: var(--space-5) 0 0; padding-left: var(--space-7); font-family: var(--font); color: var(--text-body); font-size: var(--fs-md); line-height: 1.75; }
+.app-release-notes__list li + li { margin-top: var(--space-2); }
+.app-release-notes__more { margin: var(--space-5) 0 0; }
 .app-release-notes a,
 .release-note__back a { font-family: var(--font); color: var(--accent-strong); font-size: var(--fs-md); font-weight: var(--fw-body); text-decoration: none; }
 

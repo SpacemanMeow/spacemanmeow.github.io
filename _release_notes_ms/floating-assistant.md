@@ -6,6 +6,11 @@ app_title: "Floating Assistant"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.floating.apps.assistive.touch.pro
 app_store: ""
 lang: ms
+latest_version: "3.1.3"
+latest_changes:
+  - "Tambah tetingkap terapung grafik suhu GPU"
+  - "Memperbaiki kedudukan tetingkap terapung yang tersalah selepas putaran skrin"
+  - "Tambah label CPU, GPU, RAM dan BAT pada tetingkap terapung supaya jenis maklumat lebih mudah dikenali"
 seo:
   type: WebPage
 ---

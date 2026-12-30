@@ -6,6 +6,10 @@ app_title: "Meow Money Manager"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.money.manager.bookkeeping.meow
 app_store: https://apps.apple.com/app/id1528852284
 lang: en
+latest_version: "1.10.7"
+latest_changes:
+  - "Google Drive backup data now supports cross-platform restoration between Android and iOS."
+  - "Added the new Google zero-tap sign-in flow, so switching devices no longer requires signing in again."
 seo:
   type: WebPage
 ---

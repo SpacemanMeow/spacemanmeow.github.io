@@ -6,6 +6,9 @@ app_title: "Crosshair Aim for FPS Games"
 google_play: https://play.google.com/store/apps/details?id=com.glgjing.crosshair.aim.fps.game
 app_store: ""
 lang: en
+latest_version: "4.0.10"
+latest_changes:
+  - "Add two new Christmas-themed crosshairs"
 seo:
   type: WebPage
 ---

@@ -13,21 +13,23 @@
 
 其余所有日志遵循默认规则（`only_clock` → `only-clock`、`cpu_monitor` → `cpu-monitor`、`system_monitor` → `system-monitor`、`floating_assistant` → `floating-assistant`、`meow_fm` → `meow-fm`、`one_widget` → `one-widget`、`meow_money_manager` → `meow-money-manager`）。
 
-## 版本数（英文，2026-11-25 核实）
+## 版本数（英文，2026-12-29 核实）
 
 | App | 版本数 |
 |---|---|
-| meow-money-manager | 31 |
-| cpu-monitor | 19 |
+| meow-money-manager | 32 |
+| cpu-monitor | 20 |
 | only-clock | 12 |
-| meow-habits | 10 |
 | system-monitor | 11 |
-| floating-assistant | 9 |
-| meow-todo-list | 8 |
+| meow-habits | 10 |
+| floating-assistant | 10 |
+| meow-todo-list | 9 |
 | cross-hair | 8 |
 | meow-fm | 5 |
+| one-widget | 4 |
 | meow-mood-diary | 3 |
-| one-widget | 3 |
+
+备注：生成器同时向每语 Release Note frontmatter 写入 `latest_version` / `latest_changes`（最新版本 + 最多 3 条顶层变更），`_layouts/app.html` 据此渲染 App 页「最近更新」摘要与版本历史入口。
 
 ## 日志位置与生命周期
 
