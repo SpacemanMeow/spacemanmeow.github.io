@@ -94,7 +94,7 @@ layout: default
       {%- endif -%}
       <p class="app-release-notes__more"><a href="{{ page.url | relative_url }}release-notes/">{{ site.data.ui[lang].app_release_history }} &rarr;</a></p>
     </section>
-    {%- if page.producthunt_badge or page.launchbuff_badge -%}
+    {%- if page.producthunt_badge or page.launchbuff_badge or page.launchbuck_badge -%}
     <section class="app-badges" aria-label="Featured badges">
       {%- if page.producthunt_badge -%}
       <a href="{{ page.producthunt_badge.url }}" target="_blank" rel="noopener noreferrer">
@@ -104,6 +104,11 @@ layout: default
       {%- if page.launchbuff_badge -%}
       <a href="{{ page.launchbuff_badge }}" target="_blank" rel="noopener noreferrer" title="Featured on LaunchBuff">
         <img src="https://launchbuff.com/badge-featured-dark.svg" alt="Featured on LaunchBuff" width="256" height="80" />
+      </a>
+      {%- endif -%}
+      {%- if page.launchbuck_badge -%}
+      <a href="{{ page.launchbuck_badge.url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ page.launchbuck_badge.image }}" alt="{{ page.launchbuck_badge.alt }}" width="190" height="58" />
       </a>
       {%- endif -%}
     </section>
