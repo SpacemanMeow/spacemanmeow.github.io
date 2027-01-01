@@ -2,17 +2,17 @@
 
 > **配套规范**：`SEO-I18N-PLAYBOOK.md`（每批开工/收工必读）。本文档是**唯一状态源**：不依赖会话记忆、不依赖上下文是否溢出。
 > **关联**：词库 `SEO-KEYWORDS.md`　教研 `SITE-AUDIT.md`　总台账 `SEO-PROGRESS.md`
-> **最后更新**：2027-01-01　**校验基准**：2027-01-01 构建通过（715 页 / 48293 词 / 715 页 hreflang）；五语 `check_article.py` FAIL=0/WARN=0、`htmlproofer` 0 failure、教研 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认）。
+> **最后更新**：2027-01-01　**校验基准**：2027-01-01 构建通过（720 页 / 48735 词 / 720 页 hreflang）；五语 `check_article.py` FAIL=0/WARN=0、`htmlproofer` 0 failure、教研 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认）、perf_budget 6 PASS。
 
 ## 1. 当前状态（5 语全部全量上线）
 
 | 语言 | 代码 | 子路径 | 状态 | 文章 | App | 结构页 | 术语 | Release Note |
 |---|---|---|---|---|---|---|---|---|
-| English | `en` | `/` | ✅ 基线 | 76 | 11 | 10 | 27 | 11 |
-| 中文 | `zh` | `/zh/` | ✅ 已上线 | 76 | 11 | 10 | 27 | 11 |
-| Bahasa Indonesia | `id` | `/id/` | ✅ 已上线 | 76 | 11 | 10 | 27 | 11 |
-| 马来语 `ms` | `ms` | `/ms/` | ✅ 已上线 | 76 | 11 | 10 | 27 | 11 |
-| 泰语 `th` | `th` | `/th/` | ✅ 已上线 | 76 | 11 | 10 | 27 | 11 |
+| English | `en` | `/` | ✅ 基线 | 77 | 11 | 10 | 27 | 11 |
+| 中文 | `zh` | `/zh/` | ✅ 已上线 | 77 | 11 | 10 | 27 | 11 |
+| Bahasa Indonesia | `id` | `/id/` | ✅ 已上线 | 77 | 11 | 10 | 27 | 11 |
+| 马来语 `ms` | `ms` | `/ms/` | ✅ 已上线 | 77 | 11 | 10 | 27 | 11 |
+| 泰语 `th` | `th` | `/th/` | ✅ 已上线 | 77 | 11 | 10 | 27 | 11 |
 
 > 数量为 2027-01-01 文件系统实测；**实测优先于任何台账数字**。5 语文章 / 应用 / 结构页 / 术语 / Release Note 完全对称，由 `SITE-AUDIT.md` I18N-03 / CONTENT-07 硬门禁校验。
 > 获客语言背景：印尼 / 泰国 / 马来搜索展示量占比高，故扩展顺序为 `id` → `th` → `ms`；证据见 `SEO-KEYWORDS.md` 各语言词库。
@@ -64,6 +64,7 @@
 | 2026-12-01 | PASS（5 语 / 705 页；Pagefind 47264 词） | PASS（706 文件 / 4060 内链 / 0 failure） | 74/74 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`clock-widget-android-flip-digital` 5 语同骨架上线（11 锚点 / 9 FAQ H3 / 7 表）；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 705 页 / sitemap 705 loc / 6 条 hreflang × 705 页 |
 | 2026-12-02 | PASS（5 语 / 710 页；Pagefind 47765 词） | PASS（711 文件 / 4078 内链 / 0 failure） | 75/75 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`subtask-definition-examples-guide` 5 语同骨架上线（11 锚点 / 8 FAQ H3 / 6 表），多语言词义对照节已删除；8 维度 88 PASS / 0 FAIL / 0 WARN，perf_budget 6 PASS | 710 页 / sitemap 710 loc / 6 条 hreflang × 710 页 |
 | 2027-01-01 | PASS（5 语 / 715 页；Pagefind 48293 词） | PASS（716 文件 / 4131 内链 / 0 failure） | 76/76 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`new-year-habit-building-guide` 5 语同骨架上线（9 H2 / 8 FAQ H3 / 1 表 / 5 图），五语 `check_article.py` FAIL=0/WARN=0；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 715 页 / sitemap 715 loc / 6 条 hreflang × 715 页 |
+| 2027-01-01 | PASS（5 语 / 720 页；Pagefind 48735 词） | PASS（721 文件 / 4182 内链 / 0 failure） | 77/77 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`new-year-bookkeeping-guide` 5 语同骨架上线（9 H2 / 8 FAQ H3 / 1 表 / 5 图），五语 `check_article.py` FAIL=0/WARN=0，perf_budget 6 PASS；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 720 页 / sitemap 720 loc / 6 条 hreflang × 720 页 |
 
 逐次执行记录（Phase 0–5、G1–G11 分批、th/ms 全量等）见 `SITE-AUDIT.md` §8 与 git 提交历史，不在本文档逐批留存。**D12 在 `SKIP_PAGEFIND=1` 快速构建下 FAIL 是已知假阳性，不计入基线。**
 
