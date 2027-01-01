@@ -1,7 +1,7 @@
 ---
 date: 2026-11-18 09:00:00 +0800
-title: "Money Tracker คืออะไร และวิธีเลือกแอปให้เหมาะ (2026)"
-description: "คู่มือ money tracker ปี 2026: บันทึกอะไร อ่านรูปแบบการใช้เงินอย่างไร และเมื่อใดที่แอปแบบออฟไลน์อย่าง Meow Money Manager เหมาะสม"
+title: "Money Tracker คืออะไร และวิธีเลือกแอปให้เหมาะ (2027)"
+description: "คู่มือ money tracker ปี 2027: บันทึกอะไร อ่านรูปแบบการใช้เงินอย่างไร และเมื่อใดที่แอปแบบออฟไลน์อย่าง Meow Money Manager เหมาะสม"
 layout: guide
 image: /assets/images/covers/pillar-money-tracker.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp

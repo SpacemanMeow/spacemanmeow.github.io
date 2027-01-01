@@ -1,7 +1,7 @@
 ---
 date: 2026-03-12 09:00:00 +0800
 title: "Floating Assistant: Bola Sentuh Terapung Ramah Kebolehcapaian"
-description: "Floating assistive touch android terbaik 2026: Floating Assistant vs Assistive Touch tentang label, screen-reader, gerak isyarat, privasi, dan harga."
+description: "Floating assistive touch android terbaik 2027: Floating Assistant vs Assistive Touch tentang label, screen-reader, gerak isyarat, privasi, dan harga."
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Best Apps]
 image: /assets/images/covers/best-floating-assistant-accessibility.webp
@@ -37,7 +37,7 @@ Floating Assistant merangkumi keempatnya dengan bola bertempel di tepi; Assistiv
 
 Tiga pilihan dalam jadual ini — Floating Assistant, Assistive Touch, dan kebolehcapaian sistem — mewakili tiga tahap kawalan. Floating Assistant menggabungkan butang maya, jangkauan tepi, dan gerak isyarat pada teras percuma dengan VIP pilihan. Assistive Touch menyediakan butang maya dan bola terapung dengan pembelian dalam aplikasi, sementara kebolehcapaian sistem bawaan percuma tetapi terhad dan tanpa jangkauan tepi atau gerak isyarat yang fleksibel. Jadual di bawah membedah harga, butang maya, jangkauan tepi, gerak isyarat, dan kegunaan utama. Ringkasan ini penting kerana tiada aplikasi dalam senarai ini menggantikan tetapan kebolehcapaian sistem — semuanya berfungsi sebagai pintasan ke sana.
 
-| App | Harga (2026) | Butang virtual | Jangkauan tepi | Gerak isyarat | Terbaik untuk |
+| App | Harga (2027) | Butang virtual | Jangkauan tepi | Gerak isyarat | Terbaik untuk |
 |---|---|---|---|---|---|
 | **Floating Assistant** | Teras percuma + VIP | ✅ | ✅ | ✅ | Akses fleksibel |
 | **Assistive Touch** | Percuma + IAP | ✅ | ✅ | ✅ | Butang virtual sederhana |

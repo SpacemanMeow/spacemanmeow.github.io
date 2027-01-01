@@ -1,7 +1,7 @@
 ---
 date: 2026-04-12 09:00:00 +0800
 title: "Meow Money Manager untuk Mahasiswa: Catat Perbelanjaan di Sela Kuliah"
-description: "Aplikasi catatan kewangan mahasiswa: Meow Money Manager vs YNAB, Goodbudget, EveryDollar — percuma, tanpa akaun, multi mata wang, tuntutan balik, harga 2026."
+description: "Aplikasi catatan kewangan mahasiswa: Meow Money Manager vs YNAB, Goodbudget, EveryDollar — percuma, tanpa akaun, multi mata wang, tuntutan balik, harga 2027."
 layout: guide
 tags: [Meow Money, Expense Tracker, Android, Best Apps]
 image: /assets/images/covers/best-meow-money-manager-students.webp
@@ -25,7 +25,7 @@ Mahasiswa memerlukan aplikasi bajet yang berbeza kerana arus kas naik-turun — 
 
 ## Apa yang perlu dicari mahasiswa
 
-Sebuah aplikasi bajet mahasiswa yang baik pada 2026 perlu memenuhi tujuh perkara asas: teras percuma untuk mencatat perbelanjaan tanpa bayaran, tiada akaun wajib supaya data kekal milik anda, entri pantas dalam masa sepuluh saat di sela kuliah, transaksi berulang untuk sewa bilik dan langganan, sokongan multi mata wang untuk kuliah di luar negara, eksport CSV untuk tuntutan balik, serta paparan yang mesra dan comel supaya anda benar-benar membukanya setiap hari. Meow Money Manager menutup kesemua tujuh keperluan ini dengan storan di peranti di sebalik kunci cap jari, lebih 50 simbol mata wang, dan lebih 400 ikon, tanpa pendaftaran akaun atau log masuk bank. Tiga pesaing lain di bawah — YNAB, Goodbudget, dan EveryDollar — dinilai semula mengikut kos dan sokongan mata wang. Senarai di bawah menghuraikan setiap kriteria supaya anda tahu apa yang perlu disemak sebelum memilih aplikasi catatan kewangan percuma untuk kehidupan kampus.
+Sebuah aplikasi bajet mahasiswa yang baik pada 2027 perlu memenuhi tujuh perkara asas: teras percuma untuk mencatat perbelanjaan tanpa bayaran, tiada akaun wajib supaya data kekal milik anda, entri pantas dalam masa sepuluh saat di sela kuliah, transaksi berulang untuk sewa bilik dan langganan, sokongan multi mata wang untuk kuliah di luar negara, eksport CSV untuk tuntutan balik, serta paparan yang mesra dan comel supaya anda benar-benar membukanya setiap hari. Meow Money Manager menutup kesemua tujuh keperluan ini dengan storan di peranti di sebalik kunci cap jari, lebih 50 simbol mata wang, dan lebih 400 ikon, tanpa pendaftaran akaun atau log masuk bank. Tiga pesaing lain di bawah — YNAB, Goodbudget, dan EveryDollar — dinilai semula mengikut kos dan sokongan mata wang. Senarai di bawah menghuraikan setiap kriteria supaya anda tahu apa yang perlu disemak sebelum memilih aplikasi catatan kewangan percuma untuk kehidupan kampus.
 
 - **Teras percuma** — Anda tidak perlu membayar untuk mencatat perbelanjaan; **aplikasi catatan kewangan percuma** tidak mematok perbelanjaan untuk ciri dasar.
 - **Tanpa akaun wajib** — satu kata laluan lebih sedikit, dan data tetap milik Anda.
@@ -39,7 +39,7 @@ Sebuah aplikasi bajet mahasiswa yang baik pada 2026 perlu memenuhi tujuh perkara
 
 Empat aplikasi dalam jadual ini — Meow Money Manager, YNAB, Goodbudget, dan EveryDollar — mewakili empat pendekatan bajet mahasiswa. Meow Money Manager percuma pada terasnya, tanpa akaun, dengan lebih 50 mata wang dan storan di peranti. YNAB percuma setahun untuk mahasiswa terverifikasi, kemudian $109 setahun dengan segerak bank dan kaedah zero-based. Goodbudget percuma dengan 20 amplop dan kira-kira $70 setahun pada peringkat Plus, sementara EveryDollar kira-kira $79.99 setahun untuk Premium. Jadual di bawah membedah harga, keperluan akaun, multi mata wang, dan kesesuaian untuk mahasiswa. Ringkasan ini menonjolkan satu fakta: hanya Meow Money Manager yang menggabungkan teras percuma, tiada akaun, dan banyak mata wang.
 
-| Aplikasi | Harga (2026) | Akaun | Multi mata wang | Paling sesuai untuk mahasiswa |
+| Aplikasi | Harga (2027) | Akaun | Multi mata wang | Paling sesuai untuk mahasiswa |
 |---|---|---|---|---|
 | **Meow Money Manager** | Teras percuma + VIP pilihan | **Tidak** (di peranti + cap jari) | ✅ 50+ mata wang | Percuma, peribadi, comel |
 | **YNAB** | Percuma 1 tahun (mahasiswa), lalu $109/tahun | Ya (cloud) | Terhad (kebanyakan USD) | Metode + tahun pertama percuma |

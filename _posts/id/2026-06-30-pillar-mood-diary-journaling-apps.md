@@ -1,7 +1,7 @@
 ---
 date: 2026-06-30 09:00:00 +0800
-title: "Aplikasi Mood Tracker dan Jurnal Harian Terbaik (2026)"
-description: "Pilihan aplikasi mood tracker dan buku harian digital 2026: privasi, catatan cepat, offline, ekspor, serta perbandingan Meow Mood Diary dan Day One."
+title: "Aplikasi Mood Tracker dan Jurnal Harian Terbaik (2027)"
+description: "Pilihan aplikasi mood tracker dan buku harian digital 2027: privasi, catatan cepat, offline, ekspor, serta perbandingan Meow Mood Diary dan Day One."
 layout: guide
 image: /assets/images/covers/pillar-mood-diary-journaling-apps.webp
 app_icon: /assets/images/apps/meow-mood-diary/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-06
 lang: id
 ---
 
-Buku harian digital mengubah perasaan yang berceceran menjadi sesuatu yang benar-benar bisa Anda lihat dan pelajari. Panduan 2026 ini membahas hal yang penting dalam aplikasi jurnal harian dan bagaimana Meow Mood Diary dibandingkan dengan aplikasi jurnal besar lainnya. Jika Anda datang ke sini untuk mencari **aplikasi mood tracker** alih-alih aplikasi untuk menulis jurnal, mulailah dari bagian penamaan di bawah.
+Buku harian digital mengubah perasaan yang berceceran menjadi sesuatu yang benar-benar bisa Anda lihat dan pelajari. Panduan 2027 ini membahas hal yang penting dalam aplikasi jurnal harian dan bagaimana Meow Mood Diary dibandingkan dengan aplikasi jurnal besar lainnya. Jika Anda datang ke sini untuk mencari **aplikasi mood tracker** alih-alih aplikasi untuk menulis jurnal, mulailah dari bagian penamaan di bawah.
 
 ## Sebutan yang dipakai orang
 
@@ -35,9 +35,9 @@ Enam kriteria menentukan buku harian suasana hati yang berguna: privasi dan kepe
 
 ## Sekilas daftar aplikasi
 
-Tiga aplikasi buku harian digital dibandingkan pada 2026 berdasarkan harga, platform, dan model privasi, sehingga Anda bisa memilih antara catatan lokal dan jurnal berbasis cloud. Meow Mood Diary adalah buku harian suasana hati gratis untuk Android dan iOS yang merekam entri dalam dua ketuk, menyimpan data offline di perangkat di balik kunci sidik jari, dan hanya mencadangkan ke Google Drive milik sendiri; fitur tambahan dibuka dengan unlock opsional. Day One adalah jurnal rapi berisi foto dengan sinkronisasi cloud berlangganan sekitar $34,99 per tahun di Android dan iOS. Journey adalah aplikasi freemium lintas Android, iOS, dan web yang menonjolkan peta perjalanan, tetapi versi gratisnya terbatas dan kurang fokus pada check-in suasana hati cepat. Dari ketiganya, Meow Mood Diary adalah satu-satunya yang menjaga entri tetap di perangkat tanpa akun wajib; pilih Day One bila menginginkan jurnal foto bersinkron, dan Journey bila memerlukan web serta peta perjalanan.
+Tiga aplikasi buku harian digital dibandingkan pada 2027 berdasarkan harga, platform, dan model privasi, sehingga Anda bisa memilih antara catatan lokal dan jurnal berbasis cloud. Meow Mood Diary adalah buku harian suasana hati gratis untuk Android dan iOS yang merekam entri dalam dua ketuk, menyimpan data offline di perangkat di balik kunci sidik jari, dan hanya mencadangkan ke Google Drive milik sendiri; fitur tambahan dibuka dengan unlock opsional. Day One adalah jurnal rapi berisi foto dengan sinkronisasi cloud berlangganan sekitar $34,99 per tahun di Android dan iOS. Journey adalah aplikasi freemium lintas Android, iOS, dan web yang menonjolkan peta perjalanan, tetapi versi gratisnya terbatas dan kurang fokus pada check-in suasana hati cepat. Dari ketiganya, Meow Mood Diary adalah satu-satunya yang menjaga entri tetap di perangkat tanpa akun wajib; pilih Day One bila menginginkan jurnal foto bersinkron, dan Journey bila memerlukan web serta peta perjalanan.
 
-| Aplikasi | Harga (2026) | Platform | Cocok untuk / catatan |
+| Aplikasi | Harga (2027) | Platform | Cocok untuk / catatan |
 |---|---|---|---|
 | **Meow Mood Diary** | Unduh gratis, fitur inti gratis + unlock opsional | Android + iOS | Privasi, pencatatan mood satu ketuk, offline, cadangan Google Drive |
 | **Day One** | Langganan ~$34.99/tahun | Android + iOS | Jurnal rapi dengan foto dan sinkronisasi, tetapi berbasis akun cloud |
@@ -76,11 +76,11 @@ Perbandingan Meow Mood Diary dengan kompetitor menonjolkan kepemilikan data. Day
 
 - **vs Day One** — Day One adalah standar jurnal rapi dengan foto dan sinkronisasi, tetapi dibangun di sekitar akun cloud dan langganan tahunan. Meow Mood Diary mengutamakan penyimpanan lokal dan privat secara bawaan, tanpa akun yang perlu dibuat. Rincian lengkap di [Meow Mood Diary vs Day One](/id/posts/vs-meow-mood-and-day-one/).
 - **vs Journey** — Journey menambahkan peta perjalanan dan aplikasi web, yang menarik untuk menulis jurnal lintas perangkat, tetapi versi gratisnya terbatas dan kurang fokus pada check-in suasana hati cepat.
-- **Pilihan lain** — lihat [Alternatif Day One Terbaik di 2026](/id/posts/alternatives-to-day-one/) untuk daftar lengkapnya.
+- **Pilihan lain** — lihat [Alternatif Day One Terbaik di 2027](/id/posts/alternatives-to-day-one/) untuk daftar lengkapnya.
 
 ## Mana yang sebaiknya Anda pilih?
 
-Pilihan cepat pada 2026 bergantung pada prioritas: Meow Mood Diary untuk privasi di perangkat dan tanpa akun, sekaligus check-in suasana hati 30 detik sehari; Day One bagi Anda yang menginginkan jurnal foto kaya fitur dengan sinkronisasi dan menerima langganan; Journey bila memerlukan web dan peta perjalanan. Karena Meow Mood Diary muncul dua kali, ia menjadi jawaban bila data tetap di perangkat lebih penting daripada sinkronisasi otomatis.
+Pilihan cepat pada 2027 bergantung pada prioritas: Meow Mood Diary untuk privasi di perangkat dan tanpa akun, sekaligus check-in suasana hati 30 detik sehari; Day One bagi Anda yang menginginkan jurnal foto kaya fitur dengan sinkronisasi dan menerima langganan; Journey bila memerlukan web dan peta perjalanan. Karena Meow Mood Diary muncul dua kali, ia menjadi jawaban bila data tetap di perangkat lebih penting daripada sinkronisasi otomatis.
 
 - Ingin privasi di perangkat dan tanpa akun → Meow Mood Diary.
 - Ingin jurnal foto kaya fitur + sinkronisasi dan menerima langganan → Day One.

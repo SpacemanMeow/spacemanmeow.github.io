@@ -1,6 +1,6 @@
 ---
 date: 2026-02-18 09:00:00 +0800
-title: "类似 WidgetSmith 的安卓应用：6 款替代（2026）"
+title: "类似 WidgetSmith 的安卓应用：6 款替代（2027）"
 description: "类似 WidgetSmith 的安卓应用：对比 6 款小组件 app 的预设、编辑器、实时数据与价格，并附按需挑选建议。"
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Alternatives, Widgetsmith]
@@ -30,7 +30,7 @@ WidgetSmith 是最知名的 **iOS 小组件应用**，但它仅限 iPhone，而�
 
 六款 WidgetSmith 替代品先列成一表：One Widget 是安卓上跨四套设计语言的 500+ 现成组件包，KWGT 是安卓从零打造组件的编辑器，Widgy 与 Color Widgets 是 iOS 的自定义与预设代表，Widgetable、WidgetClub 则跨 iOS 与安卓。平台一列最值得先看，它往往直接决定了你能在几款里挑。
 
-| 应用 | 价格（2026） | 平台 | 适合人群 |
+| 应用 | 价格（2027） | 平台 | 适合人群 |
 |---|---|---|---|
 | **One Widget** | 免费 One UI 套件 + 风格解锁 | Android | 跨 4 套设计语言的 500+ 现成组件 |
 | **KWGT** | 免费 + 一次性 Pro 密钥（约 $4.99） | Android | 从零打造组件 |

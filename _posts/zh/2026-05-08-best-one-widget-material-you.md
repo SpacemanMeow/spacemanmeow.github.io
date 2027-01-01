@@ -1,7 +1,7 @@
 ---
 date: 2026-05-08 09:00:00 +0800
 title: "One Widget 与 Material You：贴合你壁纸的小组件"
-description: "2026 年 Material You 小组件对比：One Widget 与 KWGT 在动态配色、主题匹配、安卓时钟小组件 app 与价格上的差别。"
+description: "2027 年 Material You 小组件对比：One Widget 与 KWGT 在动态配色、主题匹配、安卓时钟小组件 app 与价格上的差别。"
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Best Apps]
 image: /assets/images/covers/best-one-widget-material-you.webp
@@ -36,9 +36,9 @@ Material You 小组件的价值在于系统替你把配色做好，判断它是�
 
 ## 参赛选手一览
 
-参赛选手一览对比三款 2026 年的 Material You 小组件方案，三者都宣称支持 Material You，但"支持"的含义并不相同：One Widget 免费核心加 VIP、真正跟着壁纸走、点按即放；系统组件完全免费、点按即放，但样式有限；KWGT 免费加 Pro 密钥、要自己写 Kode 把颜色逻辑搭出来。差别集中在"设置"一列——点按即放意味着几分钟布置好一屏，"设计"意味着先想清楚布局再逐项调公式；不确定是否需要那么强掌控力，先用免费档摆一版主屏再决定。
+参赛选手一览对比三款 2027 年的 Material You 小组件方案，三者都宣称支持 Material You，但"支持"的含义并不相同：One Widget 免费核心加 VIP、真正跟着壁纸走、点按即放；系统组件完全免费、点按即放，但样式有限；KWGT 免费加 Pro 密钥、要自己写 Kode 把颜色逻辑搭出来。差别集中在"设置"一列——点按即放意味着几分钟布置好一屏，"设计"意味着先想清楚布局再逐项调公式；不确定是否需要那么强掌控力，先用免费档摆一版主屏再决定。
 
-| 应用 | 价格（2026） | 动态配色 | 设置 | 感知主题 | 适合人群 |
+| 应用 | 价格（2027） | 动态配色 | 设置 | 感知主题 | 适合人群 |
 |---|---|---|---|---|---|
 | **One Widget** | 免费核心 + VIP | ✅ 主题匹配 | 点按即放 | ✅ | 原生观感、快 |
 | **KWGT** | 免费 + Pro 密钥 | ⚠️ 手动 Kode | 设计 | ⚠️ 手动 | 完全掌控 |

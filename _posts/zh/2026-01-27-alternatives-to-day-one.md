@@ -1,7 +1,7 @@
 ---
 date: 2026-01-27 09:00:00 +0800
-title: "2026 年最佳 Day One 替代应用"
-description: "2026 年 Day One 替代与心情日记 app 哪个好：六款日记应用在价格、隐私、平台与导出上的对比，说明每款适合谁并附迁移清单。"
+title: "2027 年最佳 Day One 替代应用"
+description: "2027 年 Day One 替代与心情日记 app 哪个好：六款日记应用在价格、隐私、平台与导出上的对比，说明每款适合谁并附迁移清单。"
 layout: guide
 tags: [Meow Mood Diary, Mood Diary, Android, Alternatives, Day One]
 image: /assets/images/covers/alternatives-to-day-one.webp
@@ -26,7 +26,7 @@ Day One 是一款强大的日记应用，但它 **约 35 美元/年的订阅** �
 
 Day One 的确精致，但对不少人来说，写日记的门槛被它抬高了。最常见的转身理由有：
 
-- 大多数人常用的功能，却要 **支付年订阅**（2026 年约 35 美元/年）。
+- 大多数人常用的功能，却要 **支付年订阅**（2027 年约 35 美元/年）。
 - 默认 **云同步**——有些用户想要自己掌控的纯本地存储。
 - **以长文为主**——如果你只想快速记录心情，并不理想。
 - **偏重 iPhone**——安卓 App 与网页端的体验落后于 iOS 版。
@@ -38,7 +38,7 @@ Day One 的确精致，但对不少人来说，写日记的门槛被它抬高了
 
 六款 Day One 替代品先列成一表：Journey 覆盖安卓、iOS、网页、Windows 与 Mac 五个平台，是跨平台写作最接近的对手；Momento 是纯 iOS，Meow Mood Diary、Diaro、Daylio、Grid Diary 横跨安卓与 iOS；只有 Meow Mood Diary 强调私密、完全离线。平台覆盖往往比功能多寡更能决定你能不能坚持用下去。
 
-| 应用 | 价格（2026） | 平台 | 最适合 |
+| 应用 | 价格（2027） | 平台 | 最适合 |
 |---|---|---|---|
 | **Meow Mood Diary** | 免费核心 + VIP | 安卓、iOS | 私密、可爱的心情日记 |
 | **Journey** | 免费 + 云订阅 | 安卓、iOS、网页、Win、Mac | 跨平台日记 |

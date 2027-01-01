@@ -1,7 +1,7 @@
 ---
 date: 2026-10-09 09:00:00 +0800
 title: "One Widget vs KWGT：精选组件，还是完全掌控？"
-description: "2026 年 One Widget 与 KWGT 对比：500+ 现成安卓小组件对阵从零搭建的编辑器；含小组件盒子替代与安卓桌面小组件哪个好的判断。"
+description: "2027 年 One Widget 与 KWGT 对比：500+ 现成安卓小组件对阵从零搭建的编辑器；含小组件盒子替代与安卓桌面小组件哪个好的判断。"
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Comparison, KWGT]
 image: /assets/images/covers/vs-one-widget-and-kwgt.webp
@@ -10,7 +10,7 @@ lang: zh
 last_modified_at: 2026-11-24
 ---
 
-两者都自定义你的主屏，但方式不同。**One Widget** 自带 500+ 成品、紧跟潮流的组件，你只需改尺寸、放上去即可。**KWGT**（Kustom Widget Maker）则是一个从零开始的编辑器，你能搭建任何想象得到的组件。这份 **One Widget vs KWGT** 对比，帮你在 2026 年挑对 **[安卓组件应用](/zh/glossary/what-is-a-home-screen-widget/)**。如果你在找的是不用进编辑器的 **KWGT 中文替代**，下面「设置成本」那一行基本就决定了。
+两者都自定义你的主屏，但方式不同。**One Widget** 自带 500+ 成品、紧跟潮流的组件，你只需改尺寸、放上去即可。**KWGT**（Kustom Widget Maker）则是一个从零开始的编辑器，你能搭建任何想象得到的组件。这份 **One Widget vs KWGT** 对比，帮你在 2027 年挑对 **[安卓组件应用](/zh/glossary/what-is-a-home-screen-widget/)**。如果你在找的是不用进编辑器的 **KWGT 中文替代**，下面「设置成本」那一行基本就决定了。
 
 先想清楚一个问题：你想要的是"今天下班前主屏就变好看"，还是"我要一块别人没有、每个像素都由我决定的组件"？前者是把成品摆进房间，后者是亲手盖房子——投入的时间差可能是几秒和几小时。还有一个现实问题：你有没有小众数据想摆上桌面（天气公式、正在播放的歌曲信息、自定义统计）？有的话，编辑器的价值才真正显现；没有的话，精选组件往往更省事也更好看。
 
@@ -141,7 +141,7 @@ One Widget 与 KWGT 之外，找 **KWGT 中文替代** 的人按原本想搭什�
 - **灵动坞替代** 与 **iScreen 替代** / **米写替代** 更偏灵动岛式胶囊或桌面美化套装；One Widget 用 Glass 与 Nothing 两套预设覆盖这些外观，且不必切到另一套主题体系。若只是在意"像不像"，成品预设就够了。
 - 若你要的只是稳定的时钟与日历，专门的时钟组件比通用组件包更轻；若还想摆上 Wi-Fi、手电筒开关，通用包才划算。按组件数量决定装哪类，避免为了两块组件装一个大工具箱。
 
-完整名单见 [2026 年最佳 WidgetSmith 替代应用](/zh/posts/alternatives-to-widgetsmith/)。
+完整名单见 [2027 年最佳 WidgetSmith 替代应用](/zh/posts/alternatives-to-widgetsmith/)。
 
 ## 典型场景
 

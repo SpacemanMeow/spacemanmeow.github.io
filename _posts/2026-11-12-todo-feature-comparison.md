@@ -332,7 +332,7 @@ Meow Todo List can: tasks, lists and tags are stored on the device and work offl
 
 ## 11. Further reading and glossary
 
-- [Android to-do and task manager app overview (2026)](/posts/pillar-todo-list-task-manager-apps-android/)
+- [Android to-do and task manager app overview (2027)](/posts/pillar-todo-list-task-manager-apps-android/)
 - [Meow Todo List vs Todoist: where they actually differ](/posts/vs-meow-todo-and-todoist/)
 - [Meow Todo List for beginners](/posts/best-meow-todo-list-android/)
 - [The complete Meow Todo List tutorial](/posts/tutorial-meow-todo-list/)

@@ -16,7 +16,7 @@ This article first explains **what a habit app is and what it is actually good f
 
 > Reading scope: this is a deep analysis of **habit tracking mechanics** only. Expense tracking, task management, health data platforms and community features are mentioned only where they change how a record is defined. Features, quotas and pricing follow the official pages and store listings checked in November 2026; after an update, trust what the app itself shows.
 
-If you care more about which one fits you than how they count, see [Best Habit Tracker Apps for Android (2026)](/posts/pillar-habit-tracker-apps-android/), [Meow Habits vs Streaks: Which One Is Easier to Stick With?](/posts/vs-meow-habits-and-streaks/), [Meow Habits for Beginners](/posts/best-meow-habits-beginners/) and [The Complete Meow Habits Tutorial](/posts/tutorial-meow-habits/).
+If you care more about which one fits you than how they count, see [Best Habit Tracker Apps for Android (2027)](/posts/pillar-habit-tracker-apps-android/), [Meow Habits vs Streaks: Which One Is Easier to Stick With?](/posts/vs-meow-habits-and-streaks/), [Meow Habits for Beginners](/posts/best-meow-habits-beginners/) and [The Complete Meow Habits Tutorial](/posts/tutorial-meow-habits/).
 
 ## At a glance: how 7 apps model habits
 

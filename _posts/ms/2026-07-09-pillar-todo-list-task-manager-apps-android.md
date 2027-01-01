@@ -1,7 +1,7 @@
 ---
 date: 2026-07-09 09:00:00 +0800
-title: "Aplikasi To-Do List dan Pengurus Tugasan Terbaik untuk Android (2026)"
-description: "Panduan aplikasi to-do list Android 2026: pilih pengurus tugasan dengan kalendar, subtugasan, peringatan, offline, dan percuma; Meow Todo List vs Todoist."
+title: "Aplikasi To-Do List dan Pengurus Tugasan Terbaik untuk Android (2027)"
+description: "Panduan aplikasi to-do list Android 2027: pilih pengurus tugasan dengan kalendar, subtugasan, peringatan, offline, dan percuma; Meow Todo List vs Todoist."
 layout: guide
 image: /assets/images/covers/pillar-todo-list-task-manager-apps-android.webp
 app_icon: /assets/images/apps/meow-todo-list/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-06
 lang: ms
 ---
 
-Senarai tugasan hanya berguna kalau Anda benar-benar membukanya, dan aplikasi peringatan tugasan yang tepat membuat itu terjadi dan bukannya jadi satu tab lagi yang diabaikan. Panduan 2026 ini membincangkan apa yang membuat aplikasi tugasan harian Android layak digunakan, aplikasi to-do offline percuma mana yang sepadan dengan waktu Anda, dan bagaimana Meow Todo List berhadapan dengan alternatif Todoist dan pemimpin kategori lain-lain.
+Senarai tugasan hanya berguna kalau Anda benar-benar membukanya, dan aplikasi peringatan tugasan yang tepat membuat itu terjadi dan bukannya jadi satu tab lagi yang diabaikan. Panduan 2027 ini membincangkan apa yang membuat aplikasi tugasan harian Android layak digunakan, aplikasi to-do offline percuma mana yang sepadan dengan waktu Anda, dan bagaimana Meow Todo List berhadapan dengan alternatif Todoist dan pemimpin kategori lain-lain.
 
 ## Mengapa aplikasi to-do list penting di Android
 
@@ -33,9 +33,9 @@ Sebuah **[aplikasi to-do list](/ms/glossary/what-is-a-to-do-list/)** yang baik d
 
 ## Gambaran pilihan yang ada
 
-Tiga aplikasi dalam senarai 2026 mewakili tiga gaya pengurusan tugasan: **Meow Todo List** (percuma + unlock pilihan, Android + iOS) menggabungkan kalendar, subtugasan, peringatan, dan penyegerakan Drive/WebDav; **Todoist** (percuma + Pro ~$48/tahun) menawarkan input bahasa semula jadi dan kolaborasi dengan lengkung belajar lebih curam; **TickTick** (percuma + ~$35.99/tahun) menggabungkan kalendar dan pomodoro dengan antara muka lebih ramai. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara kesederhanaan dan ciri yang mendalam.
+Tiga aplikasi dalam senarai 2027 mewakili tiga gaya pengurusan tugasan: **Meow Todo List** (percuma + unlock pilihan, Android + iOS) menggabungkan kalendar, subtugasan, peringatan, dan penyegerakan Drive/WebDav; **Todoist** (percuma + Pro ~$48/tahun) menawarkan input bahasa semula jadi dan kolaborasi dengan lengkung belajar lebih curam; **TickTick** (percuma + ~$35.99/tahun) menggabungkan kalendar dan pomodoro dengan antara muka lebih ramai. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara kesederhanaan dan ciri yang mendalam.
 
-| Aplikasi | Harga (2026) | Platform | Sesuai untuk / catatan |
+| Aplikasi | Harga (2027) | Platform | Sesuai untuk / catatan |
 |---|---|---|---|
 | **Meow Todo List** | Muat turun percuma, teras percuma + unlock pilihan | Android + iOS | Paparan kalendar, subtugasan, peringatan, penyegerakan Drive/WebDav, CSV |
 | **Todoist** | Percuma + Pro ~$48/tahun | Android + iOS | Input bahasa alami dan kolaborasi, tetapi lengkung belajar lebih curam |
@@ -74,7 +74,7 @@ Baca lebih dalam:
 
 - **vs Todoist** — Todoist kuat dengan input bahasa alami dan ciri tim, tetapi kekuatan itu datang bersama lengkung belajar dan langganan Pro untuk bahagian terbaiknya. Meow Todo List tetap sederhana dan comel, percuma untuk bermula, dengan kalendar dan subtugasan yang paling sering digunakan orang. Butiran lengkap di [Meow Todo List vs Todoist](/ms/posts/vs-meow-todo-and-todoist/).
 - **vs TickTick** — TickTick menggabungkan kalendar dan pomodoro dan memang tangguh, tetapi antara muka yang lebih ramai tidak sesuai untuk semua orang; Meow Todo List menukar sebahagian kedalaman dengan pengalaman harian yang lebih tenang.
-- **Pilihan lain** — lihat [Alternatif Todoist Terbaik 2026](/ms/posts/alternatives-to-todoist/) untuk gambaran lengkap.
+- **Pilihan lain** — lihat [Alternatif Todoist Terbaik 2027](/ms/posts/alternatives-to-todoist/) untuk gambaran lengkap.
 
 ## Mana yang sebaiknya Anda pilih?
 

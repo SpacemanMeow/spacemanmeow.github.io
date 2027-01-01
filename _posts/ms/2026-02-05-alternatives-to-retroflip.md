@@ -1,7 +1,7 @@
 ---
 date: 2026-02-05 09:00:00 +0800
-title: "Alternatif Retroflip Terbaik di 2026"
-description: "Alternatif Retroflip 2026: enam aplikasi jam flip dibandingkan tentang tema, white noise, mode terapung, widget, dan platform, plus panduan pilih mengikut…"
+title: "Alternatif Retroflip Terbaik di 2027"
+description: "Alternatif Retroflip 2027: enam aplikasi jam flip dibandingkan tentang tema, white noise, mode terapung, widget, dan platform, plus panduan pilih mengikut…"
 layout: guide
 tags: [Only Clock, Flip Clock, Android, Alternatives, Retroflip]
 image: /assets/images/covers/alternatives-to-retroflip.webp
@@ -26,9 +26,9 @@ Retroflip adalah jam flip retro percuma yang tampan untuk Android, tetapi enam a
 
 ## Alternatif Retroflip terbaik sekilas
 
-Enam alternatif Retroflip terbaik 2026 terdiri daripada Only Clock, FliTik, Flip Clock: World Clock, Fullscreen Clock, Flip Clock: Digital Desk Widget, dan Flip Clock — Digital Clock, dengan model harga daripada teras percuma dan buka kunci hingga percuma dengan pembelian dalam aplikasi. Jadual di bawah meringkaskan perbezaan yang paling penting: platform, animasi flip skrin penuh, bilangan tema, white noise, overlay jam terapung, widget, cuaca, Pomodoro, format 12/24 jam, dan iklan. Only Clock adalah satu-satunya yang merangkumi suara, overlay, widget, dan kedua-dua Android serta iOS, manakala FliTik menambah Pomodoro dan hitung mundur. Empat pilihan lain tertumpu pada iOS dengan pelbagai darjah kedalaman. Ringkasan ini membantu anda menapis senarai sebelum membaca butiran setiap jam.
+Enam alternatif Retroflip terbaik 2027 terdiri daripada Only Clock, FliTik, Flip Clock: World Clock, Fullscreen Clock, Flip Clock: Digital Desk Widget, dan Flip Clock — Digital Clock, dengan model harga daripada teras percuma dan buka kunci hingga percuma dengan pembelian dalam aplikasi. Jadual di bawah meringkaskan perbezaan yang paling penting: platform, animasi flip skrin penuh, bilangan tema, white noise, overlay jam terapung, widget, cuaca, Pomodoro, format 12/24 jam, dan iklan. Only Clock adalah satu-satunya yang merangkumi suara, overlay, widget, dan kedua-dua Android serta iOS, manakala FliTik menambah Pomodoro dan hitung mundur. Empat pilihan lain tertumpu pada iOS dengan pelbagai darjah kedalaman. Ringkasan ini membantu anda menapis senarai sebelum membaca butiran setiap jam.
 
-| App | Harga (2026) | Platform | Terbaik untuk |
+| App | Harga (2027) | Platform | Terbaik untuk |
 |---|---|---|---|
 | **Only Clock** | Teras percuma + buka kunci | Android, iOS | Tema, white noise, jam terapung, widget |
 | **FliTik** | Percuma + IAP | iOS (dan desktop/Android) | Pomodoro, hitung mundur, jam flip ambient |

@@ -16,7 +16,7 @@ This article looks only at budgeting. We break down the budgeting mechanics of *
 
 > Reading scope: this piece is a deep analysis of the **budgeting feature** only. Other capabilities of expense tracker apps (bank sync, reports, bill management, multi-currency, etc.) are not compared here.
 
-If you also want a broader feature comparison, see: [Meow Money Manager vs YNAB: Which Budget App Fits You?](/posts/vs-meow-money-and-ynab/), [Best Mint Alternatives in 2026](/posts/alternatives-to-mint/) and [Best Budget & Expense Tracker Apps for Android (2026)](/posts/pillar-budget-expense-tracker-apps-android/).
+If you also want a broader feature comparison, see: [Meow Money Manager vs YNAB: Which Budget App Fits You?](/posts/vs-meow-money-and-ynab/), [Best Mint Alternatives in 2027](/posts/alternatives-to-mint/) and [Best Budget & Expense Tracker Apps for Android (2027)](/posts/pillar-budget-expense-tracker-apps-android/).
 
 ## At a glance: 7 apps' budgeting at a glance
 

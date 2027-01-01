@@ -16,7 +16,7 @@ Artikel ini hanya membincangkan ciri bajet. Kami bedah mekanisme bajet **7 aplik
 
 > Skop bacaan: artikel ini tulen analisis mendalam ciri **bajet**. Ciri lain aplikasi catatan kewangan (segerak bank, laporan, pengurusan bil, multi mata wang, dll.) tidak dibandingkan di sini.
 
-Kalau berminat juga dengan perbandingan ciri secara keseluruhan, baca: [Meow Money Manager vs YNAB: Mana Aplikasi Bajet yang Sesuai untuk Anda?](/ms/posts/vs-meow-money-and-ynab/), [Alternatif Mint Terbaik 2026](/ms/posts/alternatives-to-mint/), dan [Aplikasi Bajet & Expense Tracker Terbaik untuk Android (2026)](/ms/posts/pillar-budget-expense-tracker-apps-android/).
+Kalau berminat juga dengan perbandingan ciri secara keseluruhan, baca: [Meow Money Manager vs YNAB: Mana Aplikasi Bajet yang Sesuai untuk Anda?](/ms/posts/vs-meow-money-and-ynab/), [Alternatif Mint Terbaik 2027](/ms/posts/alternatives-to-mint/), dan [Aplikasi Bajet & Expense Tracker Terbaik untuk Android (2027)](/ms/posts/pillar-budget-expense-tracker-apps-android/).
 
 ## Sekilas: semak pantas mekanisme bajet 7 aplikasi
 

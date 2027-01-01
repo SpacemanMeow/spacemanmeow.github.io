@@ -1,7 +1,7 @@
 ---
 date: 2026-04-29 09:00:00 +0800
 title: "Meow Todo 学生版：别错过任何 syllabus 截止日"
-description: "2026 年学生待办清单推荐：Meow Todo 与 Todoist、Microsoft To Do、TickTick 对比——学生免费待办、待办清单子任务免费、可爱待办app、日历视图与无需账号。"
+description: "2027 年学生待办清单推荐：Meow Todo 与 Todoist、Microsoft To Do、TickTick 对比——学生免费待办、待办清单子任务免费、可爱待办app、日历视图与无需账号。"
 layout: guide
 tags: [Meow Todo, To-Do List, Android, Best Apps]
 image: /assets/images/covers/best-meow-todo-list-students.webp
@@ -31,7 +31,7 @@ last_modified_at: 2026-11-24
 
 四款学生待办应用都有子任务和日历，差别集中在价格、账号和"额外能力"：Meow Todo 核心免费、无需账号、数据本地；Todoist 强在方法和协作，但要 Pro（约 $48/年）才解锁完整能力；Microsoft To Do 对用 Office 365 的学生近乎免费；TickTick 把任务、日历、番茄钟、习惯打包成一体机。四款都需云账号（Meow Todo 是唯一例外）——按"预算、要不要账号、学校用什么生态"三问筛，通常很快就能定。
 
-| 应用 | 价格（2026） | 账号 | 子任务 | 日历 | 最适合学生 |
+| 应用 | 价格（2027） | 账号 | 子任务 | 日历 | 最适合学生 |
 |---|---|---|---|---|---|
 | **Meow Todo** | 免费核心 + 可选 VIP | **无需**（本地 + 锁） | ✅（多量需 VIP） | ✅ | 免费、私密 |
 | **Todoist** | 免费 + Pro 约 $48/年 | 需（云） | ✅ | ✅ | 方法 + 协作 |

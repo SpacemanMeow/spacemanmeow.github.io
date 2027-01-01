@@ -332,7 +332,7 @@ Meow Todo List ได้ งาน รายการ และแท็กเ�
 
 ## 11. อ่านเพิ่มและดัชนีคำศัพท์
 
-- [ภาพรวมแอปรายการสิ่งที่ต้องทำและแอปจัดการงานบน Android ปี 2026](/th/posts/pillar-todo-list-task-manager-apps-android/)
+- [ภาพรวมแอปรายการสิ่งที่ต้องทำและแอปจัดการงานบน Android ปี 2027](/th/posts/pillar-todo-list-task-manager-apps-android/)
 - [Meow Todo List ปะทะ Todoist ต่างกันตรงไหน](/th/posts/vs-meow-todo-and-todoist/)
 - [Meow Todo List สำหรับมือใหม่](/th/posts/best-meow-todo-list-android/)
 - [คู่มือ Meow Todo List ฉบับเต็ม](/th/posts/tutorial-meow-todo-list/)

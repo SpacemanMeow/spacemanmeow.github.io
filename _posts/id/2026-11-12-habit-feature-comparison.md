@@ -16,7 +16,7 @@ Artikel ini lebih dulu menjelaskan **apa itu aplikasi kebiasaan dan untuk apa ia
 
 > Ruang lingkup: tulisan ini mengupas **mekanisme pelacakan kebiasaan** secara mendalam; pencatatan keuangan, daftar tugas, platform data kesehatan dan komunitas hanya disinggung bila ikut mengubah definisi satu catatan. Fitur, kuota, dan skema bayar mengikuti halaman resmi serta deskripsi toko resmi per November 2026; setelah pembaruan, gunakan tampilan di aplikasi sebagai acuan.
 
-Kalau Anda lebih peduli pada mana yang cocok untuk saya daripada bagaimana mereka menghitung, baca juga [Aplikasi Pelacak Kebiasaan Android Terbaik (2026)](/id/posts/pillar-habit-tracker-apps-android/), [Meow Habits vs Streaks: Mana yang Lebih Mudah Konsisten?](/id/posts/vs-meow-habits-and-streaks/), [Panduan Pemula Meow Habits](/id/posts/best-meow-habits-beginners/) dan [Tutorial Lengkap Meow Habits](/id/posts/tutorial-meow-habits/).
+Kalau Anda lebih peduli pada mana yang cocok untuk saya daripada bagaimana mereka menghitung, baca juga [Aplikasi Pelacak Kebiasaan Android Terbaik (2027)](/id/posts/pillar-habit-tracker-apps-android/), [Meow Habits vs Streaks: Mana yang Lebih Mudah Konsisten?](/id/posts/vs-meow-habits-and-streaks/), [Panduan Pemula Meow Habits](/id/posts/best-meow-habits-beginners/) dan [Tutorial Lengkap Meow Habits](/id/posts/tutorial-meow-habits/).
 
 ## Sekilas: mekanisme kebiasaan 7 aplikasi
 

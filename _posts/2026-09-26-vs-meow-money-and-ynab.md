@@ -1,7 +1,7 @@
 ---
 date: 2026-09-26 09:00:00 +0800
 title: "Meow Money Manager vs YNAB: Which Budget App Fits You?"
-description: "Meow Money Manager vs YNAB in 2026: privacy-first local tracking and multi-currency ledgers vs zero-based budgeting with bank sync. Price, features, verdict."
+description: "Meow Money Manager vs YNAB in 2027: privacy-first local tracking and multi-currency ledgers vs zero-based budgeting with bank sync. Price, features, verdict."
 layout: guide
 tags: [Meow Money, Expense Tracker, Android, Comparison]
 image: /assets/images/covers/vs-meow-money-and-ynab.webp

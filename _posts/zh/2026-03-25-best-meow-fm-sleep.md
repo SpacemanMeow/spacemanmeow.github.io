@@ -1,7 +1,7 @@
 ---
 date: 2026-03-25 09:00:00 +0800
 title: "用 Meow FM 入睡：会自己关掉声景"
-description: "2026 年助眠白噪音与睡眠白噪音对比：Meow FM、Calm、Rain Rain、White Noise (TMSOFT) 在免费声景、自动停止计时器、离线播放与价格上的差别。"
+description: "2027 年助眠白噪音与睡眠白噪音对比：Meow FM、Calm、Rain Rain、White Noise (TMSOFT) 在免费声景、自动停止计时器、离线播放与价格上的差别。"
 layout: guide
 tags: [Meow FM, White Noise, Android, Best Apps]
 image: /assets/images/covers/best-meow-fm-sleep.webp
@@ -52,7 +52,7 @@ Meow FM 把音源放在设备里，并带自动停止的计时器——这是它
 
 五款助眠声音应用摆在一起对比——Meow FM、Calm、Rain Rain、White Noise (TMSOFT) 与 myNoise——最该先看的还是"睡眠计时器"：Calm 约 $69.99/年、以冥想和睡眠故事见长，却没有"循环雨声 60 分钟然后停"这种朴素选项；Meow FM 免费核心、带自动停止计时器与自然循环；Rain Rain 专注免费雨声，White Noise (TMSOFT) 约 $2.99 一次性买断大曲库，myNoise 生成式可调。为入睡花钱并非必须——若只要"按下播放、到点自停"，前四款带计时器的更直接。
 
-| 应用 | 价格（2026） | 离线 | 睡眠计时器 | 声音类型 | 适合人群 |
+| 应用 | 价格（2027） | 离线 | 睡眠计时器 | 声音类型 | 适合人群 |
 |---|---|---|---|---|---|
 | **Meow FM** | 免费核心 + 可选 VIP | ✅ | ✅ 自动停止 | 自然循环（雨、海、壁炉） | 免费、简单、带计时器 |
 | **Calm** | 约 $69.99/年（14 天试用） | ⚠️ 部分 | ❌（冥想） | 冥想 + 睡眠故事 | 故事 + 冥想 |

@@ -1,7 +1,7 @@
 ---
 date: 2026-04-25 09:00:00 +0800
 title: "Meow Todo untuk Android: Daftar Tugasan yang Tetap Ada di Telefon pintar"
-description: "Aplikasi task manager Android terbaik 2026: Meow Todo vs Todoist, Microsoft To Do, dan Google Tasks tentang privasi lokal, offline, peringatan, dan harga."
+description: "Aplikasi task manager Android terbaik 2027: Meow Todo vs Todoist, Microsoft To Do, dan Google Tasks tentang privasi lokal, offline, peringatan, dan harga."
 layout: guide
 tags: [Meow Todo, To-Do List, Android, Best Apps]
 image: /assets/images/covers/best-meow-todo-list-android.webp
@@ -36,7 +36,7 @@ Meow Todo menilai task manager Android terbaik pada empat perkara yang baru tera
 
 Empat aplikasi dalam jadual ini — Meow Todo, Todoist, Microsoft To Do, dan Google Tasks — mewakili dua pendekatan senarai tugasan Android: storan lokal peribadi dan segerak cloud. Meow Todo menawarkan teras percuma dengan data di peranti di sebalik kunci dan sandaran manual Drive atau WebDav. Todoist percuma dengan Pro kira-kira $48 setahun untuk ciri penuh dan segerak terus, sementara Microsoft To Do serta Google Tasks kedua-duanya percuma dengan segerak dalam ekosistem masing-masing. Jadual di bawah membedah harga, storan, widget, segerak, dan kegunaan utama. Ringkasan ini menonjolkan satu perkara: hanya Meow Todo yang menyimpan tugasan di peranti tanpa akaun wajib.
 
-| Aplikasi | Harga (2026) | Lokal/peribadi | Widget | Segerak | Paling sesuai untuk |
+| Aplikasi | Harga (2027) | Lokal/peribadi | Widget | Segerak | Paling sesuai untuk |
 |---|---|---|---|---|---|
 | **Meow Todo** | Teras percuma + VIP pilihan | ✅ di peranti + kunci | ✅ | Manual (Drive/WebDav) | Peribadi, lokal |
 | **Todoist** | Percuma + Pro ~$48/tahun | ❌ cloud | ✅ | ✅ terus | Daya merentas platform |

@@ -6,7 +6,7 @@ categories: [Tutorial]
 tags: [Meow Money, Expense Tracker]
 lang: th
 author: author_meow_id
-description: "คู่มือฉบับสมบูรณ์ Meow Money Manager 2026: การบันทึก งบประมาณ สมุดบัญชีหลายสกุลเงิน เบิกคืน และส่งออก CSV"
+description: "คู่มือฉบับสมบูรณ์ Meow Money Manager 2027: การบันทึก งบประมาณ สมุดบัญชีหลายสกุลเงิน เบิกคืน และส่งออก CSV"
 image: /assets/images/covers/tutorial-meow-money.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp
 doc_order: 6

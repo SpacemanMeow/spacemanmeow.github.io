@@ -1,7 +1,7 @@
 ---
 date: 2026-04-20 09:00:00 +0800
 title: "Meow Mood: Buku Harian Privat yang Tetap di Perangkat Anda"
-description: "Aplikasi buku harian privat 2026: Meow Mood vs Day One, Daylio, Apple Journal dan Penzu soal penyimpanan lokal, kunci, offline dan ekspor. Tanpa akun."
+description: "Aplikasi buku harian privat 2027: Meow Mood vs Day One, Daylio, Apple Journal dan Penzu soal penyimpanan lokal, kunci, offline dan ekspor. Tanpa akun."
 layout: guide
 tags: [Meow Mood Diary, Mood Diary, Android, Best Apps]
 image: /assets/images/covers/best-meow-mood-diary-private.webp

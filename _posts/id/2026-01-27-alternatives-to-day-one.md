@@ -1,7 +1,7 @@
 ---
 date: 2026-01-27 09:00:00 +0800
-title: "Alternatif Day One Terbaik di 2026"
-description: "Alternatif Day One 2026: enam jurnal dan buku harian mood dibandingkan dari harga, privasi, platform, ekspor, kecocokan, serta daftar periksa migrasi."
+title: "Alternatif Day One Terbaik di 2027"
+description: "Alternatif Day One 2027: enam jurnal dan buku harian mood dibandingkan dari harga, privasi, platform, ekspor, kecocokan, serta daftar periksa migrasi."
 layout: guide
 tags: [Meow Mood Diary, Mood Diary, Android, Alternatives, Day One]
 image: /assets/images/covers/alternatives-to-day-one.webp
@@ -24,7 +24,7 @@ Meow Mood Diary, Journey, Diaro, Daylio, Grid Diary, dan Momento adalah enam alt
 ![Kalender dan riwayat entri Day One](/assets/images/blog/day_one_4.webp){: width="180" .normal }
 ![Cadangan dan ekspor cloud Day One](/assets/images/blog/day_one_5.webp){: width="180" .normal }
 
-- **Langganan tahunan berbayar** (~$35/tahun di 2026) untuk fitur yang paling sering dipakai orang.
+- **Langganan tahunan berbayar** (~$35/tahun di 2027) untuk fitur yang paling sering dipakai orang.
 - **Sinkron cloud secara bawaan** — sebagian pengguna ingin penyimpanan lokal saja yang mereka kendalikan.
 - **Mengutamakan prosa** — kurang pas bila Anda hanya ingin check-in mood cepat.
 - **Condong ke iPhone** — aplikasi Android dan web tertinggal dari versi iOS.
@@ -32,9 +32,9 @@ Meow Mood Diary, Journey, Diaro, Daylio, Grid Diary, dan Momento adalah enam alt
 
 ## Alternatif Day One terbaik sekilas
 
-Meow Mood Diary, Journey, Diaro, Daylio, Grid Diary, dan Momento adalah enam alternatif Day One terbaik 2026 yang dirangkum menurut harga, platform, dan kekuatan masing-masing. Meow Mood Diary memakai inti gratis plus VIP dan tersedia di Android serta iOS; Journey, Diaro, Daylio, dan Grid Diary menawarkan tingkat gratis dengan langganan atau Pro; Momento hanya iOS. Dari keenamnya, Meow Mood Diary paling privat karena tidak pernah mengunggah entri, sementara Journey paling luas jangkauan platformnya dengan web, Windows, dan Mac. Tabel berikut memetakan perbedaan harga dan kemampuan inti sebelum Anda memindahkan jurnal.
+Meow Mood Diary, Journey, Diaro, Daylio, Grid Diary, dan Momento adalah enam alternatif Day One terbaik 2027 yang dirangkum menurut harga, platform, dan kekuatan masing-masing. Meow Mood Diary memakai inti gratis plus VIP dan tersedia di Android serta iOS; Journey, Diaro, Daylio, dan Grid Diary menawarkan tingkat gratis dengan langganan atau Pro; Momento hanya iOS. Dari keenamnya, Meow Mood Diary paling privat karena tidak pernah mengunggah entri, sementara Journey paling luas jangkauan platformnya dengan web, Windows, dan Mac. Tabel berikut memetakan perbedaan harga dan kemampuan inti sebelum Anda memindahkan jurnal.
 
-| Aplikasi | Harga (2026) | Platform | Terbaik untuk |
+| Aplikasi | Harga (2027) | Platform | Terbaik untuk |
 |---|---|---|---|
 | **Meow Mood Diary** | Inti gratis + VIP | Android, iOS | Buku harian mood privat, imut |
 | **Journey** | Gratis + langganan Cloud | Android, iOS, web, Win, Mac | Jurnal lintas platform |

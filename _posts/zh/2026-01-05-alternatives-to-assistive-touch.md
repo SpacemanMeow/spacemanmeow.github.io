@@ -1,6 +1,6 @@
 ---
 date: 2026-01-05 09:00:00 +0800
-title: "Assistive Touch 安卓替代：6 款悬浮助手对比（2026）"
+title: "Assistive Touch 安卓替代：6 款悬浮助手对比（2027）"
 description: "Assistive Touch 安卓替代方案：对比 6 款悬浮助手的虚拟按键、手势、权限、隐私与价格，并给出快速挑选建议。"
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Alternatives]
@@ -36,7 +36,7 @@ last_modified_at: 2026-11-24
 ![Assistive Touch 辅助功能与选项](/assets/images/blog/assistive_touch_4.webp){: width="180" .normal }
 ![Assistive Touch 设置与权限](/assets/images/blog/assistive_touch_5.webp){: width="180" .normal }
 
-| 应用 | 价格（2026） | 核心功能 | 附加功能 |
+| 应用 | 价格（2027） | 核心功能 | 附加功能 |
 |---|---|---|---|
 | **Floating Assistant** | 免费核心 + 解锁 | 辅助触控 | 悬浮时钟 + 实时监控 |
 | **Easy Touch** | 免费（含广告） | iOS 风格悬浮球 | 虚拟按键、手势 |

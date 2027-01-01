@@ -1,7 +1,7 @@
 ---
 date: 2026-03-07 09:00:00 +0800
 title: "把 Crosshair Aim 当作自定义叠层：任意屏幕上的专属准星"
-description: "2026 年最佳准星叠层应用：Crosshair Aim 与 Crosshair Hero 作为安卓自定义准星叠层对比——PNG 导入、透明度、按应用记忆位置、免 root、免费。"
+description: "2027 年最佳准星叠层应用：Crosshair Aim 与 Crosshair Hero 作为安卓自定义准星叠层对比——PNG 导入、透明度、按应用记忆位置、免 root、免费。"
 layout: guide
 tags: [Crosshair Aim, Crosshair, Android, Best Apps]
 image: /assets/images/covers/best-cross-hair-overlay.webp
@@ -16,7 +16,7 @@ last_modified_at: 2026-11-24
 
 ## 一个自定义叠层需要什么
 
-自定义准星叠层在 2026 年需要五项条件：能在任意应用之上叠层（不限于游戏）、支持自定义 PNG 或图片、可调透明度与融合、按位置记忆，以及无需 root（标准叠层权限即可）。这五条看着朴素，实则划掉了大半同类工具——"任意应用"排除只认单一游戏的注入式插件，"自定义 PNG"排除只能选预设圆点的应用，"免 root"挡掉需改系统文件的方案。Crosshair Aim 与 Crosshair Hero 都达标，前者多一枚实时浮动调节器，后者偏 30+ 快速预设。
+自定义准星叠层在 2027 年需要五项条件：能在任意应用之上叠层（不限于游戏）、支持自定义 PNG 或图片、可调透明度与融合、按位置记忆，以及无需 root（标准叠层权限即可）。这五条看着朴素，实则划掉了大半同类工具——"任意应用"排除只认单一游戏的注入式插件，"自定义 PNG"排除只能选预设圆点的应用，"免 root"挡掉需改系统文件的方案。Crosshair Aim 与 Crosshair Hero 都达标，前者多一枚实时浮动调节器，后者偏 30+ 快速预设。
 
 - **任意应用叠层**——不限于游戏。
 - **自定义 PNG / 图片**——你自己的准星美术。
@@ -42,7 +42,7 @@ last_modified_at: 2026-11-24
 
 三款准星叠层先摆在一起对比——Crosshair Aim、Crosshair Hero 与仅 iOS 的 Crosshair X——三款都支持自定义 PNG、任意应用叠层与透明度，主要差别在价格与调节方式：Crosshair Aim 是免费核心加 VIP、主打完全自定义掌控，Crosshair Hero 是免费加内购、走预设加自定义，Crosshair X 免费加订阅但只支持 iOS。安卓用户可直接把 Crosshair X 排除；"免费核心"意味着能先用内置样式验证是否真需要叠层，先试后买比一上来订阅更稳妥。
 
-| 应用 | 价格（2026） | 自定义 PNG | 任意应用 | 透明度 | 适合人群 |
+| 应用 | 价格（2027） | 自定义 PNG | 任意应用 | 透明度 | 适合人群 |
 |---|---|---|---|---|---|
 | **Crosshair Aim** | 免费核心 + VIP | ✅（VIP） | ✅ | ✅ | 完全自定义掌控 |
 | **Crosshair Hero** | 免费 + 内购 | ✅ | ✅ | ✅ | 预设 + 自定义 |

@@ -1,7 +1,7 @@
 ---
 date: 2026-04-16 09:00:00 +0800
 title: "Meow Mood: Buku Harian Mood yang Pas di Sela Jadwal Padat"
-description: "Aplikasi buku harian digital terbaik 2026: Meow Mood vs Day One, Journey, Daylio dan Grid Diary soal catatan cepat, tren, privasi dan harga."
+description: "Aplikasi buku harian digital terbaik 2027: Meow Mood vs Day One, Journey, Daylio dan Grid Diary soal catatan cepat, tren, privasi dan harga."
 layout: guide
 tags: [Meow Mood Diary, Mood Diary, Android, Best Apps]
 image: /assets/images/covers/best-meow-mood-diary-diary.webp
@@ -38,7 +38,7 @@ Dengan pemeriksaan itu, Meow Mood adalah pilihan **aplikasi mood tracker Android
 
 Meow Mood, Day One, Journey, Daylio, dan Grid Diary adalah lima kandidat aplikasi jurnal mood yang dirangkum menurut harga, platform, gaya mood, privasi, dan kegunaan. Meow Mood gratis di inti dengan ketuk ikon dan penyimpanan lokal tanpa unggahan; Day One langganan Silver atau Gold dengan sinkron cloud; Journey langganan berbasis Drive; Daylio dan Grid Diary gratis dengan langganan, masing-masing memakai ikon dan pertanyaan pemandu. Hanya Meow Mood dan Daylio yang mengutamakan privasi lokal. Tabel berikut memetakan perbedaan sebelum Anda memilih.
 
-| Aplikasi | Harga (2026) | Platform | Gaya mood | Privasi | Terbaik untuk |
+| Aplikasi | Harga (2027) | Platform | Gaya mood | Privasi | Terbaik untuk |
 |---|---|---|---|---|---|
 | **Meow Mood** | Inti gratis + VIP opsional | Android + iOS | Ketuk ikon | ✅ lokal, tanpa unggahan | Ringan, privat |
 | **Day One** | Langganan (Silver/Gold); gratis terbatas | Android+iOS+Mac+Web | Entri manual | ⚠️ sinkron cloud | Jurnal fitur lengkap |

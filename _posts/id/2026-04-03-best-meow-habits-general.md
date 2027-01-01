@@ -1,7 +1,7 @@
 ---
 date: 2026-04-03 09:00:00 +0800
 title: "Meow Habits: Aplikasi Pelacak Kebiasaan yang Membuat Konsistensi Terasa Imut"
-description: "Aplikasi habit tracker terbaik Android 2026: Meow Habits vs Streaks, Habitica dan Loop — pelacak kebiasaan gratis dengan widget, pengingat, kalender, offline."
+description: "Aplikasi habit tracker terbaik Android 2027: Meow Habits vs Streaks, Habitica dan Loop — pelacak kebiasaan gratis dengan widget, pengingat, kalender, offline."
 layout: guide
 tags: [Meow Habits, Habit Tracker, Android, Best Apps]
 image: /assets/images/covers/best-meow-habits-general.webp
@@ -38,7 +38,7 @@ Itulah yang membedakan pilihan **aplikasi habit tracker gratis terbaik di Androi
 
 Meow Habits, Streaks, Habitica, dan Loop adalah empat kandidat aplikasi habit tracker yang dirangkum menurut harga, platform, mode build/break, privasi, dan kegunaan. Meow Habits gratis di inti dengan VIP opsional serta tersedia di Android dan iOS; Streaks sekali bayar ~$4.99 dan hanya iOS; Habitica gratis dengan langganan bergamifikasi; Loop gratis open-source dan hanya Android. Hanya Meow Habits dan Streaks yang mendukung build dan break sekaligus menjaga privasi lokal. Tabel berikut memetakan perbedaan sebelum Anda memilih aplikasi yang benar-benar dipasang orang.
 
-| Aplikasi | Harga (2026) | Platform | Build/break | Privasi | Terbaik untuk |
+| Aplikasi | Harga (2027) | Platform | Build/break | Privasi | Terbaik untuk |
 |---|---|---|---|---|---|
 | **Meow Habits** | Inti gratis + VIP opsional | Android + iOS | ✅ keduanya | ✅ offline + kunci | Imut, lintas platform |
 | **Streaks** | Sekali bayar (~$4.99) | **Hanya iOS** | ✅ keduanya | ✅ lokal + Health | Kesederhanaan khusus Apple |

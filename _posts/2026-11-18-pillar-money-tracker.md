@@ -1,7 +1,7 @@
 ---
 date: 2026-11-18 09:00:00 +0800
-title: "Money Tracker: What It Is and How to Choose an App (2026)"
-description: "Money tracker guide for 2026: what to record, how to read spending patterns, and when a private offline app like Meow Money Manager fits."
+title: "Money Tracker: What It Is and How to Choose an App (2027)"
+description: "Money tracker guide for 2027: what to record, how to read spending patterns, and when a private offline app like Meow Money Manager fits."
 layout: guide
 image: /assets/images/covers/pillar-money-tracker.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp

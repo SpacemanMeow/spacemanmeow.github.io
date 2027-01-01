@@ -1,7 +1,7 @@
 ---
 date: 2026-03-21 09:00:00 +0800
 title: "Meow FM untuk Fokus: White Noise yang Memblokir Pejabat"
-description: "Aplikasi suara fokus 2026: Meow FM vs Calm, Noisli, Brain.fm tentang loop noise, pemasa, offline, harga — white noise percuma fokus."
+description: "Aplikasi suara fokus 2027: Meow FM vs Calm, Noisli, Brain.fm tentang loop noise, pemasa, offline, harga — white noise percuma fokus."
 layout: guide
 tags: [Meow FM, White Noise, Android, Best Apps]
 image: /assets/images/covers/best-meow-fm-focus.webp
@@ -45,7 +45,7 @@ Meow FM menangani itu dengan fail suara lokal, sehingga **white noise offline** 
 
 Lima aplikasi dalam jadual ini — Meow FM, Calm, Noisli, Brain.fm, dan myNoise — mewakili lima falsafah fokus yang berbeza. Meow FM menawarkan gelung alami percuma dengan pemasa berhenti sendiri dan main balik luar talian. Calm berharga kira-kira $69.99 setahun dengan muzik dan meditasi, Noisli dan myNoise membenarkan pencampuran serta pelarasan bunyi, sementara Brain.fm menjual muzik fungsional hasil AI secara langganan. Jadual di bawah membedah harga, main balik luar talian, pemasa, gaya bunyi, dan kegunaan utama. Ringkasan ini menonjolkan satu perkara penting untuk fokus: pemasa dan main balik luar talian tidak boleh disembunyikan di sebalik paywall.
 
-| App | Price (2026) | Offline | Pemasa | Sound style | Best for |
+| App | Price (2027) | Offline | Pemasa | Sound style | Best for |
 |---|---|---|---|---|---|
 | **Meow FM** | Free core + optional VIP | ✅ | ✅ | Nature loops (rain, sea, fireplace) | Free, simple focus |
 | **Calm** | ~$69.99/yr (14-day trial) | ⚠️ partial | ❌ | Meditations + focus music | Meditation-style focus |

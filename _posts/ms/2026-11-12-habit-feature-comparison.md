@@ -16,7 +16,7 @@ Artikel ini terlebih dahulu menerangkan **apa itu aplikasi tabiat dan apa gunany
 
 > Skop bacaan: tulisan ini mengupas **mekanisme penjejak tabiat** secara mendalam; pencatatan perbelanjaan, senarai tugasan, platform data kesihatan dan komuniti hanya disebut apabila ia mengubah takrif satu rekod. Ciri, kuota dan cara bayar mengikut halaman rasmi serta keterangan kedai rasmi setakat November 2026; selepas kemas kini, pakai apa yang dipaparkan dalam aplikasi.
 
-Kalau anda lebih peduli tentang mana satu sesuai untuk saya berbanding bagaimana mereka mengira, baca juga [Aplikasi Penjejak Tabiat Android Terbaik (2026)](/ms/posts/pillar-habit-tracker-apps-android/), [Meow Habits vs Streaks: Mana Lebih Mudah Konsisten?](/ms/posts/vs-meow-habits-and-streaks/), [Panduan Pemula Meow Habits](/ms/posts/best-meow-habits-beginners/) dan [Tutorial Lengkap Meow Habits](/ms/posts/tutorial-meow-habits/).
+Kalau anda lebih peduli tentang mana satu sesuai untuk saya berbanding bagaimana mereka mengira, baca juga [Aplikasi Penjejak Tabiat Android Terbaik (2027)](/ms/posts/pillar-habit-tracker-apps-android/), [Meow Habits vs Streaks: Mana Lebih Mudah Konsisten?](/ms/posts/vs-meow-habits-and-streaks/), [Panduan Pemula Meow Habits](/ms/posts/best-meow-habits-beginners/) dan [Tutorial Lengkap Meow Habits](/ms/posts/tutorial-meow-habits/).
 
 ## Sekilas: mekanisme tabiat 7 aplikasi
 

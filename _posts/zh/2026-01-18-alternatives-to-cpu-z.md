@@ -1,6 +1,6 @@
 ---
 date: 2026-01-18 09:00:00 +0800
-title: "CPU Z 安卓替代：6 款应用对比（2026）"
+title: "CPU Z 安卓替代：6 款应用对比（2027）"
 description: "CPU Z 安卓替代方案：对比 6 款应用的实时 CPU 温度、频率、悬浮小组件与价格，并给出按需求挑选的简明指南。"
 layout: guide
 tags: [CPU Monitor, CPU Temperature, Android, Alternatives, CPU-Z]
@@ -38,7 +38,7 @@ CPU-Z 的强项是"一次性把硬件参数查清楚"，可一旦你想持续观
 
 六款 CPU-Z 替代品大致分两类：CPU Monitor 与 System Monitor 偏"实时监控 + 悬浮窗"，DevCheck、AIDA64、Device Info HW、Droid Hardware Info 偏"参数报告"，价格从免费到免费加专业版不等，按需取用即可。先看你要的是实时仪表盘还是静态参数表，再往下对照各自的价格与平台。
 
-| 应用 | 价格（2026） | 平台 | 最适合 |
+| 应用 | 价格（2027） | 平台 | 最适合 |
 |---|---|---|---|
 | **CPU Monitor** | 免费核心 + 解锁 | 安卓 | 实时温度、频率、悬浮窗 |
 | **DevCheck** | 免费 + 专业版 | 安卓、iOS | 详细的硬件与传感器信息 |

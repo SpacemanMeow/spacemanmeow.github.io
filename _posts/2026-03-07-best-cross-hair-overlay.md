@@ -1,7 +1,7 @@
 ---
 date: 2026-03-07 09:00:00 +0800
 title: "Crosshair Aim as a Custom Overlay: Your Own Reticle on Any Screen"
-description: "Best crosshair overlay app in 2026: Crosshair Aim vs Crosshair Hero for Android — PNG import, transparency, per-app positioning, no root, free."
+description: "Best crosshair overlay app in 2027: Crosshair Aim vs Crosshair Hero for Android — PNG import, transparency, per-app positioning, no root, free."
 layout: guide
 tags: [Crosshair Aim, Crosshair, Android, Best Apps]
 image: /assets/images/covers/best-cross-hair-overlay.webp
@@ -14,7 +14,7 @@ Beyond shooters, a **[custom crosshair overlay](/glossary/what-is-a-crosshair/)*
 
 ## What a custom overlay needs
 
-A custom crosshair overlay in 2026 needs five things: an overlay that works in any app, not just games, PNG or image import for your own reticle art, transparency and blend controls, per-app position memory, and no root beyond the standard permission. Crosshair Aim and Crosshair Hero both qualify, but the first adds a live floating adjuster while the second leans on 30+ quick presets. The comparison below weighs full custom control against preset convenience.
+A custom crosshair overlay in 2027 needs five things: an overlay that works in any app, not just games, PNG or image import for your own reticle art, transparency and blend controls, per-app position memory, and no root beyond the standard permission. Crosshair Aim and Crosshair Hero both qualify, but the first adds a live floating adjuster while the second leans on 30+ quick presets. The comparison below weighs full custom control against preset convenience.
 
 - **Any-app overlay** — not just games.
 - **Custom PNG / image** — your own reticle art.
@@ -24,7 +24,7 @@ A custom crosshair overlay in 2026 needs five things: an overlay that works in a
 
 ## Best crosshair overlay app: what to look for
 
-Five checks define a good custom crosshair overlay in 2026: PNG or image import, transparency and blend, per-app position memory, no root, and a usable free core with an optional unlock. A good **custom crosshair overlay** is more than a static dot. Judge it on:
+Five checks define a good custom crosshair overlay in 2027: PNG or image import, transparency and blend, per-app position memory, no root, and a usable free core with an optional unlock. A good **custom crosshair overlay** is more than a static dot. Judge it on:
 
 - **PNG / image import** — drop in your own reticle art instead of a preset.
 - **Transparency and blend** — sit cleanly over any background, light or dark.
@@ -36,9 +36,9 @@ For **custom crosshair overlay Android no root** use, both Crosshair Aim and Cro
 
 ## The contenders at a glance
 
-Three crosshair overlay apps are compared below on 2026 price, custom PNG support, any-app coverage and transparency, so full custom control is weighed against preset-plus-import convenience. Crosshair Aim offers a free core plus VIP with PNG import and a live adjuster; Crosshair Hero includes custom PNG from the start with 30+ presets and in-app purchases; Crosshair X is an iOS-only subscription option. All three draw over any app without root, but the Android pair differs on live control versus preset convenience.
+Three crosshair overlay apps are compared below on 2027 price, custom PNG support, any-app coverage and transparency, so full custom control is weighed against preset-plus-import convenience. Crosshair Aim offers a free core plus VIP with PNG import and a live adjuster; Crosshair Hero includes custom PNG from the start with 30+ presets and in-app purchases; Crosshair X is an iOS-only subscription option. All three draw over any app without root, but the Android pair differs on live control versus preset convenience.
 
-| App | Price (2026) | Custom PNG | Any app | Transparency | Best for |
+| App | Price (2027) | Custom PNG | Any app | Transparency | Best for |
 |---|---|---|---|---|---|
 | **Crosshair Aim** | Free core + VIP | ✅ (VIP) | ✅ | ✅ | Full custom control |
 | **Crosshair Hero** | Free + IAP | ✅ | ✅ | ✅ | Preset + custom |
@@ -97,7 +97,7 @@ Crosshair Hero (package `me.okitastudio.crosshairherofps`) offers preset styles 
 
 ## Which should you pick?
 
-Two pick-by-need rules settle the custom overlay choice in 2026: choose Crosshair Aim for 80+ styles, a live adjuster and PNG import, or Crosshair Hero for presets plus custom PNG with a quicker setup. The first is the full-control option for trainers and emulators; the second gets recognizable reticles on screen fastest. Decide whether you want to fine-tune on top of the app or start from a preset, then pick.
+Two pick-by-need rules settle the custom overlay choice in 2027: choose Crosshair Aim for 80+ styles, a live adjuster and PNG import, or Crosshair Hero for presets plus custom PNG with a quicker setup. The first is the full-control option for trainers and emulators; the second gets recognizable reticles on screen fastest. Decide whether you want to fine-tune on top of the app or start from a preset, then pick.
 
 - Want the **best crosshair overlay app for FPS games** with **80+ styles + live adjuster + PNG import** → **Crosshair Aim**.
 - Want **presets + custom PNG, quick** → **Crosshair Hero**.
@@ -106,7 +106,7 @@ Two pick-by-need rules settle the custom overlay choice in 2026: choose Crosshai
 
 ## Typical scenarios
 
-Five typical scenarios show where a custom crosshair overlay earns its place in 2026: aim trainers, emulators, your own reticle art, per-app positioning, and low-contrast backgrounds. Crosshair Aim covers them with PNG import (VIP), transparency and size controls, and a floating adjuster that stays put across apps. Crosshair Hero is the shorter path when a preset plus custom PNG is enough. Both need only the standard overlay permission, with no root.
+Five typical scenarios show where a custom crosshair overlay earns its place in 2027: aim trainers, emulators, your own reticle art, per-app positioning, and low-contrast backgrounds. Crosshair Aim covers them with PNG import (VIP), transparency and size controls, and a floating adjuster that stays put across apps. Crosshair Hero is the shorter path when a preset plus custom PNG is enough. Both need only the standard overlay permission, with no root.
 
 - **Aim trainers and emulators** — keep a fixed reference point over any window, not just games.
 - **Your own reticle art** — import a PNG (VIP) so the crosshair matches your style exactly.

@@ -1,7 +1,7 @@
 ---
 date: 2026-04-03 09:00:00 +0800
 title: "Meow Habits：把坚持变得可爱的习惯追踪器"
-description: "2026 年习惯打卡应用推荐：Meow Habits 与 Streaks、Habitica、Loop 对比——免费习惯打卡、习惯打卡小部件、日历视图、离线与价格。"
+description: "2027 年习惯打卡应用推荐：Meow Habits 与 Streaks、Habitica、Loop 对比——免费习惯打卡、习惯打卡小部件、日历视图、离线与价格。"
 layout: guide
 tags: [Meow Habits, Habit Tracker, Android, Best Apps]
 image: /assets/images/covers/best-meow-habits-general.webp
@@ -42,7 +42,7 @@ last_modified_at: 2026-11-24
 
 四款习惯应用都支持养成与戒除，所以真正的分水岭在平台、隐私和动力机制：Meow Habits 免费核心、难得地横跨安卓与 iOS 且能离线加锁；Streaks 约 $4.99 一次性买断、仅 iOS、走苹果生态；Loop 免费开源、仅安卓的极简派；Habitica 免费加订阅、用游戏化换动力但要把数据交给账号。先按手机系统筛一遍，再按"要不要游戏化"和"在不在意本地存储"缩小范围。
 
-| 应用 | 价格（2026） | 平台 | 养成/戒除 | 隐私 | 适合人群 |
+| 应用 | 价格（2027） | 平台 | 养成/戒除 | 隐私 | 适合人群 |
 |---|---|---|---|---|---|
 | **Meow Habits** | 免费核心 + 可选 VIP | Android + iOS | ✅ 两者 | ✅ 离线 + 锁 | 可爱、跨平台 |
 | **Streaks** | 一次性（约 $4.99） | **仅 iOS** | ✅ 两者 | ✅ 本地 + Health | 苹果党极简 |

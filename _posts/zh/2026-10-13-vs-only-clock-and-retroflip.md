@@ -1,7 +1,7 @@
 ---
 date: 2026-10-13 09:00:00 +0800
 title: "Only Clock vs Flip Clock：哪款翻页时钟应用？"
-description: "2026 年 Only Clock 与 Flip Clock 对比：带白噪音与悬浮模式的全屏翻页时钟对阵免费带广告的翻页应用，回答安卓翻页时钟哪个好。"
+description: "2027 年 Only Clock 与 Flip Clock 对比：带白噪音与悬浮模式的全屏翻页时钟对阵免费带广告的翻页应用，回答安卓翻页时钟哪个好。"
 layout: guide
 tags: [Only Clock, Flip Clock, Android, Comparison, Retroflip]
 image: /assets/images/covers/vs-only-clock-and-retroflip.webp
@@ -10,7 +10,7 @@ lang: zh
 last_modified_at: 2026-11-24
 ---
 
-两者都呈现经典的翻页外观，但附赠的额外功能不同。**Only Clock** 是一款带白噪音与悬浮模式的主题化全屏翻页时钟。**Flip Clock** 则是一款人气免费的翻页时钟应用——简单、全屏、带广告。这份 **Only Clock vs Flip Clock** 对比，帮你在 2026 年挑一款 **[翻页时钟](/zh/glossary/what-is-a-flip-clock/)应用**。如果你其实是在问 **安卓翻页时钟哪个好**，或想找 **翻页时钟替代**，下面的功能与广告两行就是答案。
+两者都呈现经典的翻页外观，但附赠的额外功能不同。**Only Clock** 是一款带白噪音与悬浮模式的主题化全屏翻页时钟。**Flip Clock** 则是一款人气免费的翻页时钟应用——简单、全屏、带广告。这份 **Only Clock vs Flip Clock** 对比，帮你在 2027 年挑一款 **[翻页时钟](/zh/glossary/what-is-a-flip-clock/)应用**。如果你其实是在问 **安卓翻页时钟哪个好**，或想找 **翻页时钟替代**，下面的功能与广告两行就是答案。
 
 选型的核心问题很朴素：你想要的只是一块会翻页的钟，还是一个"钟 + 声音 + 桌面组件"的床头伴侣？只想看时间的人，多一个功能就是多一层干扰；而把旧手机长期插在床边的人，往往同时需要夜里的声音和抬眼可见的时间。两款都免费起步，差别集中在主题、声音、悬浮与广告这四件事上——先看你在意哪几件，再决定是否付费解锁。
 
@@ -142,7 +142,7 @@ Only Clock 与 Flip Clock 之外，找 **翻页时钟替代** 的人按这块钟
 - **翻页时钟24H 替代** 更看重 24 小时制与日期显示；Only Clock 在设置里直接提供 12/24 小时切换，这类需求能直接满足。
 - 从 **翻页时钟替代** 或 **翻页时钟哪个好** 搜过来，判断顺序仍是：有没有广告、整夜亮着会不会太亮、要不要白噪音或专注计时。按这三项排优先级，比看主题数量更实用。
 
-完整名单见 [2026 年最佳 Retroflip 替代应用](/zh/posts/alternatives-to-retroflip/)。
+完整名单见 [2027 年最佳 Retroflip 替代应用](/zh/posts/alternatives-to-retroflip/)。
 
 ## 典型场景
 

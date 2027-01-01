@@ -6,7 +6,7 @@ categories: [Tutorial]
 tags: [Meow Money, Expense Tracker]
 lang: id
 author: author_meow_id
-description: "Panduan lengkap Meow Money Manager 2026: pencatatan, anggaran, buku kas multi mata uang, reimburse, dan ekspor CSV."
+description: "Panduan lengkap Meow Money Manager 2027: pencatatan, anggaran, buku kas multi mata uang, reimburse, dan ekspor CSV."
 image: /assets/images/covers/tutorial-meow-money.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp
 doc_order: 6

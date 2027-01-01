@@ -1,7 +1,7 @@
 ---
 date: 2026-11-18 09:00:00 +0800
-title: "Money Tracker: Apa Itu dan Cara Memilih Aplikasinya (2026)"
-description: "Panduan money tracker 2026: apa yang dicatat, cara membaca pola pengeluaran, dan kapan aplikasi lokal seperti Meow Money Manager cocok."
+title: "Money Tracker: Apa Itu dan Cara Memilih Aplikasinya (2027)"
+description: "Panduan money tracker 2027: apa yang dicatat, cara membaca pola pengeluaran, dan kapan aplikasi lokal seperti Meow Money Manager cocok."
 layout: guide
 image: /assets/images/covers/pillar-money-tracker.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp

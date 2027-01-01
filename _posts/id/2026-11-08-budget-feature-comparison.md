@@ -16,7 +16,7 @@ Artikel ini hanya membahas fitur anggaran. Kami bedah mekanisme anggaran **7 apl
 
 > Cakupan bacaan: artikel ini murni analisis mendalam fitur **anggaran**. Fitur lain aplikasi pencatat keuangan (sinkron bank, laporan, manajemen tagihan, multi mata uang, dll.) tidak dibandingkan di sini.
 
-Kalau tertarik juga dengan perbandingan fitur secara keseluruhan, baca: [Meow Money Manager vs YNAB: Mana Aplikasi Anggaran yang Cocok untuk Anda?](/id/posts/vs-meow-money-and-ynab/), [Alternatif Mint Terbaik 2026](/id/posts/alternatives-to-mint/), dan [Aplikasi Budget & Expense Tracker Terbaik untuk Android (2026)](/id/posts/pillar-budget-expense-tracker-apps-android/).
+Kalau tertarik juga dengan perbandingan fitur secara keseluruhan, baca: [Meow Money Manager vs YNAB: Mana Aplikasi Anggaran yang Cocok untuk Anda?](/id/posts/vs-meow-money-and-ynab/), [Alternatif Mint Terbaik 2027](/id/posts/alternatives-to-mint/), dan [Aplikasi Budget & Expense Tracker Terbaik untuk Android (2027)](/id/posts/pillar-budget-expense-tracker-apps-android/).
 
 ## Sekilas: cek cepat mekanisme anggaran 7 aplikasi
 

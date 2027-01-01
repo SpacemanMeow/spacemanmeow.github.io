@@ -1,7 +1,7 @@
 ---
 date: 2026-04-12 09:00:00 +0800
 title: "Meow Money Manager untuk Mahasiswa: Catat Pengeluaran di Sela Kuliah"
-description: "Aplikasi catatan keuangan mahasiswa: Meow Money Manager vs YNAB, Goodbudget, EveryDollar — gratis, tanpa akun, multi mata uang, reimburse, harga 2026."
+description: "Aplikasi catatan keuangan mahasiswa: Meow Money Manager vs YNAB, Goodbudget, EveryDollar — gratis, tanpa akun, multi mata uang, reimburse, harga 2027."
 layout: guide
 tags: [Meow Money, Expense Tracker, Android, Best Apps]
 image: /assets/images/covers/best-meow-money-manager-students.webp
@@ -39,7 +39,7 @@ Meow Money Manager adalah aplikasi catatan keuangan mahasiswa yang memenuhi tuju
 
 Meow Money Manager, YNAB, Goodbudget, dan EveryDollar adalah empat aplikasi anggaran yang dirangkum menurut harga, akun, multi mata uang, dan kecocokan untuk mahasiswa. Meow Money Manager gratis di inti tanpa akun dengan 50+ mata uang; YNAB gratis satu tahun untuk mahasiswa lalu $109 per tahun dengan akun cloud; Goodbudget gratis dengan 20 amplop dan Plus ~$70 per tahun; EveryDollar gratis manual dan Premium ~$79,99 per tahun. Hanya Meow Money Manager yang menyimpan data lokal tanpa akun sekaligus mendukung banyak mata uang. Tabel berikut memetakan perbedaan sebelum Anda memilih.
 
-| Aplikasi | Harga (2026) | Akun | Multi mata uang | Paling cocok untuk mahasiswa |
+| Aplikasi | Harga (2027) | Akun | Multi mata uang | Paling cocok untuk mahasiswa |
 |---|---|---|---|---|
 | **Meow Money Manager** | Inti gratis + VIP opsional | **Tidak** (di perangkat + sidik jari) | ✅ 50+ mata uang | Gratis, privat, lucu |
 | **YNAB** | Gratis 1 tahun (mahasiswa), lalu $109/thn | Ya (cloud) | Terbatas (kebanyakan USD) | Metode + tahun pertama gratis |

@@ -1,7 +1,7 @@
 ---
 date: 2026-07-13 09:00:00 +0800
-title: "Aplikasi White Noise & Fokus Terbaik untuk Android (2026)"
-description: "Panduan aplikasi white noise Android 2026: apa yang dicari (pemasa tidur, putar offline, pencampuran suara) dan bandingan Meow FM dengan Calm."
+title: "Aplikasi White Noise & Fokus Terbaik untuk Android (2027)"
+description: "Panduan aplikasi white noise Android 2027: apa yang dicari (pemasa tidur, putar offline, pencampuran suara) dan bandingan Meow FM dengan Calm."
 layout: guide
 image: /assets/images/covers/pillar-white-noise-focus-apps-android.webp
 app_icon: /assets/images/apps/meow-fm/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-06
 lang: ms
 ---
 
-Jika tidur tidak kunjung datang, fokus terus hilang, atau kamar asrama sebelah tidak mau tenang, aplikasi [white noise](/ms/glossary/what-is-white-noise/) adalah alat tidur dan fokus termurah di Android. Panduan 2026 ini membedah hal yang benar-benar penting dalam aplikasi suara dan bagaimana Meow FM berdiri sejajar dengan nama besar seperti Calm. Apapun sebutannya — **white noise**, **suara tidur**, **suara fokus**, atau **generator noise** — daftar pendek di bawah ini adalah kumpulan aplikasi yang sama.
+Jika tidur tidak kunjung datang, fokus terus hilang, atau kamar asrama sebelah tidak mau tenang, aplikasi [white noise](/ms/glossary/what-is-white-noise/) adalah alat tidur dan fokus termurah di Android. Panduan 2027 ini membedah hal yang benar-benar penting dalam aplikasi suara dan bagaimana Meow FM berdiri sejajar dengan nama besar seperti Calm. Apapun sebutannya — **white noise**, **suara tidur**, **suara fokus**, atau **generator noise** — daftar pendek di bawah ini adalah kumpulan aplikasi yang sama.
 
 ## Apa yang orang sebut
 
@@ -39,9 +39,9 @@ Sebuah **[aplikasi white noise](/ms/glossary/what-is-white-noise/)** yang baik d
 
 ## Bidang ini sekilas
 
-Tiga aplikasi dalam senarai 2026 mewakili tiga pendekatan suara tidur: **Meow FM** (percuma + buka sekali pilihan, Android + iOS) menawarkan **15+ suara ambient**, pemasa tidur, dan main balik offline; **Calm** (~$69,99/tahun) menggabungkan meditasi dan cerita tidur dengan pustaka besar berasaskan langganan; **Relax Melodies** (freemium) mencampur suara tidur dengan meditasi terpandu dalam pustaka lebih ringan. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara suara offline ringkas dan pakej meditasi lengkap.
+Tiga aplikasi dalam senarai 2027 mewakili tiga pendekatan suara tidur: **Meow FM** (percuma + buka sekali pilihan, Android + iOS) menawarkan **15+ suara ambient**, pemasa tidur, dan main balik offline; **Calm** (~$69,99/tahun) menggabungkan meditasi dan cerita tidur dengan pustaka besar berasaskan langganan; **Relax Melodies** (freemium) mencampur suara tidur dengan meditasi terpandu dalam pustaka lebih ringan. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara suara offline ringkas dan pakej meditasi lengkap.
 
-| Aplikasi | Harga (2026) | Platform | Terbaik untuk / catatan |
+| Aplikasi | Harga (2027) | Platform | Terbaik untuk / catatan |
 |---|---|---|---|
 | **Meow FM** | Muat turun percuma, teras percuma + buka sekali pilihan | Android + iOS | Pemasa tidur, 15+ suara ambient, sepenuhnya offline, jam desktop |
 | **Calm** | Freemium ~$69,99/tahun | Android + iOS | Meditasi + cerita tidur, pustaka besar, tetapi berlangganan-utama |
@@ -80,7 +80,7 @@ Lebih dalam:
 
 - **vs Calm** — Calm adalah raksasa meditasi-dan-tidur dengan cerita tidur dan pustaka besar, tetapi berlangganan-utama (~$69,99/tahun) dan lebih berat dari yang kebanyakan orang butuhkan sekadar untuk terlelap. Meow FM memberi Anda suara ambient offline dan pemasa tidur via buka sekali. Butiran lengkap di [Meow FM vs Calm](/ms/posts/vs-meow-fm-and-calm/).
 - **vs Relax Melodies** — Relax Melodies adalah pesaing murni terdekat — suara tidur campur plus meditasi terpandu — tetapi tingkat gratisnya lebih tipis dan pustakanya lebih kecil daripada 15+ adegan Meow FM.
-- **Pilihan lain** — lihat [Alternatif Calm Terbaik di 2026](/ms/posts/alternatives-to-calm/) untuk seluruh bidang.
+- **Pilihan lain** — lihat [Alternatif Calm Terbaik di 2027](/ms/posts/alternatives-to-calm/) untuk seluruh bidang.
 
 ## Mana yang harus Anda pilih?
 

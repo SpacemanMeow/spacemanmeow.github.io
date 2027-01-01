@@ -1,7 +1,7 @@
 ---
 date: 2026-04-20 09:00:00 +0800
 title: "Meow Mood: ไดอารี่ส่วนตัวที่คงอยู่ในเครื่องของคุณ"
-description: "แอปไดอารี่ส่วนตัว 2026: Meow Mood เทียบกับ Day One, Daylio, Apple Journal และ Penzu ด้านการเก็บในเครื่อง ล็อก ออฟไลน์ และส่งออก ไม่ต้องบัญชี"
+description: "แอปไดอารี่ส่วนตัว 2027: Meow Mood เทียบกับ Day One, Daylio, Apple Journal และ Penzu ด้านการเก็บในเครื่อง ล็อก ออฟไลน์ และส่งออก ไม่ต้องบัญชี"
 layout: guide
 tags: [Meow Mood Diary, Mood Diary, Android, Best Apps]
 image: /assets/images/covers/best-meow-mood-diary-private.webp

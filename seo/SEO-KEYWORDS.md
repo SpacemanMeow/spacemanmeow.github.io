@@ -1,7 +1,7 @@
 # SpacemanMeow SEO 关键词库（Keyword Bank）
 
 > **用途**：所有 App 跨语言关键词的**权威库**。按「语言 × 词层 × 优先级」分组排序，作为**新文章撰写、现有文章更新**的文案优化依据；并随 Google Play Console / Search Console 真实数据持续维护。
-> **最后更新**：2026-11-18
+> **最后更新**：2027-01-01（2026→2027 年度刷新：A 类 25 篇标题年度词 + B 类 32 篇正文年度词，五语共 285 文件；11 个「已覆盖」年度词同步改为 2027，保留 `date`、核对时间与法律页时间戳；4 篇功能深析与原理文仅留核对日期，绝对量待 2027 检索回填）
 > **语言范围**：5 语并行（EN 根 + `/zh/` `/id/` `/ms/` `/th/`，均已全量上线，文章 70 / 术语 27 / 结构页 9 / App 11，见 `SEO-I18N-PROGRESS.md`）。不再排期新增语言。关键词须**本地化**而非直译（见 `SEO-I18N-PLAYBOOK.md` §3）。
 > **多语言词库规则**：每新增一门语言，先按 `SEO-I18N-PLAYBOOK.md` §3 做当地检索，再在对应 App 小节追加 `§2.N.x <语言>` 词表（初始状态「待覆盖」，内容落地后逐条改「已覆盖」并跑 D09）；**禁止**由 en/zh 词等价翻译生成。
 > **关联文档**：本库是关键词**唯一权威源**（`SEO-PLAYBOOK.md` 不再复制词表）；内容集群模型见 `SEO-PLAYBOOK.md` §2.2，度量回填见 `SEO-METRICS.md`。
@@ -89,7 +89,7 @@
 | offline budget app | Middle | P1 | 中 | 高 | App/Android | 已覆盖(android/app) | 站内已覆盖 | 离线记账 |
 | budget app for Android | Middle | P1 | 高 | 中 | Android/Best | 已覆盖(android/pillar) | 站内已覆盖 | 平台限定 |
 | budget app for students | Middle | P1 | 中 | 中 | Students | 已覆盖(students) | 站内已覆盖 | 场景限定 |
-| best budget app 2026 | Middle | P1 | 高 | 中 | Pillar/Best | 已覆盖(pillar/title) | 站内已覆盖 | 年度词（年度刷新） |
+| best budget app 2027 | Middle | P1 | 高 | 中 | Pillar/Best | 已覆盖(pillar/title) | 站内已覆盖 | 年度词（年度刷新） |
 | YNAB alternative | Middle | P1 | 中 | 高 | vs/Mint替代 | 已覆盖(vs/mint) | 竞品调研 | 抢竞品流量 |
 | Mint alternative | Middle | P1 | 高 | 高 | Mint替代 | 已覆盖(mint) | 竞品调研 | Mint 关停红利 |
 
@@ -116,7 +116,7 @@
 | Meow Money Manager | 品牌 | P0 | 中 | 高 | App | 已覆盖(app/全站) | 站内已覆盖 | 自有品牌，必守 |
 | Meow Money | 品牌 | P0 | 低 | 高 | App | 已覆盖(app) | 站内已覆盖 | 简称 |
 | YNAB vs Meow Money Manager | 竞品对比 | P0 | 中 | 高 | vs | 已覆盖(vs) | 竞品调研 | 对比拦截 |
-| best Mint alternative 2026 | 竞品替代 | P1 | 高 | 高 | Mint替代 | 已覆盖(mint) | 竞品调研 | Mint 红利 |
+| best Mint alternative 2027 | 竞品替代 | P1 | 高 | 高 | Mint替代 | 已覆盖(mint) | 竞品调研 | Mint 红利 |
 | PocketGuard alternative | 竞品替代 | P1 | 低 | 高 | Pillar | 已覆盖(pillar) | 竞品调研 | 待强化 |
 
 ### 2.1.2 中文（zh）
@@ -167,13 +167,13 @@
 |---|---|---|---|---|---|---|---|---|
 | 喵窝记账 | 品牌 | P0 | 中 | 高 | App | 已覆盖(app-zh/全站) | 站内已覆盖 | 品牌中文名 |
 | Meow Money Manager 对比 YNAB | 竞品对比 | P0 | 中 | 高 | vs | 已覆盖(vs-zh) | 竞品调研 | 对比拦截 |
-| 最好用的记账应用 2026 | 竞品替代 | P1 | 高 | 中 | Pillar/Best | 已覆盖(pillar-zh/title) | 站内已覆盖 | 年度词 |
+| 最好用的记账应用 2027 | 竞品替代 | P1 | 高 | 中 | Pillar/Best | 已覆盖(pillar-zh/title) | 站内已覆盖 | 年度词 |
 | 最佳 Mint 替代 | 竞品替代 | P1 | 高 | 高 | Mint替代 | 已覆盖(mint-zh) | 竞品调研 | Mint 红利 |
 
 ### 2.1.3 竞品拦截词（en/zh 合表）
 | 竞品 | 拦截词（en） | 拦截词（zh） | 目标页型 | 当前覆盖 |
 |---|---|---|---|---|
-| Mint（已关停） | Mint alternative / best Mint alternative 2026 | Mint 替代 / 最佳 Mint 替代 | Mint替代页 | ✅ 已覆盖(mint/mint-zh) |
+| Mint（已关停） | Mint alternative / best Mint alternative 2027 | Mint 替代 / 最佳 Mint 替代 | Mint替代页 | ✅ 已覆盖(mint/mint-zh) |
 | YNAB | YNAB alternative / YNAB vs Meow Money Manager | YNAB 替代 / Meow Money Manager 对比 YNAB | vs页 | ✅ 已覆盖(vs/vs-zh) |
 | PocketGuard | PocketGuard alternative | PocketGuard 替代 | Pillar | 🟡 已提及，待强化 |
 | Goodbudget | Goodbudget alternative | Goodbudget 替代 | Students | 🟡 已提及，待强化 |
@@ -236,7 +236,7 @@
 | aplikasi keuangan tanpa akun | Middle | P1 | 中 | 高 | vs/App | 已覆盖(id) | Play 当地检索(id_ID) | `Tidak perlu daftar akun` |
 | aplikasi keuangan privat | Middle | P1 | 中 | 高 | vs/App | 已覆盖(id) | 印尼本地网页(id) | `Privat & offline` |
 | aplikasi catatan keuangan mahasiswa | Middle | P1 | 中 | 中 | Students | 已覆盖(id) | 印尼本地网页(id) | 学生场景，配合 `kos` |
-| aplikasi catatan keuangan 2026 | Middle | P1 | 中 | 中 | Pillar/Best | 已覆盖(id) | 印尼本地网页(id) | 年度词 |
+| aplikasi catatan keuangan 2027 | Middle | P1 | 中 | 中 | Pillar/Best | 已覆盖(id) | 印尼本地网页(id) | 年度词 |
 | alternatif Mint | Middle | P1 | 低 | 高 | Mint替代 | 已覆盖(id) | 竞品调研(id) | 印尼 Mint 声量低于英语区，优先级低于本地竞品 |
 | alternatif YNAB | Middle | P1 | 低 | 高 | vs | 已覆盖(id) | 竞品调研(id) | 同上 |
 
@@ -330,7 +330,7 @@
 | aplikasi kewangan offline | Middle | P1 | 中 | 高 | App/Pillar | 已覆盖(ms) | 大马本地网页(ms) | 离线可用 |
 | aplikasi kewangan percuma | Middle | P1 | 高 | 中 | Best/App | 已覆盖(ms) | 大马本地网页(ms) | 免费高转化 |
 | aplikasi catatan kewangan Android | Middle | P1 | 中 | 中 | Android/Best | 已覆盖(ms) | Play 当地检索(ms_MY) | 平台限定 |
-| aplikasi catatan kewangan 2026 | Middle | P1 | 中 | 中 | Pillar/Best | 已覆盖(ms) | 大马本地网页(ms) | 年度词 |
+| aplikasi catatan kewangan 2027 | Middle | P1 | 中 | 中 | Pillar/Best | 已覆盖(ms) | 大马本地网页(ms) | 年度词 |
 
 #### Long-tail（精准长尾，P0，App 详情页主吃）
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
@@ -998,7 +998,7 @@
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
 |---|---|---|---|---|---|---|---|---|
 | best android widget app | Middle | P1 | 高 | 中 | Pillar/Best | 已覆盖(pillar/best) | 竞品调研 | 年度词 |
-| android widgets 2026 | Middle | P1 | 高 | 中 | Pillar | 已覆盖(pillar) | 竞品调研 | |
+| android widgets 2027 | Middle | P1 | 高 | 中 | Pillar | 已覆盖(pillar) | 竞品调研 | |
 | material you widgets | Middle | P1 | 高 | 中 | Best/Pillar | 已覆盖(pillar/best) | 竞品调研 | |
 | glass widgets android | Middle | P1 | 中 | 中 | Best/App | 已覆盖(best/app) | 竞品调研 | 玻璃风格 |
 | nothing widgets | Middle | P1 | 中 | 中 | Best/App | 已覆盖(best/app) | 竞品调研 | Nothing 风格 |
@@ -1558,7 +1558,7 @@
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
 |---|---|---|---|---|---|---|---|---|
 | best floating assistant app for android | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
-| best assistive touch app for android 2026 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
+| best assistive touch app for android 2027 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
 | floating button app for one hand android | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
 | assistive touch alternative android | Long-tail | P0 | 高 | 高 | vs/Alt | 已覆盖(vs/alt) | 竞品调研 | |
 | floating ball with custom shortcuts | Long-tail | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | |
@@ -1603,7 +1603,7 @@
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
 |---|---|---|---|---|---|---|---|---|
 | 最好的 悬浮助手 app 安卓 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
-| 最佳 辅助触控 app 安卓 2026 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
+| 最佳 辅助触控 app 安卓 2027 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
 | 单手操作 悬浮球 安卓 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
 | 辅助触控 替代 安卓 | Long-tail | P0 | 高 | 高 | vs/Pillar | 已覆盖(vs/pillar-zh) | 竞品调研 | |
 | 自定义 悬浮球 快捷方式 | Long-tail | P1 | 中 | 高 | App | 已覆盖(app-zh) | 竞品调研 | |
@@ -1655,7 +1655,7 @@
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
 |---|---|---|---|---|---|---|---|---|
 | aplikasi asisten melayang android terbaik | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(id) | 本批 ID 正文落地 | 年度词 |
-| aplikasi assistive touch android terbaik 2026 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(id) | 本批 ID 正文落地 | 对比词 |
+| aplikasi assistive touch android terbaik 2027 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(id) | 本批 ID 正文落地 | 对比词 |
 | jendela melayang | Long-tail | P1 | 中 | 中 | App | 已覆盖(id) | 本批 ID 正文落地 | 浮动窗口 |
 ---
 
@@ -1692,7 +1692,7 @@
 #### Long-tail（精准长尾，P0，App/Best 主吃）
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
 |---|---|---|---|---|---|---|---|---|
-| best crosshair app for android 2026 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
+| best crosshair app for android 2027 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
 | best crosshair overlay app for fps games | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app) | 竞品调研 | |
 | crosshair hero alternative android | Long-tail | P0 | 高 | 高 | vs/Alt | 已覆盖(vs/alt) | 竞品调研 | |
 | custom crosshair overlay android no root | Long-tail | P1 | 中 | 高 | App | 已覆盖(app) | 竞品调研 | 免 root |
@@ -1738,7 +1738,7 @@
 #### Long-tail（精准长尾，P0）
 | 关键词 | 词层 | 优先级 | 预估流量 | 购买意图 | 目标页型 | 当前覆盖 | 数据来源 | 备注 |
 |---|---|---|---|---|---|---|---|---|
-| 最好的 准星 app 安卓 2026 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
+| 最好的 准星 app 安卓 2027 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
 | 最佳 准星叠层 fps 游戏 | Long-tail | P0 | 高 | 高 | Best/App | 已覆盖(app-zh) | 竞品调研 | |
 | 准星大师 替代 安卓 | Long-tail | P0 | 高 | 高 | vs/Pillar | 待覆盖 | 竞品调研 | 中文市场拦截词；正文统一用 Crosshair Hero，未逐词织入 |
 | 自定义 准星叠层 安卓 免root | Long-tail | P1 | 中 | 高 | App | 已覆盖(app-zh) | 竞品调研 | 免 root |

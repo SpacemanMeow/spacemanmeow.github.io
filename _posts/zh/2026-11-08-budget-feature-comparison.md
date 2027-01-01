@@ -16,7 +16,7 @@ last_modified_at: 2026-11-24
 
 > 阅读前提：本文主要对**预算功能**做深度剖析；至于记账软件的其他功能（银行同步、报表、账单管理、多币种等），本文不作过多比较与分析。
 
-如果对记账应用的整体功能对比也感兴趣，可以延伸阅读：[Meow Money Manager vs YNAB：哪款记账应用适合你？](/zh/posts/vs-meow-money-and-ynab/)、[2026 年最佳 Mint 替代应用](/zh/posts/alternatives-to-mint/) 与 [最佳安卓记账与开销追踪应用（2026）](/zh/posts/pillar-budget-expense-tracker-apps-android/)。
+如果对记账应用的整体功能对比也感兴趣，可以延伸阅读：[Meow Money Manager vs YNAB：哪款记账应用适合你？](/zh/posts/vs-meow-money-and-ynab/)、[2027 年最佳 Mint 替代应用](/zh/posts/alternatives-to-mint/) 与 [最佳安卓记账与开销追踪应用（2027）](/zh/posts/pillar-budget-expense-tracker-apps-android/)。
 
 ## 一览：7 款应用的预算机制速查
 

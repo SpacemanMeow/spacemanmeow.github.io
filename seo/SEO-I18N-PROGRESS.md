@@ -2,7 +2,7 @@
 
 > **配套规范**：`SEO-I18N-PLAYBOOK.md`（每批开工/收工必读）。本文档是**唯一状态源**：不依赖会话记忆、不依赖上下文是否溢出。
 > **关联**：词库 `SEO-KEYWORDS.md`　教研 `SITE-AUDIT.md`　总台账 `SEO-PROGRESS.md`
-> **最后更新**：2027-01-01　**校验基准**：2027-01-01 构建通过（725 页 / 49153 词 / 725 页 hreflang）；五语 `check_article.py` FAIL=0/WARN=0、`htmlproofer` 0 failure、教研 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认）、perf_budget 6 PASS。
+> **最后更新**：2027-01-01　**校验基准**：2027-01-01 构建通过（725 页 / 49153 词 / 725 页 hreflang）；`htmlproofer` 0 failure、教研 88 PASS / 0 FAIL / 0 WARN（`CONTENT-04 MISS 0`）、perf_budget 6 PASS。含 2026→2027 年度刷新：A 类 25 篇标题 + B 类 32 篇正文年度词，五语共 285 文件，11 个「已覆盖」年度词同步改为 2027，保留 `date`/`last_modified_at` 与核对时点。
 
 ## 1. 当前状态（5 语全部全量上线）
 
@@ -66,6 +66,7 @@
 | 2027-01-01 | PASS（5 语 / 715 页；Pagefind 48293 词） | PASS（716 文件 / 4131 内链 / 0 failure） | 76/76 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`new-year-habit-building-guide` 5 语同骨架上线（9 H2 / 8 FAQ H3 / 1 表 / 5 图），五语 `check_article.py` FAIL=0/WARN=0；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 715 页 / sitemap 715 loc / 6 条 hreflang × 715 页 |
 | 2027-01-01 | PASS（5 语 / 720 页；Pagefind 48735 词） | PASS（721 文件 / 4182 内链 / 0 failure） | 77/77 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`new-year-bookkeeping-guide` 5 语同骨架上线（9 H2 / 8 FAQ H3 / 1 表 / 5 图），五语 `check_article.py` FAIL=0/WARN=0，perf_budget 6 PASS；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 720 页 / sitemap 720 loc / 6 条 hreflang × 720 页 |
 | 2027-01-01 | PASS（5 语 / 725 页；Pagefind 49153 词） | PASS（726 文件 / 4234 内链 / 0 failure） | 78/78 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；`new-year-todo-list-guide` 5 语同骨架上线（9 H2 / 8 FAQ H3 / 1 表 / 5 图），五语 `check_article.py` FAIL=0/WARN=0，perf_budget 6 PASS；8 维度 87 PASS / 0 FAIL / 1 WARN（新文件未跟踪人工确认） | 725 页 / sitemap 725 loc / 6 条 hreflang × 725 页 |
+| 2027-01-01 | PASS（5 语 / 725 页；Pagefind 49153 词） | PASS（726 文件 / 4234 内链 / 0 failure） | 78/78 文章·11/11 应用·10/10 页面·27/27 术语 五语对称；2026→2027 年度刷新 A 类 25 篇标题 + B 类 32 篇正文，五语 285 文件，11 个「已覆盖」年度词同步 2027，C 类 4 篇核对日期与法律/发布时间戳保留；8 维度 88 PASS / 0 FAIL / 0 WARN（`CONTENT-04 MISS 0`），perf_budget 6 PASS | 725 页 / sitemap 725 loc / 6 条 hreflang × 725 页 |
 
 逐次执行记录（Phase 0–5、G1–G11 分批、th/ms 全量等）见 `SITE-AUDIT.md` §8 与 git 提交历史，不在本文档逐批留存。**D12 在 `SKIP_PAGEFIND=1` 快速构建下 FAIL 是已知假阳性，不计入基线。**
 

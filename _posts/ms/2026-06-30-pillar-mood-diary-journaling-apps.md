@@ -1,7 +1,7 @@
 ---
 date: 2026-06-30 09:00:00 +0800
-title: "Aplikasi Mood Tracker dan Jurnal Harian Terbaik (2026)"
-description: "Pilihan aplikasi mood tracker dan buku harian digital 2026: privasi, catatan cepat, offline, eksport, serta perbandingan Meow Mood Diary dan Day One."
+title: "Aplikasi Mood Tracker dan Jurnal Harian Terbaik (2027)"
+description: "Pilihan aplikasi mood tracker dan buku harian digital 2027: privasi, catatan cepat, offline, eksport, serta perbandingan Meow Mood Diary dan Day One."
 layout: guide
 image: /assets/images/covers/pillar-mood-diary-journaling-apps.webp
 app_icon: /assets/images/apps/meow-mood-diary/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-06
 lang: ms
 ---
 
-Buku harian digital mengubah perasaan yang berceceran menjadi sesuatu yang benar-benar boleh Anda lihat dan pelajari. Panduan 2026 ini membincangkan hal yang penting dalam aplikasi jurnal harian dan bagaimana Meow Mood Diary dibandingkan dengan aplikasi jurnal besar lain-lain. Jika Anda datang ke sini untuk mencari **aplikasi mood tracker** dan bukannya aplikasi untuk menulis jurnal, mulailah dari bahagian penamaan di bawah.
+Buku harian digital mengubah perasaan yang berceceran menjadi sesuatu yang benar-benar boleh Anda lihat dan pelajari. Panduan 2027 ini membincangkan hal yang penting dalam aplikasi jurnal harian dan bagaimana Meow Mood Diary dibandingkan dengan aplikasi jurnal besar lain-lain. Jika Anda datang ke sini untuk mencari **aplikasi mood tracker** dan bukannya aplikasi untuk menulis jurnal, mulailah dari bahagian penamaan di bawah.
 
 ## Sebutan yang digunakan orang
 
@@ -35,9 +35,9 @@ Sebuah **[jurnal mood](/ms/glossary/what-is-a-mood-tracker/)** yang baik dinilai
 
 ## Sekilas daftar aplikasi
 
-Tiga aplikasi dalam senarai 2026 mewakili tiga pendekatan jurnal: **Meow Mood Diary** (percuma + unlock pilihan, Android + iOS) mengutamakan privasi, pencatatan mood satu ketik, dan sandaran Google Drive; **Day One** (~$34.99/tahun) menawarkan jurnal foto rapi dengan penyegerakan berasaskan akaun cloud; **Journey** (freemium) merangkumi web dan peta perjalanan dengan versi percuma terhad. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara jurnal peribadi lokal dan jurnal foto yang disegerakkan.
+Tiga aplikasi dalam senarai 2027 mewakili tiga pendekatan jurnal: **Meow Mood Diary** (percuma + unlock pilihan, Android + iOS) mengutamakan privasi, pencatatan mood satu ketik, dan sandaran Google Drive; **Day One** (~$34.99/tahun) menawarkan jurnal foto rapi dengan penyegerakan berasaskan akaun cloud; **Journey** (freemium) merangkumi web dan peta perjalanan dengan versi percuma terhad. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara jurnal peribadi lokal dan jurnal foto yang disegerakkan.
 
-| Aplikasi | Harga (2026) | Platform | Sesuai untuk / catatan |
+| Aplikasi | Harga (2027) | Platform | Sesuai untuk / catatan |
 |---|---|---|---|
 | **Meow Mood Diary** | Muat turun percuma, ciri teras percuma + unlock pilihan | Android + iOS | Privasi, pencatatan mood satu ketik, offline, sandaran Google Drive |
 | **Day One** | Langganan ~$34.99/tahun | Android + iOS | Jurnal rapi dengan foto dan penyegerakan, tetapi berbasis akaun cloud |
@@ -76,7 +76,7 @@ Pelajari lebih lanjut:
 
 - **vs Day One** — Day One adalah standar jurnal rapi dengan foto dan penyegerakan, tetapi dibangun di sekitar akaun cloud dan langganan tahunan. Meow Mood Diary mengutamakan storan lokal dan peribadi secara bawaan, tanpa akaun yang perlu dibuat. Butiran lengkap di [Meow Mood Diary vs Day One](/ms/posts/vs-meow-mood-and-day-one/).
 - **vs Journey** — Journey menambahkan peta perjalanan dan aplikasi web, yang menarik untuk menulis jurnal lintas peranti, tetapi versi gratisnya terhad dan kurang fokus pada check-in mood cepat.
-- **Pilihan lain** — lihat [Alternatif Day One Terbaik di 2026](/ms/posts/alternatives-to-day-one/) untuk daftar lengkapnya.
+- **Pilihan lain** — lihat [Alternatif Day One Terbaik di 2027](/ms/posts/alternatives-to-day-one/) untuk daftar lengkapnya.
 
 ## Mana yang sebaiknya Anda pilih?
 

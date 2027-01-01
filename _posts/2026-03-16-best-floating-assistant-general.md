@@ -1,7 +1,7 @@
 ---
 date: 2026-03-16 09:00:00 +0800
 title: "Floating Assistant: A Floating Button That Does the Work"
-description: "Best floating assistant app for android 2026: Floating Assistant vs Assistive Touch on edge ball, custom shortcuts, gestures and one-handed use."
+description: "Best floating assistant app for android 2027: Floating Assistant vs Assistive Touch on edge ball, custom shortcuts, gestures and one-handed use."
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Best Apps]
 image: /assets/images/covers/best-floating-assistant-general.webp
@@ -10,11 +10,11 @@ lang: en
 last_modified_at: 2026-11-05
 ---
 
-A **[floating assistant](/glossary/what-is-a-floating-window/)** puts a small button on the screen edge that triggers the actions you reach for constantly — back, home, recent, lock, screenshot — without hunting for a physical key. **Floating Assistant** is an **edge floating-ball app for Android** with deep customization. Below we compare it with **Assistive Touch**, the popular floating-button class, for everyday multitasking. This is the same shortlist people mean by **best floating assistant app for android** or **best assistive touch app for android 2026**.
+A **[floating assistant](/glossary/what-is-a-floating-window/)** puts a small button on the screen edge that triggers the actions you reach for constantly — back, home, recent, lock, screenshot — without hunting for a physical key. **Floating Assistant** is an **edge floating-ball app for Android** with deep customization. Below we compare it with **Assistive Touch**, the popular floating-button class, for everyday multitasking. This is the same shortlist people mean by **best floating assistant app for android** or **best assistive touch app for android 2027**.
 
 ## What a floating assistant needs
 
-A floating assistant in 2026 needs five things: an edge ball that stays out of the way, quick actions for back, home, recent, lock, screenshot and split-screen, custom buttons and gestures, a lightweight footprint that does not lag the phone, and local storage with no account or upload. Floating Assistant meets all five with a fully remappable edge-docked ball; the three contenders below are weighed on reach, actions and honesty of permissions.
+A floating assistant in 2027 needs five things: an edge ball that stays out of the way, quick actions for back, home, recent, lock, screenshot and split-screen, custom buttons and gestures, a lightweight footprint that does not lag the phone, and local storage with no account or upload. Floating Assistant meets all five with a fully remappable edge-docked ball; the three contenders below are weighed on reach, actions and honesty of permissions.
 
 - **Edge floating ball** — a thumb-reachable button that stays out of the way.
 - **Quick actions** — back, home, recent, lock screen, screenshot, split-screen.
@@ -24,20 +24,20 @@ A floating assistant in 2026 needs five things: an edge ball that stays out of t
 
 ## How we picked the best floating assistant app
 
-Four checks pick the best floating assistant app in 2026: reach on a tall screen, shortcuts you can actually reassign, reliable actions rather than decoration, and honest permissions with no account or root. A floating ball is judged by how often it helps rather than how many buttons it has. Four checks: Floating Assistant wins on 1–3 with an edge-docked, fully remappable ball; Assistive Touch wins if you want the smallest possible menu.
+Four checks pick the best floating assistant app in 2027: reach on a tall screen, shortcuts you can actually reassign, reliable actions rather than decoration, and honest permissions with no account or root. A floating ball is judged by how often it helps rather than how many buttons it has. Four checks: Floating Assistant wins on 1–3 with an edge-docked, fully remappable ball; Assistive Touch wins if you want the smallest possible menu.
 
 1. **Reach on a tall screen** — a **floating button app for one hand android** should sit where your thumb already is, and stay out of the content behind it. If it covers a keyboard or a video control, it will be moved or uninstalled.
 2. **Shortcuts you actually change** — **floating ball with custom shortcuts** means apps, contacts and system toggles, not just a fixed ring of icons. A **best floating assistant app for android** shortlist should let every slot be reassigned.
 3. **Actions, not decoration** — back, home, recent, lock and screenshot must work reliably; a **floating assistant back home recent button** set is the minimum, and gestures are a bonus on top.
-4. **Honest permissions** — an overlay and accessibility service are powerful grants. A **best assistive touch app for android 2026** should explain what it reads, need no account, and work without root.
+4. **Honest permissions** — an overlay and accessibility service are powerful grants. A **best assistive touch app for android 2027** should explain what it reads, need no account, and work without root.
 
 Floating Assistant wins on 1–3 with an edge-docked, fully remappable ball; Assistive Touch wins if you want the smallest possible menu. If you arrived from an **assistive touch alternative android** search, check 4 as carefully as 1.
 
 ## The contenders at a glance
 
-Three floating assistant options are compared below on 2026 price, actions and customization, so deep gesture control is weighed against simple virtual keys. Floating Assistant is free core plus VIP with back, home, recent, lock, screenshot and split-screen plus buttons and gestures; Assistive Touch is free with IAP and virtual keys plus shortcuts; other edge tools vary and stay niche. Only one entry makes every slot remappable while keeping the core local.
+Three floating assistant options are compared below on 2027 price, actions and customization, so deep gesture control is weighed against simple virtual keys. Floating Assistant is free core plus VIP with back, home, recent, lock, screenshot and split-screen plus buttons and gestures; Assistive Touch is free with IAP and virtual keys plus shortcuts; other edge tools vary and stay niche. Only one entry makes every slot remappable while keeping the core local.
 
-| App | Price (2026) | Floating ball | Actions | Customize | Best for |
+| App | Price (2027) | Floating ball | Actions | Customize | Best for |
 |---|---|---|---|---|---|
 | **Floating Assistant** | Free core + VIP | ✅ | Back/home/recent/lock/screenshot/split | ✅ buttons + gestures | Power users |
 | **Assistive Touch** | Free + IAP | ✅ | Virtual keys + shortcuts | ✅ | Simple virtual keys |
@@ -99,7 +99,7 @@ Assistive Touch (package `mtr.assistivetouch.easytools`) is a popular floating-b
 
 ## Which should you pick?
 
-Two pick-by-need rules settle the floating assistant choice in 2026: choose Floating Assistant for deep actions, gestures and split-screen multitasking, or Assistive Touch for simple free virtual keys. The first remaps every slot and keeps the core local; the second covers the basic key replacement with a smaller menu. Decide how much you want to customize the ball, then pick accordingly.
+Two pick-by-need rules settle the floating assistant choice in 2027: choose Floating Assistant for deep actions, gestures and split-screen multitasking, or Assistive Touch for simple free virtual keys. The first remaps every slot and keeps the core local; the second covers the basic key replacement with a smaller menu. Decide how much you want to customize the ball, then pick accordingly.
 
 - Want **deep actions + gestures + multitasking** → **Floating Assistant**.
 - Want **simple virtual keys, free** → **Assistive Touch**.
@@ -108,7 +108,7 @@ Two pick-by-need rules settle the floating assistant choice in 2026: choose Floa
 
 ## Typical scenarios
 
-Five typical scenarios show where a floating assistant earns its place in 2026: one-handed use on a big phone, locking without the power key, real split-screen multitasking, fast access to toggles, and an ad-free core. Floating Assistant covers all five with an edge ball, remappable lock gesture, split-screen trigger and quick toggles. Assistive Touch suits the simpler virtual-key cases.
+Five typical scenarios show where a floating assistant earns its place in 2027: one-handed use on a big phone, locking without the power key, real split-screen multitasking, fast access to toggles, and an ad-free core. Floating Assistant covers all five with an edge ball, remappable lock gesture, split-screen trigger and quick toggles. Assistive Touch suits the simpler virtual-key cases.
 
 - **One-handed on a big phone** — keep the edge ball at the bottom; back, home, recent and a screenshot land under your thumb without shifting grip.
 - **Lock without the power key** — map a tap or gesture to lock the screen, saving wear on the hardware button.

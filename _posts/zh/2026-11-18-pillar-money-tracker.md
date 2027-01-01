@@ -1,6 +1,6 @@
 ---
 date: 2026-11-18 09:00:00 +0800
-title: "Money Tracker 是什么？2026 年选择指南"
+title: "Money Tracker 是什么？2027 年选择指南"
 description: "Money tracker 记账追踪指南：了解该记录什么、如何看懂支出趋势，以及无账号本地记账 App 是否适合你。"
 layout: guide
 image: /assets/images/covers/pillar-money-tracker.webp

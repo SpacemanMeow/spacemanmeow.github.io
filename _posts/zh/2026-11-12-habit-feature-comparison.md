@@ -16,7 +16,7 @@ last_modified_at: 2026-11-24
 
 > 阅读前提：本文主要对**习惯追踪机制**做深度剖析；记账、待办管理、健康数据平台、社群运营等外围能力，只在影响习惯记录口径时顺带提及。文中功能与各应用的额度、付费方式按 2026 年 11 月核对的官方页面与官方商店描述为准，版本更新后请以应用内实际显示为准。
 
-如果你更关心「哪款适合我」而不是「它们怎么算」，可以延伸阅读：[最佳安卓习惯追踪应用（2026）](/zh/posts/pillar-habit-tracker-apps-android/)、[喵窝习惯 vs Streaks：哪款更适合坚持打卡？](/zh/posts/vs-meow-habits-and-streaks/)、[喵窝习惯新手入门](/zh/posts/best-meow-habits-beginners/) 与 [喵窝习惯完整教程](/zh/posts/tutorial-meow-habits/)。
+如果你更关心「哪款适合我」而不是「它们怎么算」，可以延伸阅读：[最佳安卓习惯追踪应用（2027）](/zh/posts/pillar-habit-tracker-apps-android/)、[喵窝习惯 vs Streaks：哪款更适合坚持打卡？](/zh/posts/vs-meow-habits-and-streaks/)、[喵窝习惯新手入门](/zh/posts/best-meow-habits-beginners/) 与 [喵窝习惯完整教程](/zh/posts/tutorial-meow-habits/)。
 
 ## 一览：7 款应用的习惯机制速查
 

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-26 09:00:00 +0800
 title: "Meow Money Manager vs YNAB: Mana Aplikasi Anggaran yang Cocok untuk Anda?"
-description: "Meow Money Manager vs YNAB 2026: catatan lokal privat dan multi mata uang vs zero-based dengan sinkron bank. Harga, fitur, dan kesimpulan."
+description: "Meow Money Manager vs YNAB 2027: catatan lokal privat dan multi mata uang vs zero-based dengan sinkron bank. Harga, fitur, dan kesimpulan."
 layout: guide
 tags: [Meow Money, Expense Tracker, Android, Comparison]
 image: /assets/images/covers/vs-meow-money-and-ynab.webp

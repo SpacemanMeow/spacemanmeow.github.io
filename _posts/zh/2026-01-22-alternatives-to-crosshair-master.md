@@ -1,6 +1,6 @@
 ---
 date: 2026-01-22 09:00:00 +0800
-title: "Crosshair Hero 安卓替代：6 款准星应用（2026）"
+title: "Crosshair Hero 安卓替代：6 款准星应用（2027）"
 description: "Crosshair Hero 安卓替代方案：对比 6 款免 Root 的 FPS 准星应用，从样式、大小、颜色、位置与价格挑选，并附快速选购建议。"
 layout: guide
 tags: [Crosshair Aim, Crosshair, Android, Alternatives, Crosshair Hero]
@@ -30,7 +30,7 @@ Crosshair Hero 够简单，但六款替代品之所以值得看，是因为它�
 
 六款 Crosshair Hero 替代品都是免 Root 的准星叠加层，能在任何 FPS 游戏画面上绘出准星，主要差别在样式数量、可自定义维度与有没有游戏内调节器：Crosshair Aim 有 80+ 种样式，CrossAim 提供 24 种现成样式，Custom Crosshair 是这里唯一主打动画的。六款先列成一表，价格从免费到免费加内购不等，按需求取用即可。
 
-| 应用 | 价格（2026） | 样式 | 自定义 | 游戏内调节器 |
+| 应用 | 价格（2027） | 样式 | 自定义 | 游戏内调节器 |
 |---|---|---|---|---|
 | **Crosshair Aim** | 免费 + 解锁 | 15+ | 大小/颜色/缩放/位置 | 有 |
 | **Custom Crosshair** | 免费 + 专业版 | 多种 + 动画 | 大小/颜色/设计 | 有 |

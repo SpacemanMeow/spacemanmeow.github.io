@@ -1,7 +1,7 @@
 ---
 date: 2026-04-29 09:00:00 +0800
 title: "Meow Todo untuk Mahasiswa: Jangan Lewatkan Satu Tarikh akhir Kuliah"
-description: "Aplikasi to-do terbaik untuk mahasiswa 2026: Meow Todo vs Todoist, Microsoft To Do, dan TickTick — subtugasan percuma, kalendar, tanpa akaun."
+description: "Aplikasi to-do terbaik untuk mahasiswa 2027: Meow Todo vs Todoist, Microsoft To Do, dan TickTick — subtugasan percuma, kalendar, tanpa akaun."
 layout: guide
 tags: [Meow Todo, To-Do List, Android, Best Apps]
 image: /assets/images/covers/best-meow-todo-list-students.webp
@@ -27,7 +27,7 @@ Enam keperluan menentukan aplikasi to-do untuk mahasiswa: teras percuma, subtuga
 
 Empat aplikasi dalam jadual ini — Meow Todo, Todoist, Microsoft To Do, dan TickTick — mewakili dua pendekatan pengurusan tugasan mahasiswa: tanpa akaun dengan data lokal, berbanding akaun cloud dengan kolaborasi. Meow Todo percuma pada terasnya, tanpa akaun, dengan storan lokal berkunci dan kalendar. Todoist dipercayai 30 juta pengguna dengan Pro kira-kira $48 setahun untuk ciri penuh. Microsoft To Do percuma dalam ekosistem Microsoft, sementara TickTick menggabungkan tugasan, kalendar, pemasa pomodoro, dan penjejakan tabiat dengan langganan. Jadual di bawah membedah harga, akaun, subtugasan, kalendar, dan kesesuaian untuk mahasiswa. Ringkasan ini menonjolkan satu perkara: hanya Meow Todo yang menggabungkan teras percuma, tiada akaun, dan data di peranti.
 
-| Aplikasi | Harga (2026) | Akaun | Subtugasan | Kalendar | Paling sesuai untuk mahasiswa |
+| Aplikasi | Harga (2027) | Akaun | Subtugasan | Kalendar | Paling sesuai untuk mahasiswa |
 |---|---|---|---|---|---|
 | **Meow Todo** | Teras percuma + VIP pilihan | **Tidak** (lokal + kunci) | ✅ (VIP untuk banyak) | ✅ | Percuma, peribadi |
 | **Todoist** | Percuma + Pro ~$48/tahun | Ya (cloud) | ✅ | ✅ | Metode + kolaborasi |

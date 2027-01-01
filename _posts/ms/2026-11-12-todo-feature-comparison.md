@@ -336,7 +336,7 @@ Meow Todo List boleh: tugas, senarai dan tag disimpan pada peranti serta boleh d
 
 ## 11. Bacaan lanjutan dan indeks istilah
 
-- [Tinjauan aplikasi senarai tugas dan pengurus tugas Android (2026)](/ms/posts/pillar-todo-list-task-manager-apps-android/)
+- [Tinjauan aplikasi senarai tugas dan pengurus tugas Android (2027)](/ms/posts/pillar-todo-list-task-manager-apps-android/)
 - [Meow Todo List vs Todoist: di mana bezanya](/ms/posts/vs-meow-todo-and-todoist/)
 - [Panduan pemula Meow Todo List](/ms/posts/best-meow-todo-list-android/)
 - [Tutorial lengkap Meow Todo List](/ms/posts/tutorial-meow-todo-list/)

@@ -1,7 +1,7 @@
 ---
 date: 2026-02-05 09:00:00 +0800
-title: "2026 年最佳 Retroflip 替代应用"
-description: "2026 年翻页时钟哪个好？六款 Retroflip 替代应用在主题、白噪音、悬浮时钟与小组件上的对比，说明每款适合谁并附迁移清单。"
+title: "2027 年最佳 Retroflip 替代应用"
+description: "2027 年翻页时钟哪个好？六款 Retroflip 替代应用在主题、白噪音、悬浮时钟与小组件上的对比，说明每款适合谁并附迁移清单。"
 layout: guide
 tags: [Only Clock, Flip Clock, Android, Alternatives, Retroflip]
 image: /assets/images/covers/alternatives-to-retroflip.webp
@@ -30,7 +30,7 @@ Retroflip 是一款免费、好看的复古 **[翻页时钟](/zh/glossary/what-i
 
 六款 Retroflip 替代品先列成一表：只有 Only Clock 同时覆盖安卓与 iOS，并集齐主题、白噪音、悬浮时钟与小组件；其余五款要么仅安卓、要么纯 iOS，FliTik 主打番茄钟与倒计时，Flip Clock: World Clock 带天气，三款 iOS 应用则偏极简全屏与桌面小组件。平台差异最值得先看，它往往直接决定你能选哪几款。
 
-| 应用 | 价格（2026） | 平台 | 最适合 |
+| 应用 | 价格（2027） | 平台 | 最适合 |
 |---|---|---|---|
 | **Only Clock** | 免费核心 + 解锁 | 安卓、iOS | 主题、白噪音、悬浮时钟、小组件 |
 | **FliTik** | 免费 + 内购 | iOS（及桌面/安卓） | 番茄钟、倒计时与氛围翻页时钟 |

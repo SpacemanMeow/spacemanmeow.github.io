@@ -1,7 +1,7 @@
 ---
 date: 2026-05-30 09:00:00 +0800
-title: "KWGT 替代：2026 安卓桌面小组件 App 推荐"
-description: "对比 2026 年 KWGT 替代方案：自定义桌面小组件、Material You 与玻璃风格、快捷开关，并给出 One Widget 等小组件 App 的实机选型建议。"
+title: "KWGT 替代：2027 安卓桌面小组件 App 推荐"
+description: "对比 2027 年 KWGT 替代方案：自定义桌面小组件、Material You 与玻璃风格、快捷开关，并给出 One Widget 等小组件 App 的实机选型建议。"
 layout: guide
 image: /assets/images/covers/pillar-android-home-screen-widget-apps.webp
 app_icon: /assets/images/apps/one-widget/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-24
 lang: zh
 ---
 
-安卓的主屏是它的超能力，而[主屏小组件](/zh/glossary/what-is-a-home-screen-widget/)就是让你把它变成自己模样的方式。这份 2026 指南讲清了挑选小组件应用要看什么，以及 One Widget 如何与 KWGT、WidgetSmith 对比。无论叫它 **安卓小组件**、**桌面小组件** 还是 **小组件 app**，要挑的都是同一批应用；搜 **安卓桌面小组件哪个好** 的人，问的也是这件事——如何在有限的屏幕空间里，既放得下信息，又保持自己喜欢的风格。
+安卓的主屏是它的超能力，而[主屏小组件](/zh/glossary/what-is-a-home-screen-widget/)就是让你把它变成自己模样的方式。这份 2027 指南讲清了挑选小组件应用要看什么，以及 One Widget 如何与 KWGT、WidgetSmith 对比。无论叫它 **安卓小组件**、**桌面小组件** 还是 **小组件 app**，要挑的都是同一批应用；搜 **安卓桌面小组件哪个好** 的人，问的也是这件事——如何在有限的屏幕空间里，既放得下信息，又保持自己喜欢的风格。
 
 ## 大家怎么称呼它
 
@@ -41,9 +41,9 @@ lang: zh
 
 ## 选手一览
 
-选手一览对比三款 2026 年的小组件方案：One Widget 一次性付费、仅安卓，提供 500+ 组件、4 种风格与快捷开关；KWGT 免费加约 $4.99 的 Pro 密钥、仅安卓，是完全自定义编辑器但每个组件都得自己造；WidgetSmith 免费加订阅、仅 iOS，没有安卓版本。平台一列先排除大半选择，真正的分界是"要现成还是要 DIY"——One Widget 给的是 500+ 成品，KWGT 给的是一支画笔。
+选手一览对比三款 2027 年的小组件方案：One Widget 一次性付费、仅安卓，提供 500+ 组件、4 种风格与快捷开关；KWGT 免费加约 $4.99 的 Pro 密钥、仅安卓，是完全自定义编辑器但每个组件都得自己造；WidgetSmith 免费加订阅、仅 iOS，没有安卓版本。平台一列先排除大半选择，真正的分界是"要现成还是要 DIY"——One Widget 给的是 500+ 成品，KWGT 给的是一支画笔。
 
-| 应用 | 价格（2026） | 平台 | 适合人群 / 备注 |
+| 应用 | 价格（2027） | 平台 | 适合人群 / 备注 |
 |---|---|---|---|
 | **One Widget** | 付费应用（一次性） | 仅 Android | 500+ 组件、4 种风格、快捷开关、应用快捷方式 |
 | **KWGT** | 免费 + Pro 密钥约 $4.99 | 仅 Android | 完全自定义组件编辑器，但每个组件都得自己造（DIY） |
@@ -84,7 +84,7 @@ One Widget 对比竞品，关键看你要结果还是过程：对比 KWGT，KWGT
 
 - **对比 KWGT**——若你喜欢从零造组件，KWGT 最灵活，但那份灵活就是工作量——多数人想要现成的、快的。One Widget 内置跨四种风格的 500+ 现成组件。完整对比见 [One Widget 对比 KWGT](/zh/posts/vs-one-widget-and-kwgt/)。判断标准是：你更享受"做"的过程，还是更想要"用"的结果。
 - **对比 WidgetSmith**——WidgetSmith 是 iOS 自定义组件的答案，没有安卓版，所以不在本受众的选项里；One Widget 是安卓原生的选择。手持 iPhone 的人不必纠结，直接用 WidgetSmith 即可。
-- **更多选项**——完整名单见 [2026 年最佳 WidgetSmith 替代应用（安卓）](/zh/posts/alternatives-to-widgetsmith/)。如果你还想在 One Widget 与 KWGT 之外多看几家，这份名单能省去逐个搜索的时间。
+- **更多选项**——完整名单见 [2027 年最佳 WidgetSmith 替代应用（安卓）](/zh/posts/alternatives-to-widgetsmith/)。如果你还想在 One Widget 与 KWGT 之外多看几家，这份名单能省去逐个搜索的时间。
 
 ## 你该选哪个？
 
@@ -119,7 +119,7 @@ One Widget 是付费应用。免费版含 One UI 主题组件，可改大小与�
 **One Widget 提供哪些组件风格？**
 {:.faq-q}
 
-四种 2026 流行风格——Glass iOS、Material You（随壁纸变色）、Galaxy One UI 与 Nothing 极简——覆盖 500+ 组件。四种风格覆盖了当下主流的审美取向，换壁纸或换系统主题时也能保持一致。
+四种 2027 流行风格——Glass iOS、Material You（随壁纸变色）、Galaxy One UI 与 Nothing 极简——覆盖 500+ 组件。四种风格覆盖了当下主流的审美取向，换壁纸或换系统主题时也能保持一致。
 
 **哪些设备支持 One Widget？**
 {:.faq-q}

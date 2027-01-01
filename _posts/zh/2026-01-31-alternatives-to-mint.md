@@ -1,7 +1,7 @@
 ---
 date: 2026-01-31 09:00:00 +0800
-title: "2026 年最佳 Mint 替代应用（Mint 已停运）"
-description: "Mint 于 2024 年 3 月正式停运。以下是 2026 年最佳的 Mint 替代品——七款市场份额高或定位独特的记账软件/记账app（含喵窝记账 Meow Money Manager），按相同维度对比，含详尽的优缺点、核心能力对比表与下载链接。"
+title: "2027 年最佳 Mint 替代应用（Mint 已停运）"
+description: "Mint 于 2024 年 3 月正式停运。以下是 2027 年最佳的 Mint 替代品——七款市场份额高或定位独特的记账软件/记账app（含喵窝记账 Meow Money Manager），按相同维度对比，含详尽的优缺点、核心能力对比表与下载链接。"
 layout: guide
 tags: [Meow Money, Expense Tracker, Android, Alternatives, Mint]
 image: /assets/images/covers/alternatives-to-mint.webp
@@ -320,7 +320,7 @@ Goodbudget 把经典的 **信封系统** 数字化：把钱分到虚拟信封里
 
 想要「我还能花多少」的即时答案选 **PocketGuard**；想要可爱界面、轻松坚持每日记账的选 **Meow Money Manager（喵窝记账）**。两者都不要求你先学一套方法论。
 
-**Mint 关停后，想要不开订阅的 YNAB 替代，2026 年怎么选？**
+**Mint 关停后，想要不开订阅的 YNAB 替代，2027 年怎么选？**
 {:.faq-q}
 
 预算方法优先就选 YNAB，但要接受订阅与银行同步；只想安静记账、不上传流水，可以选 Meow Money Manager 这类本地记账应用，核心功能免费且无需账号。

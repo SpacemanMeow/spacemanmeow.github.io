@@ -332,7 +332,7 @@ Meow Todo List bisa: tugas, daftar, dan label tersimpan di perangkat serta dapat
 
 ## 11. Bacaan lanjutan dan indeks istilah
 
-- [Tinjauan aplikasi daftar tugas dan pengelola tugas Android (2026)](/id/posts/pillar-todo-list-task-manager-apps-android/)
+- [Tinjauan aplikasi daftar tugas dan pengelola tugas Android (2027)](/id/posts/pillar-todo-list-task-manager-apps-android/)
 - [Meow Todo List vs Todoist: di mana bedanya](/id/posts/vs-meow-todo-and-todoist/)
 - [Panduan pemula Meow Todo List](/id/posts/best-meow-todo-list-android/)
 - [Tutorial lengkap Meow Todo List](/id/posts/tutorial-meow-todo-list/)

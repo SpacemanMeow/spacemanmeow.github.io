@@ -332,7 +332,7 @@ Any.do 把清单和日历放在同一屏里，强调「今天要做什么」而�
 
 ## 十一、延伸阅读与术语索引
 
-- [安卓清单与任务管理应用全景（2026）](/zh/posts/pillar-todo-list-task-manager-apps-android/)
+- [安卓清单与任务管理应用全景（2027）](/zh/posts/pillar-todo-list-task-manager-apps-android/)
 - [喵窝清单 vs Todoist：差别到底在哪](/zh/posts/vs-meow-todo-and-todoist/)
 - [喵窝清单新手入门](/zh/posts/best-meow-todo-list-android/)
 - [喵窝清单完整教程](/zh/posts/tutorial-meow-todo-list/)

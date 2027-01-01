@@ -1,7 +1,7 @@
 ---
 date: 2026-03-29 09:00:00 +0800
 title: "Meow Habits untuk Pemula: Mulai dengan Satu Ketukan"
-description: "Aplikasi habit tracker terbaik untuk pemula 2026: Meow Habits vs Loop dan Habitica — pelacak kebiasaan imut, widget satu ketukan, pengingat, inti gratis."
+description: "Aplikasi habit tracker terbaik untuk pemula 2027: Meow Habits vs Loop dan Habitica — pelacak kebiasaan imut, widget satu ketukan, pengingat, inti gratis."
 layout: guide
 tags: [Meow Habits, Habit Tracker, Android, Best Apps]
 image: /assets/images/covers/best-meow-habits-beginners.webp

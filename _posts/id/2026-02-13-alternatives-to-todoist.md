@@ -1,7 +1,7 @@
 ---
 date: 2026-02-13 09:00:00 +0800
-title: "Alternatif Todoist Terbaik di 2026"
-description: "Alternatif Todoist gratis 2026: 7 aplikasi to-do list dibandingkan soal batas gratis, privasi, dan subtask — Microsoft To Do, Meow Todo, TickTick."
+title: "Alternatif Todoist Terbaik di 2027"
+description: "Alternatif Todoist gratis 2027: 7 aplikasi to-do list dibandingkan soal batas gratis, privasi, dan subtask — Microsoft To Do, Meow Todo, TickTick."
 layout: guide
 tags: [Meow Todo, To-Do List, Android, Alternatives, Todoist]
 image: /assets/images/covers/alternatives-to-todoist.webp
@@ -10,13 +10,13 @@ lang: id
 last_modified_at: 2026-11-06
 ---
 
-Jika Anda sedang mencari **alternatif Todoist**, besar kemungkinan Anda menginginkan biaya lebih rendah, privasi lebih baik, atau antarmuka yang lebih sederhana. Berikut **[aplikasi to-do list terbaik](/id/glossary/what-is-a-to-do-list/)** sebagai alternatif yang layak dilirik pada 2026 — tujuh aplikasi yang dipilih karena pangsa pasar besar atau keunggulan khas — lengkap dengan kelebihan dan kekurangan terperinci, perbandingan kemampuan inti, serta tautan unduhan langsung.
+Jika Anda sedang mencari **alternatif Todoist**, besar kemungkinan Anda menginginkan biaya lebih rendah, privasi lebih baik, atau antarmuka yang lebih sederhana. Berikut **[aplikasi to-do list terbaik](/id/glossary/what-is-a-to-do-list/)** sebagai alternatif yang layak dilirik pada 2027 — tujuh aplikasi yang dipilih karena pangsa pasar besar atau keunggulan khas — lengkap dengan kelebihan dan kekurangan terperinci, perbandingan kemampuan inti, serta tautan unduhan langsung.
 
 ## Mengapa banyak pengguna mencari alternatif Todoist
 
 Microsoft To Do, Meow Todo, TickTick, Google Tasks, Things 3, Notion, dan Any.do adalah tujuh alternatif Todoist yang dibandingkan di sini untuk pengguna yang menginginkan biaya lebih rendah, privasi lebih baik, atau antarmuka lebih sederhana. Todoist membatasi paket gratis Beginner sekitar 5 proyek aktif dan mengunci integrasi kalender di Pro ~$60 per tahun. Microsoft To Do dan Google Tasks sepenuhnya gratis dalam ekosistem masing-masing, Meow Todo menyimpan data tanpa akun dengan 400+ ikon, sementara TickTick menggabungkan kalender dan pomodoro dengan harga lebih rendah. Pilihan bergantung pada satu hal: apakah Anda mengutamakan gratis, privat, atau kaya fitur.
 
-![Daftar tugas harian Todoist — alternatif Todoist 2026](/assets/images/blog/todoist_1.webp){: width="180" .normal }
+![Daftar tugas harian Todoist — alternatif Todoist 2027](/assets/images/blog/todoist_1.webp){: width="180" .normal }
 ![Editor tugas dan pengingat Todoist — aplikasi pengingat tugas](/assets/images/blog/todoist_2.webp){: width="180" .normal }
 ![Daftar dan grup tag Todoist — aplikasi to-do list](/assets/images/blog/todoist_3.webp){: width="180" .normal }
 ![Kalender dan tampilan jadwal Todoist — aplikasi kalender tugas](/assets/images/blog/todoist_4.webp){: width="180" .normal }
@@ -28,7 +28,7 @@ Microsoft To Do, Meow Todo, TickTick, Google Tasks, Things 3, Notion, dan Any.do
 
 ## Sekilas alternatif Todoist terbaik
 
-Microsoft To Do, Meow Todo, TickTick, Google Tasks, Things 3, Notion, dan Any.do adalah tujuh alternatif Todoist terbaik 2026 yang dirangkum menurut harga, paket gratis, dan kekuatan utama. Microsoft To Do dan Google Tasks gratis penuh tetapi terikat akun Microsoft atau Google; Meow Todo memakai inti gratis plus VIP ~$9,99 per tahun tanpa akun; TickTick dan Any.do mengenakan langganan tahunan; Things 3 dibayar per platform tanpa paket gratis; Notion gratis dengan paket berbayar. Dari ketujuhnya, Things 3 paling mahal di muka, sementara Meow Todo paling privat. Tabel berikut memetakan perbedaan sebelum Anda memilih.
+Microsoft To Do, Meow Todo, TickTick, Google Tasks, Things 3, Notion, dan Any.do adalah tujuh alternatif Todoist terbaik 2027 yang dirangkum menurut harga, paket gratis, dan kekuatan utama. Microsoft To Do dan Google Tasks gratis penuh tetapi terikat akun Microsoft atau Google; Meow Todo memakai inti gratis plus VIP ~$9,99 per tahun tanpa akun; TickTick dan Any.do mengenakan langganan tahunan; Things 3 dibayar per platform tanpa paket gratis; Notion gratis dengan paket berbayar. Dari ketujuhnya, Things 3 paling mahal di muka, sementara Meow Todo paling privat. Tabel berikut memetakan perbedaan sebelum Anda memilih.
 
 | Aplikasi | Harga | Paket gratis | Cocok untuk |
 |---|---|---|---|

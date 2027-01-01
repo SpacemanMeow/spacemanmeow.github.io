@@ -1,7 +1,7 @@
 ---
 date: 2026-05-08 09:00:00 +0800
 title: "One Widget and Material You: Widgets That Match Your Wallpaper"
-description: "Material You widgets 2026: One Widget vs KWGT on dynamic color, theme matching, clock and calendar widgets, setup and price on Android 12+."
+description: "Material You widgets 2027: One Widget vs KWGT on dynamic color, theme matching, clock and calendar widgets, setup and price on Android 12+."
 layout: guide
 tags: [One Widget, Home Screen Widgets, Android, Best Apps]
 image: /assets/images/covers/best-one-widget-material-you.webp
@@ -34,9 +34,9 @@ KWGT can reproduce all of these, but each one is a project; here they are preset
 
 ## The contenders at a glance
 
-Three Android widget options are compared for Material You styling in 2026: One Widget (free core plus VIP, theme-matched palettes, tap-and-place setup), KWGT (free plus a one-time Pro Key, manual Kode for dynamic color, design-led setup) and system widgets (free, dynamic color, tap-and-place but basic). One Widget gives a native wallpaper-matched look in seconds, while KWGT suits themers who want to author the color logic themselves.
+Three Android widget options are compared for Material You styling in 2027: One Widget (free core plus VIP, theme-matched palettes, tap-and-place setup), KWGT (free plus a one-time Pro Key, manual Kode for dynamic color, design-led setup) and system widgets (free, dynamic color, tap-and-place but basic). One Widget gives a native wallpaper-matched look in seconds, while KWGT suits themers who want to author the color logic themselves.
 
-| App | Price (2026) | Dynamic color | Setup | Theme-aware | Best for |
+| App | Price (2027) | Dynamic color | Setup | Theme-aware | Best for |
 |---|---|---|---|---|---|
 | **One Widget** | Free core + VIP | ✅ theme-matched | Tap & place | ✅ | Native look, fast |
 | **KWGT** | Free + Pro Key | ⚠️ manual Kode | Design | ⚠️ manual | Total control |

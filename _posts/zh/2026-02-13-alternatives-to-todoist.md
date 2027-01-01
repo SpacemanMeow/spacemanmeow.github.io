@@ -1,7 +1,7 @@
 ---
 date: 2026-02-13 09:00:00 +0800
-title: "2026 年最佳 Todoist 替代应用"
-description: "2026 年最佳免费 Todoist 替代：七款待办清单app 对比——Microsoft To Do、Meow Todo、TickTick、Google Tasks、Things 3、Notion、Any.do——看免费档限制、免费待办清单、待办清单子任务免费与隐私。附对比表与迁移清单。"
+title: "2027 年最佳 Todoist 替代应用"
+description: "2027 年最佳免费 Todoist 替代：七款待办清单app 对比——Microsoft To Do、Meow Todo、TickTick、Google Tasks、Things 3、Notion、Any.do——看免费档限制、免费待办清单、待办清单子任务免费与隐私。附对比表与迁移清单。"
 layout: guide
 tags: [Meow Todo, To-Do List, Android, Alternatives, Todoist]
 image: /assets/images/covers/alternatives-to-todoist.webp
@@ -10,7 +10,7 @@ lang: zh
 last_modified_at: 2026-11-24
 ---
 
-如果你在挑选 **Todoist 的替代应用**，多半是想要更低的价格、更强的隐私，或更简洁的界面。以下是 2026 年值得一看的 **[最佳待办列表应用](/zh/glossary/what-is-a-to-do-list/)** 替代品——我们选了七款，或因市场份额高，或因某一项突出优势——并给出详细的优缺点、核心能力对比和直接下载链接。无论你是被免费档的项目数限制卡住，还是想把任务数据留在自己设备上，下面都有对应的选择。
+如果你在挑选 **Todoist 的替代应用**，多半是想要更低的价格、更强的隐私，或更简洁的界面。以下是 2027 年值得一看的 **[最佳待办列表应用](/zh/glossary/what-is-a-to-do-list/)** 替代品——我们选了七款，或因市场份额高，或因某一项突出优势——并给出详细的优缺点、核心能力对比和直接下载链接。无论你是被免费档的项目数限制卡住，还是想把任务数据留在自己设备上，下面都有对应的选择。
 
 ## 为什么人们会跳出 Todoist
 
@@ -264,7 +264,7 @@ Any.do 把待办清单、日历与规划器连同提醒打包在一起，被数�
 
 ## 每款 Todoist 替代品适合谁
 
-七款 Todoist 替代品各有明确分工：**微软待办替代** 是 Outlook 原生的免费清单，**滴答清单替代** 把日历与番茄钟装进一个应用，**番茄ToDo 替代** 更偏专注计时与自习打卡，Google Tasks 则是 Gmail 侧栏里最轻的那个。Things 3 与 Any.do 主打设计质感，Notion 主打数据库；而 Meow Todo 是这份名单里更适合做 **离线待办** 与 **待办清单子任务免费** 的那款，也常被当作 **待办清单 app 哪个好** 的答案。如果你离开 Todoist 的真实原因是价格，先试 **免费待办清单**，别把一份订阅换成另一份。更完整的选型见 [2026 年最佳安卓待办清单](/zh/posts/pillar-todo-list-task-manager-apps-android/)。
+七款 Todoist 替代品各有明确分工：**微软待办替代** 是 Outlook 原生的免费清单，**滴答清单替代** 把日历与番茄钟装进一个应用，**番茄ToDo 替代** 更偏专注计时与自习打卡，Google Tasks 则是 Gmail 侧栏里最轻的那个。Things 3 与 Any.do 主打设计质感，Notion 主打数据库；而 Meow Todo 是这份名单里更适合做 **离线待办** 与 **待办清单子任务免费** 的那款，也常被当作 **待办清单 app 哪个好** 的答案。如果你离开 Todoist 的真实原因是价格，先试 **免费待办清单**，别把一份订阅换成另一份。更完整的选型见 [2027 年最佳安卓待办清单](/zh/posts/pillar-todo-list-task-manager-apps-android/)。
 
 无论从哪个角度切入，迁移前都值得先确认两件事：任务能不能导出成文件带走，以及免费档是否包含你真正在用的子任务与提醒。这两点过关，换应用才不会把自己锁死在新的生态里。
 

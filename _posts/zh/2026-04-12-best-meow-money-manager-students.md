@@ -1,7 +1,7 @@
 ---
 date: 2026-04-12 09:00:00 +0800
 title: "Meow Money Manager 学生版：课间也能记账"
-description: "面向学生的 Meow Money Manager（喵窝记账）与 YNAB、Goodbudget、EveryDollar 对比（2026）——免费核心、无需账号、留学多币种、报销追踪与价格，选出最合适的免费学生记账应用。"
+description: "面向学生的 Meow Money Manager（喵窝记账）与 YNAB、Goodbudget、EveryDollar 对比（2027）——免费核心、无需账号、留学多币种、报销追踪与价格，选出最合适的免费学生记账应用。"
 layout: guide
 tags: [Meow Money, Expense Tracker, Android, Best Apps]
 image: /assets/images/covers/best-meow-money-manager-students.webp
@@ -46,7 +46,7 @@ last_modified_at: 2026-11-24
 
 四款学生记账应用摆在一起对比——Meow Money Manager、YNAB、Goodbudget 与 EveryDollar——学生预算里"价格"和"账号"两栏最该先读：YNAB 有实打实的学生首年免费、之后 $109/年；Goodbudget 免费给 20 个信封、Plus 约 $70/年；EveryDollar 免费档只能手动；三款都不同程度依赖云账号。只有 Meow Money Manager 核心免费、无需账号、还支持 50+ 币种。若有留学计划，多币种这一栏几乎直接决定了选择范围。
 
-| 应用 | 价格（2026） | 账号 | 多币种 | 最适合学生 |
+| 应用 | 价格（2027） | 账号 | 多币种 | 最适合学生 |
 |---|---|---|---|---|
 | **Meow Money Manager** | 免费核心 + 可选 VIP | **无需**（本机 + 指纹） | ✅ 50+ 币种 | 免费、私密、可爱 |
 | **YNAB** | 学生免费用 1 年，之后 $109/年 | 需（云） | 有限（多为美元） | 方法 + 首年免费 |

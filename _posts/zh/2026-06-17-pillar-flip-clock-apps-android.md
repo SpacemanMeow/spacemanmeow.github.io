@@ -1,7 +1,7 @@
 ---
 date: 2026-06-17 09:00:00 +0800
-title: "最佳安卓翻页钟应用（2026）"
-description: "2026 年翻页时钟哪个好与全屏时钟安卓选购：看翻页动画、小组件、床头模式与专注计时，以及 Only Clock 与 Retroflip 的对比。"
+title: "最佳安卓翻页钟应用（2027）"
+description: "2027 年翻页时钟哪个好与全屏时钟安卓选购：看翻页动画、小组件、床头模式与专注计时，以及 Only Clock 与 Retroflip 的对比。"
 layout: guide
 image: /assets/images/covers/pillar-flip-clock-apps-android.webp
 app_icon: /assets/images/apps/only-clock/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-24
 lang: zh
 ---
 
-一块全屏[翻页钟](/zh/glossary/what-is-a-flip-clock/)能把任何手机变成桌面或床头钟——也变成学习的专注计时器。这份 2026 指南讲清挑选翻页钟应用要看什么，以及 Only Clock 如何与 Retroflip 及翻页钟一众对比。同一块屏幕也被叫做 **全屏时钟**、**床头钟** 或 **大字时钟**，这里把它们当成一个品类。先把"你要它摆在什么地方、承担什么角色"想清楚，再看动画、组件、声音这些具体能力，选择会容易得多。
+一块全屏[翻页钟](/zh/glossary/what-is-a-flip-clock/)能把任何手机变成桌面或床头钟——也变成学习的专注计时器。这份 2027 指南讲清挑选翻页钟应用要看什么，以及 Only Clock 如何与 Retroflip 及翻页钟一众对比。同一块屏幕也被叫做 **全屏时钟**、**床头钟** 或 **大字时钟**，这里把它们当成一个品类。先把"你要它摆在什么地方、承担什么角色"想清楚，再看动画、组件、声音这些具体能力，选择会容易得多。
 
 ## 大家怎么称呼它
 
@@ -43,9 +43,9 @@ Only Clock 覆盖全屏模式、时钟组件与 **翻页时钟专注计时**，�
 
 ## 选手一览
 
-选手一览对比三款 2026 年的翻页钟方案：Only Clock 免费下载、核心免费加可选解锁、安卓与 iOS 双平台，带翻页动画、时钟组件、白噪音与专注计时器；Retroflip 约 $1.99、仅 iOS，主打复古翻页美感；Flip Clock 免费或低价、双平台，全屏翻页与数字钟设计更朴素。平台先划范围，Retroflip 只有 iOS 版、安卓用户略过；剩下两款都跨平台，差别在要不要组件、声音与计时这些附加能力。
+选手一览对比三款 2027 年的翻页钟方案：Only Clock 免费下载、核心免费加可选解锁、安卓与 iOS 双平台，带翻页动画、时钟组件、白噪音与专注计时器；Retroflip 约 $1.99、仅 iOS，主打复古翻页美感；Flip Clock 免费或低价、双平台，全屏翻页与数字钟设计更朴素。平台先划范围，Retroflip 只有 iOS 版、安卓用户略过；剩下两款都跨平台，差别在要不要组件、声音与计时这些附加能力。
 
-| 应用 | 价格（2026） | 平台 | 适合人群 / 备注 |
+| 应用 | 价格（2027） | 平台 | 适合人群 / 备注 |
 |---|---|---|---|
 | **Only Clock** | 免费下载，核心免费 + 可选解锁 | Android + iOS | 翻页动画、时钟组件、白噪音、专注计时器 |
 | **Retroflip** | 付费约 $1.99 | iOS | 复古翻页钟美感，但仅 iPhone、无安卓版 |
@@ -86,7 +86,7 @@ Only Clock 对比竞品，关键看平台与要不要附加能力：Retroflip �
 
 - **对比 Retroflip**——Retroflip 把复古翻页钟外观做到位，但仅 iOS、帮不了安卓用户。Only Clock 在双平台都给出同样的翻页动画，外加组件与白噪音。完整对比见 [Only Clock 对比 Retroflip](/zh/posts/vs-only-clock-and-retroflip/)。安卓用户没有纠结的余地，iPhone 用户才需要按审美取舍。
 - **对比 Flip Clock (simpleclock)**——Flip Clock (simpleclock) 跨平台覆盖全屏翻页与数字钟，但设计更朴素，且缺少 Only Clock 的专注计时器与白噪音配对。只要一个免费裸钟，它更干净；想要附加能力，还是 Only Clock 更全。
-- **更多选项**——完整名单见 [2026 年最佳 Retroflip 替代应用](/zh/posts/alternatives-to-retroflip/)。
+- **更多选项**——完整名单见 [2027 年最佳 Retroflip 替代应用](/zh/posts/alternatives-to-retroflip/)。
 
 ## 你该选哪个？
 

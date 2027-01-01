@@ -1,7 +1,7 @@
 ---
 date: 2026-06-21 09:00:00 +0800
-title: "最佳安卓浮动助手与辅助触控应用（2026）"
-description: "2026 年悬浮助手与最佳悬浮助手安卓选购：看悬浮球、自定义快捷方式与单手手势，以及 Floating Assistant 与辅助触控的对比。"
+title: "最佳安卓浮动助手与辅助触控应用（2027）"
+description: "2027 年悬浮助手与最佳悬浮助手安卓选购：看悬浮球、自定义快捷方式与单手手势，以及 Floating Assistant 与辅助触控的对比。"
 layout: guide
 image: /assets/images/covers/pillar-floating-assistant-apps-android.webp
 app_icon: /assets/images/apps/floating-assistant/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-24
 lang: zh
 ---
 
-一颗[浮动球](/zh/glossary/what-is-a-floating-window/)把你最常用的动作一步触达，让大屏手机也能单手操作。这份 2026 指南讲清挑选辅助触控应用要看什么，以及 Floating Assistant 如何与替代应用对比。同一款工具也被搜作 **安卓悬浮助手**、**单手助手** 或 **可自定义悬浮球安卓**，指向的都是下面这份清单。挑之前先想清楚：你要的是少按几次返回键，还是真能把常用开关、联系人放进一颗随叫随到的球里——这两件事对快捷方式的要求并不一样。
+一颗[浮动球](/zh/glossary/what-is-a-floating-window/)把你最常用的动作一步触达，让大屏手机也能单手操作。这份 2027 指南讲清挑选辅助触控应用要看什么，以及 Floating Assistant 如何与替代应用对比。同一款工具也被搜作 **安卓悬浮助手**、**单手助手** 或 **可自定义悬浮球安卓**，指向的都是下面这份清单。挑之前先想清楚：你要的是少按几次返回键，还是真能把常用开关、联系人放进一颗随叫随到的球里——这两件事对快捷方式的要求并不一样。
 
 ## 大家怎么称呼它
 
@@ -43,9 +43,9 @@ lang: zh
 
 ## 选手一览
 
-选手一览对比三款 2026 年的浮动助手方案：Floating Assistant 免费下载、核心免费加可选解锁、仅安卓，提供浮动球、应用与联系人快捷方式和单手帮助；Assistive Touch 与 Easy Touch 都免费加广告、仅安卓，靠广告支撑开发。三款都是安卓专属、都用免费档拉人，差别在"用什么支撑开发"——Floating Assistant 核心免广告、可选解锁，另两款安装量大但会看到持续广告墙，想要干净体验看价格一列就能分流。
+选手一览对比三款 2027 年的浮动助手方案：Floating Assistant 免费下载、核心免费加可选解锁、仅安卓，提供浮动球、应用与联系人快捷方式和单手帮助；Assistive Touch 与 Easy Touch 都免费加广告、仅安卓，靠广告支撑开发。三款都是安卓专属、都用免费档拉人，差别在"用什么支撑开发"——Floating Assistant 核心免广告、可选解锁，另两款安装量大但会看到持续广告墙，想要干净体验看价格一列就能分流。
 
-| 应用 | 价格（2026） | 平台 | 适合人群 / 备注 |
+| 应用 | 价格（2027） | 平台 | 适合人群 / 备注 |
 |---|---|---|---|
 | **Floating Assistant** | 免费下载，核心免费 + 可选解锁 | 仅 Android | 浮动球、应用/联系人快捷方式、单手帮手 |
 | **Assistive Touch (easytools)** | 免费 + 广告 | 仅 Android | 热门浮动触控球，但靠广告支撑 |
@@ -86,7 +86,7 @@ Floating Assistant 对比竞品，核心是广告模式与自定义深度：Assi
 
 - **对比 Assistive Touch (easytools)**——Assistive Touch (easytools) 是热门、靠广告支撑的球；Floating Assistant 给出同样的浮动控制，却用更干净的可选解锁模式，而非持续广告。完整对比见 [Floating Assistant 对比 Assistive Touch](/zh/posts/vs-floating-assistant-and-assistive-touch/)。追求零广告的人，取舍很清楚。
 - **对比 Easy Touch**——Easy Touch 是另一个带手势、靠广告支撑的球；若你想要更少广告、一次性式的解锁，Floating Assistant 是更轻的选择。
-- **更多选项**——完整名单见 [2026 年最佳 Assistive Touch 替代应用](/zh/posts/alternatives-to-assistive-touch/)。想横向比较广告模式与功能深度，这份名单能省时间。
+- **更多选项**——完整名单见 [2027 年最佳 Assistive Touch 替代应用](/zh/posts/alternatives-to-assistive-touch/)。想横向比较广告模式与功能深度，这份名单能省时间。
 
 ## 你该选哪个？
 

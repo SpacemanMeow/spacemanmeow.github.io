@@ -1,7 +1,7 @@
 ---
 date: 2026-03-07 09:00:00 +0800
 title: "Crosshair Aim sebagai Overlay Kustom: Retikel Anda di Layar Mana Pun"
-description: "Aplikasi overlay bidik silang terbaik 2026: Crosshair Aim vs Crosshair Hero Android — impor PNG, transparansi, posisi per aplikasi, tanpa root, gratis."
+description: "Aplikasi overlay bidik silang terbaik 2027: Crosshair Aim vs Crosshair Hero Android — impor PNG, transparansi, posisi per aplikasi, tanpa root, gratis."
 layout: guide
 tags: [Crosshair Aim, Bidik Silang, Android, Aplikasi Terbaik]
 image: /assets/images/covers/best-cross-hair-overlay.webp
@@ -38,7 +38,7 @@ Untuk pemakaian **overlay bidik silang kustom Android tanpa root**, baik Crossha
 
 Crosshair Aim, Crosshair Hero, dan Crosshair X adalah tiga overlay bidik silang yang dibandingkan di sini, semuanya mendukung PNG kustom, semua aplikasi, dan transparansi tanpa root. Crosshair Aim memakai inti gratis plus VIP untuk impor PNG dan 80+ gaya; Crosshair Hero gratis dengan IAP dan 30+ preset; Crosshair X hanya iOS dengan langganan. Posisi per aplikasi menjadi pembeda penting bagi pemain yang berpindah antara pelatih aim dan emulator. Tabel berikut memetakan harga, dukungan PNG, cakupan aplikasi, dan transparansi ketiganya.
 
-| Aplikasi | Harga (2026) | PNG kustom | Semua aplikasi | Transparansi | Terbaik untuk |
+| Aplikasi | Harga (2027) | PNG kustom | Semua aplikasi | Transparansi | Terbaik untuk |
 |---|---|---|---|---|---|
 | **Crosshair Aim** | Inti gratis + VIP | ✅ (VIP) | ✅ | ✅ | Kontrol kustom penuh |
 | **Crosshair Hero** | Gratis + IAP | ✅ | ✅ | ✅ | Preset + kustom |

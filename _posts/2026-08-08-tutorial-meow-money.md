@@ -6,7 +6,7 @@ categories: [Tutorial]
 tags: [Meow Money, Expense Tracker]
 lang: en
 author: author_meow_id
-description: "A complete Meow Money Manager guide for 2026: bookkeeping, budgets, multi-currency ledgers, reimbursements and CSV export in this cat-themed expense tracker."
+description: "A complete Meow Money Manager guide for 2027: bookkeeping, budgets, multi-currency ledgers, reimbursements and CSV export in this cat-themed expense tracker."
 image: /assets/images/covers/tutorial-meow-money.webp
 app_icon: /assets/images/apps/meow-money-manager/icon.webp
 doc_order: 6

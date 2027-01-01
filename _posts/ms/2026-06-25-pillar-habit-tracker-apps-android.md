@@ -1,7 +1,7 @@
 ---
 date: 2026-06-25 09:00:00 +0800
-title: "Habit Tracker Terbaik Android 2026: Streak dan Widget"
-description: "Panduan habit tracker terbaik Android 2026: bandingkan streak, peringatan, widget, offline dan eksport CSV. Lihat mana Meow Habits sesuai untuk tabiat harian."
+title: "Habit Tracker Terbaik Android 2027: Streak dan Widget"
+description: "Panduan habit tracker terbaik Android 2027: bandingkan streak, peringatan, widget, offline dan eksport CSV. Lihat mana Meow Habits sesuai untuk tabiat harian."
 layout: guide
 image: /assets/images/covers/pillar-habit-tracker-apps-android.webp
 app_icon: /assets/images/apps/meow-habits/icon.webp
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-02
 lang: ms
 ---
 
-Memilih aplikasi habit tracker untuk Android bermula pada empat perkara yang benar-benar digunakan setiap hari: tanda pantas, streak yang kelihatan, peringatan mengikut jadual, dan kemajuan yang boleh dipercayai tanpa internet. Panduan 2026 ini membandingkan asas itu, kemudian melihat di mana Meow Habits sesuai, termasuk teras percuma, widget dan eksport CSV.
+Memilih aplikasi habit tracker untuk Android bermula pada empat perkara yang benar-benar digunakan setiap hari: tanda pantas, streak yang kelihatan, peringatan mengikut jadual, dan kemajuan yang boleh dipercayai tanpa internet. Panduan 2027 ini membandingkan asas itu, kemudian melihat di mana Meow Habits sesuai, termasuk teras percuma, widget dan eksport CSV.
 
 ## Mengapa aplikasi habit tracker penting di Android
 
@@ -33,9 +33,9 @@ Sebuah **[aplikasi habit tracker](/ms/glossary/what-is-a-habit-tracker/)** yang 
 
 ## Gambaran pilihan yang ada
 
-Tiga aplikasi dalam senarai 2026 mewakili tiga pendekatan penjejakan tabiat: **Meow Habits** (percuma + unlock pilihan, Android + iOS) menggabungkan **500+ ikon**, streak harian, catatan offline, dan **eksport CSV**; **Streaks** (~$4,99) adalah penjejak peraih anugerah reka bentuk Apple tetapi hanya untuk iOS; **Habitica** (percuma + langganan) menawarkan gamifikasi bergaya RPG pada kedua-dua platform. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara penjejak ringkas, pengalaman iOS tulen, dan tabiat bergaya permainan.
+Tiga aplikasi dalam senarai 2027 mewakili tiga pendekatan penjejakan tabiat: **Meow Habits** (percuma + unlock pilihan, Android + iOS) menggabungkan **500+ ikon**, streak harian, catatan offline, dan **eksport CSV**; **Streaks** (~$4,99) adalah penjejak peraih anugerah reka bentuk Apple tetapi hanya untuk iOS; **Habitica** (percuma + langganan) menawarkan gamifikasi bergaya RPG pada kedua-dua platform. Jadual di bawah membandingkan harga, platform, dan kegunaan terbaik supaya anda boleh memilih antara penjejak ringkas, pengalaman iOS tulen, dan tabiat bergaya permainan.
 
-| Aplikasi | Harga (2026) | Platform | Sesuai untuk / catatan |
+| Aplikasi | Harga (2027) | Platform | Sesuai untuk / catatan |
 |---|---|---|---|
 | **Meow Habits** | Muat turun percuma, teras percuma + unlock pilihan | Android + iOS | 500+ ikon comel, streak harian, catatan tabiat offline, eksport CSV |
 | **Streaks** | Berbayar ~$4,99 (khusus iOS) | iOS | Aplikasi habit tracker peraih penghargaan reka bentuk Apple, tetapi tanpa versi Android |
@@ -74,7 +74,7 @@ Baca lebih dalam:
 
 - **vs Streaks** — Streaks adalah penjejak tabiat yang dibuat indah dan meraih penghargaan — tetapi khusus iOS dan tidak menjangkau banyak pengguna Android. Meow Habits merangkumi Android dan iOS dengan 500+ ikon serta catatan tabiat offline. Butiran lengkap di [Meow Habits vs Streaks](/ms/posts/vs-meow-habits-and-streaks/).
 - **vs Habitica** — Habitica mengubah tabiat jadi RPG, yang disukai sebahagian orang, tetapi lapisan game menambah hambatan dan langganan; Meow Habits tetap penjejak yang cepat dan fokus.
-- **Pilihan lain** — lihat [Alternatif Streaks Terbaik 2026](/ms/posts/alternatives-to-streaks/) untuk gambaran lengkap.
+- **Pilihan lain** — lihat [Alternatif Streaks Terbaik 2027](/ms/posts/alternatives-to-streaks/) untuk gambaran lengkap.
 
 ## Mana yang sebaiknya Anda pilih?
 

@@ -1,7 +1,7 @@
 ---
 date: 2026-09-13 09:00:00 +0800
 title: "Floating Assistant vs Assistive Touch：哪款叠层工具？"
-description: "2026 年 Floating Assistant 与 Assistive Touch 对比：3 合 1 叠层对阵经典浮动球，回答辅助触控替代与 assistive touch 中文替代。"
+description: "2027 年 Floating Assistant 与 Assistive Touch 对比：3 合 1 叠层对阵经典浮动球，回答辅助触控替代与 assistive touch 中文替代。"
 layout: guide
 tags: [Floating Assistant, Assistive Touch, Android, Comparison]
 image: /assets/images/covers/vs-floating-assistant-and-assistive-touch.webp
@@ -10,7 +10,7 @@ lang: zh
 last_modified_at: 2026-11-24
 ---
 
-两者都把控件放到你的屏幕之上，但解决的是不同问题。**Floating Assistant** 是一个 3 合 1 叠层——辅助触控、浮动时钟与实时系统监控。**Assistive Touch**（Easy Touch）是经典的浮动导航球。这份 **Floating Assistant vs Assistive Touch** 对比帮你在 2026 年挑选一款 **[叠层小组件](/zh/glossary/what-is-a-floating-window/)** 应用。如果你在找的是不止一颗导航球的 **辅助触控替代**，下面「叠层能力」几行就足够判断。
+两者都把控件放到你的屏幕之上，但解决的是不同问题。**Floating Assistant** 是一个 3 合 1 叠层——辅助触控、浮动时钟与实时系统监控。**Assistive Touch**（Easy Touch）是经典的浮动导航球。这份 **Floating Assistant vs Assistive Touch** 对比帮你在 2027 年挑选一款 **[叠层小组件](/zh/glossary/what-is-a-floating-window/)** 应用。如果你在找的是不止一颗导航球的 **辅助触控替代**，下面「叠层能力」几行就足够判断。
 
 选型的起点其实是一个很具体的问题：你只是想让失灵的实体按键有个替代，还是希望屏幕上常驻一块「控制面板」？前者的典型场景是单手握着大屏手机、拇指够不到顶部的返回键，或电源键按下去已经没反馈；后者的场景更长——边充电边看视频时想知道温度、打长局游戏时想盯住电量和内存、又不想来回切出应用看时间。两款应用都免费起步，差别不在"能不能用"，而在叠层里到底装了多少东西。
 
@@ -141,7 +141,7 @@ Floating Assistant 与 Assistive Touch 之外，找 **辅助触控替代** 或 *
 - **悬浮助手SoftCircle 替代**、**白开水悬浮助手替代**、**fooview悬浮球替代**、**龙珠悬浮窗替代** 这类搜法，多半来自国内轻量悬浮工具的用户；判断顺序仍是：免不免 root、菜单能否重排、后台是否够轻。轻是这类工具的核心价值，别让功能清单把它变重。
 - 从 **辅助触控替代** 到 **单手操作悬浮球**，真正不变的两问是：每个位置能不能重映射？叠层与无障碍权限有没有说清楚？前者决定它能不能贴合你的肌肉记忆，后者决定你愿不愿意长期授予权限。
 
-完整名单见 [2026 年最佳 Assistive Touch 替代应用](/zh/posts/alternatives-to-assistive-touch/)。
+完整名单见 [2027 年最佳 Assistive Touch 替代应用](/zh/posts/alternatives-to-assistive-touch/)。
 
 ## 典型场景
 
