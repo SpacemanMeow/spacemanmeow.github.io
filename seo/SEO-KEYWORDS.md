@@ -571,6 +571,7 @@
 | 2026-11 | 本批 ID 正文落地（EN/ZH 词库本地化；Play 当地检索待回填） | 新增 §2.2.5 印尼语词组 10 词，全部标「已覆盖(id)」并逐词核对正文 | — | Phase 3 · G2 首批 2 篇 posts 落地；不虚构检索证据，绝对量待 Play Console/GSC 回填 |
 | 2026-11 | 本批 ID 正文落地（EN/ZH 词库本地化；Play 当地检索待回填） | G2 剩余 4 篇落地，§2.2.5 的 10 词复核仍逐词命中 | — | Phase 3 · G2 6/6 完成；绝对量待 Play Console/GSC 回填 |
 | 2026-11-12 | 5 语清单功能深对比文正文逐词核对（D09 归一化） | 新增 §2.2.1「Todo concept terms」20 个概念词：8 个英语借词 + zh/id/ms/th 各 3 个本地概念词，全部标「已覆盖」 | — | 按 `SEO-I18N-PLAYBOOK.md` §3.6 单篇跨语言新增 SOP 落地 EN 标杆 + ZH/ID/MS/TH 同步发布；中文打磨稿自 `seo/drafts/` 转正，5 语逐行对齐 327 行、24 张图同路径同行号、alt 本地化且未照抄 EN；D09 MISS=0，绝对量待 GSC 回填 |
+| 2027-01-01 | 新年待办清单指南五语同骨架上线 | 复用既有 `待办清单` / `任务管理` / `子任务` / `to-do list` / `subtask` / `daftar tugas` / `senarai tugasan` / `รายการสิ่งที่ต้องทำ` 等已覆盖词，无新增登记 | — | EN 标杆 + ZH/ID/MS/TH 逐行本地化 `new-year-todo-list-guide`（9 H2 / 8 FAQ H3 / 1 表 / 5 图）；封面 1920×1080 WebP 已补，D09 MISS=0，绝对量待 GSC 回填 |
 
 ### 2.2.5 印尼语（id / Bahasa Indonesia，印度尼西亚）
 
