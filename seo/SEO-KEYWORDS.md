@@ -723,6 +723,7 @@
 | 2026-11 | 12 篇 EN+ZH 正文逐词核对 | 竞品拦截词升权：Loop / Habitica / Habitify / Fabulous alternative、小日常 哪个好、小习惯 / 种子习惯 / 自律树 / 习惯足迹 替代、小日常 替代、打卡 小日常 类似 | — | 本组 50 个词条（含拦截表按 / 拆分）在正文全部命中，0 未命中；原 37 个「已覆盖」状态复核无误；12 篇 description ≤160 字符、last_modified_at 齐；构建 + htmlproofer 通过 |
 | 2026-11 | 本批 ID 正文落地（EN/ZH 词库本地化；Play 当地检索待回填） | 新增 §2.3.5 印尼语词组 10 词，全部标「已覆盖(id)」并逐词核对正文 | — | Phase 3 · G3（Meow Habits）6 篇 posts 落地；不虚构检索证据，绝对量待回填 |
 | 2026-11-12 | 5 语习惯机制深对比文正文逐词核对（D09 归一化） | 新增 §2.3.1「Habit concept terms」20 个概念词：8 个英语借词 + zh/id/ms/th 各 3 个本地概念词，全部标「已覆盖」 | — | 按 `SEO-I18N-PLAYBOOK.md` §3.6 单篇跨语言新增 SOP 落地 EN 标杆 + ZH/ID/MS/TH 同步发布；24 张图 5 语同路径、同行号、alt 本地化且未照抄 EN；D09 MISS=0，绝对量待 GSC 回填 |
+| 2027-01-01 | 新年习惯养成指南五语同骨架上线 | 复用既有 `习惯打卡` / `习惯养成` / `习惯追踪` / `aplikasi habit tracker` / `kebiasaan harian` 等已覆盖词，无新增登记 | — | EN 标杆 + ZH/ID/MS/TH 逐行本地化 `new-year-habit-building-guide`（9 H2 / 8 FAQ H3 / 1 表 / 5 图），D09 MISS=0，绝对量待 GSC 回填 |
 
 ### 2.3.5 印尼语（id / Bahasa Indonesia，印度尼西亚）
 
